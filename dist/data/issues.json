@@ -1,6 +1,333 @@
 {
   "issues": [
     {
+      "digest_id": "2026-12-02",
+      "focus_event_id": "amazon-ergo-1-0-open-weights-bedrock",
+      "items": [
+        {
+          "event_id": "amazon-ergo-1-0-open-weights-bedrock",
+          "title": "亚马逊推出 Ergo 1.0，开放权重与 Bedrock API",
+          "summary": "面向编码代理和长任务，1.1 万亿总参数、每次激活 550 亿，支持 100 万 token 上下文和最多 12.8 万 token 文本输出。Hugging Face 提供权重，采用 Amazon Ergo Open-Weights License。Bedrock 全球跨区域推理每百万 token 输入 1 美元、缓存命中 0.03 美元、输出 3 美元。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T17:45:05.191Z",
+          "urls": [
+            "https://www.aboutamazon.com/amazon-ergo",
+            "https://huggingface.co/Amazon-FMR/Ergo",
+            "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+            "https://aws.amazon.com/products/ergo/pricing/",
+            "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html"
+          ],
+          "limitation": "仅支持文本；按定制开放权重许可，提供模型即服务且相关组织年度收入超过 2,000 万美元时须另行签约。",
+          "rank": 1
+        },
+        {
+          "event_id": "nvidia-nemotron-4-super-35-decision-preview",
+          "title": "英伟达预告 Nemotron 4 Super 与 3.5 Decision",
+          "summary": "Nemotron 4 Super 是下一代开放模型系列首款，预计 2027 年初发布。8B 的 Nemotron 3.5 Decision 面向工作流选择、分类和路由，计划 2026 年 12 月中旬发布；公告未开放这两款的权重下载。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T10:00:00Z",
+          "urls": [
+            "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html",
+            "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+          ],
+          "limitation": "",
+          "rank": 2
+        },
+        {
+          "event_id": "openai-aws-expanded-enterprise-security-partnership",
+          "title": "OpenAI 与 AWS 扩大企业安全合作，预告 GPT-6.2 Cyber",
+          "summary": "双方扩大面向合资格企业和关键服务机构的合作，联合团队支持在客户 AWS 环境中部署防守相关工作流。GPT-6.2 Cyber 仍是预告，计划向合资格客户分批提供早期访问，并非已开放的通用模型。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T16:39:10.800Z",
+          "urls": [
+            "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+            "https://openai.com/index/openai-aws-reinvent-2026/",
+            "https://x.com/OpenAI/status/2127922309256388620"
+          ],
+          "limitation": "",
+          "rank": 3
+        },
+        {
+          "event_id": "storybook-v11-stable-vitest-migration",
+          "title": "Storybook 11 正式发布，测试迁移至 Addon Vitest",
+          "summary": "正式版发布并给出迁移指南。旧 Test Runner 路径改用 Addon Vitest；迁移后可将故事交互和可访问性结果纳入组件测试。可用性依框架集成，迁移指南分列不同构建器与包的要求。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T15:15:50Z",
+          "urls": [
+            "https://github.com/storybookjs/storybook/releases/tag/v11.0.0",
+            "https://storybook.js.org/docs/11/releases/migration-guide",
+            "https://storybook.js.org/blog/storybook-11/"
+          ],
+          "limitation": "",
+          "rank": 4
+        },
+        {
+          "event_id": "copilotkit-1-91-webmcp-opt-in-tools",
+          "title": "CopilotKit 1.91 支持选择性将前端工具注册为 WebMCP",
+          "summary": "React 和 Vue provider 新增选择性全局注册，默认关闭，且可逐个工具排除。注册要求描述与处理器；仅渲染、人工审批和内置沙箱 UI 工具不暴露。组件卸载会释放注册，页面工具仍由应用处理器负责权限校验。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T15:02:09Z",
+          "urls": [
+            "https://github.com/CopilotKit/CopilotKit/releases/tag/v1.91.0",
+            "https://github.com/CopilotKit/CopilotKit/blob/v1.91.0/CHANGELOG.md"
+          ],
+          "limitation": "",
+          "rank": 5
+        },
+        {
+          "event_id": "codex-cli-0-174-alpha-17-cloud-tui-and-project-env",
+          "title": "Codex CLI 0.174 alpha.17 可在终端直接选择云后端",
+          "summary": "这一轮预发布支持从 TUI 新建或恢复云会话，按项目记住默认云环境，并在任务总览整合本地和云任务。新会话可指定已保存环境，恢复继续使用原环境和模型。仍为 alpha，未变更稳定版本。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T21:58:37Z",
+          "urls": [
+            "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.17",
+            "https://github.com/openai/codex/pull/65063",
+            "https://github.com/openai/codex/pull/65033",
+            "https://github.com/openai/codex/pull/64930"
+          ],
+          "limitation": "",
+          "rank": 6
+        },
+        {
+          "event_id": "pnpm-12-26-aqua-cli-platform-cache",
+          "title": "pnpm 12.26 支持用项目依赖锁定 Aqua CLI",
+          "summary": "通过 Aqua registry 可把发布者提供的独立 CLI 声明为项目开发依赖，并在锁文件记录不同平台的下载及校验和。平台解析与本机下载可以分开配置，原生构建副作用缓存也能按环境键隔离。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-02T00:41:13Z",
+          "urls": [
+            "https://github.com/pnpm/pnpm/releases/tag/v12.26.0"
+          ],
+          "limitation": "",
+          "rank": 7
+        },
+        {
+          "event_id": "ai-sdk-7-0-187-stream-speech-retry",
+          "title": "Vercel AI SDK 7.0.187 稳定语音流式接口",
+          "summary": "流式转录和语音翻译的接口及类型转为稳定，旧实验性别名保留并标为弃用。流式重试遵循 Retry 响应头与取消信号，并采用指数退避；无输出的失败会保留提供方错误原因。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T17:05:16Z",
+          "urls": [
+            "https://github.com/vercel/ai/releases/tag/ai%407.0.187"
+          ],
+          "limitation": "",
+          "rank": 8
+        },
+        {
+          "event_id": "anthropic-claude-code-2-1-334-nested-review",
+          "title": "Claude Code 2.1.334 扩大 REVIEW.md 规则作用域",
+          "summary": "本地审查除默认分支根目录规则外，还读取改动所在祖先目录的 REVIEW.md。版本修复了工作树从错误分支创建及恢复丢失未推送提交的问题，模型候选超过 25 个时可搜索。同期 TypeScript Agent SDK 修复 MCP 同 ID 请求提早结束及连接取消后资源滞留。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T22:12:28Z",
+          "urls": [
+            "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+            "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.334"
+          ],
+          "limitation": "",
+          "rank": 9
+        },
+        {
+          "event_id": "langfuse-4-91-gateway-azure-entra-alibaba",
+          "title": "Langfuse 4.91 新增 Azure Entra ID 和阿里云网关支持",
+          "summary": "模型网关增加 Azure Entra ID 认证与阿里云提供方。v3 Prompts API 和 MCP 提示列表统一使用游标分页，Topics 图支持跨维度筛选和按图保存状态。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T17:23:22Z",
+          "urls": [
+            "https://github.com/langfuse/langfuse/releases/tag/v4.91.0"
+          ],
+          "limitation": "",
+          "rank": 10
+        },
+        {
+          "event_id": "transformers-5-25-hub-kernels-default",
+          "title": "Transformers 5.25 默认启用受支持的 Hub kernels",
+          "summary": "kernels 成为基础依赖，from_pretrained 默认启用支持的 Hub kernels。适配硬件在缺少独立 flash-attn 包时可以使用 Hub 实现，也可以显式关闭；版本还新增多种图文与机器人模型架构适配。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T18:05:19Z",
+          "urls": [
+            "https://github.com/huggingface/transformers/releases/tag/v5.25.0"
+          ],
+          "limitation": "",
+          "rank": 11
+        },
+        {
+          "event_id": "openai-sdk-org-project-health-alert-rules",
+          "title": "OpenAI Python 和 Node SDK 增加组织与项目告警规则",
+          "summary": "Node 7.67.0 与 Python 3.62.0 支持管理组织和项目的健康告警规则，使用管理密钥按 ID 获取通知，并引入告警触发与恢复事件；更新与删除带规则版本检查。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T22:57:38Z",
+          "urls": [
+            "https://github.com/openai/openai-node/releases/tag/v7.67.0",
+            "https://github.com/openai/openai-python/releases/tag/v3.62.0",
+            "https://github.com/openai/openai-node/pull/3216"
+          ],
+          "limitation": "",
+          "rank": 12
+        },
+        {
+          "event_id": "openai-agents-sdk-explicit-denial-checkpoint-resume",
+          "title": "OpenAI Agents SDK 修复恢复会话时保留明确拒绝",
+          "summary": "Python 与 JavaScript SDK 修复审批默认值变化后，对单次调用的明确拒绝可能在恢复时丢失的问题。Python 中持久化新审批默认值或相关交接保护的检查点需要兼容的新版读取端。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T18:40:44Z",
+          "urls": [
+            "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
+            "https://github.com/openai/openai-agents-js/releases/tag/v0.23.1"
+          ],
+          "limitation": "",
+          "rank": 13
+        },
+        {
+          "event_id": "copilot-cli-1-0-118-stable",
+          "title": "GitHub Copilot CLI 1.0.118 默认折叠工具调用记录",
+          "summary": "工具调用默认合并为一行，可在折叠、分组和详细视图间切换。SDK 可排除会话自带扩展并保留其他来源；CLI 可用启动时环境变量禁止运行时创建包括 Shell 和 Git 在内的子进程。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T12:34:57Z",
+          "urls": [
+            "https://github.com/github/copilot-cli/releases/tag/v1.0.118"
+          ],
+          "limitation": "",
+          "rank": 14
+        },
+        {
+          "event_id": "deepseek-deepinfer-ascend-production-backend",
+          "title": "DeepSeek 更新 DeepInfer，公开昇腾推理后端代码",
+          "summary": "DeepInfer 本次代码更新同时涉及昇腾和 NVIDIA 推理路径，公开版可在昇腾 950（aarch64 主机）或 NVIDIA SM100 离线运行既有 DeepSeek V4.1 Flash。公开代码不包含完整在线服务所需的 KV 缓存系统、预填充与解码分离及数据并行负载均衡。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T11:09:44Z",
+          "urls": [
+            "https://github.com/deepseek-ai/DeepInfer/commit/700814822b63fd04b73146b7deb346380cd90351",
+            "https://github.com/deepseek-ai/DeepInfer",
+            "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg"
+          ],
+          "limitation": "",
+          "rank": 15
+        },
+        {
+          "event_id": "aws-bedrock-gateway-smart-routing-preview",
+          "title": "Amazon Bedrock 开放网关与智能路由的受限预览",
+          "summary": "网关可接入现有企业身份提供商或 IAM，用同一入口管理应用和编码工具的模型访问、配额和成本归属。智能路由根据请求和配置在模型间选择；两项功能均为需申请的受限预览。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T16:30:08.409Z",
+          "urls": [
+            "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+            "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/"
+          ],
+          "limitation": "",
+          "rank": 16
+        },
+        {
+          "event_id": "tibo-global-reset-announcement-20261201",
+          "title": "Tibo 预告 Codex 全局额度重置，未公布完成时间",
+          "summary": "Tibo 表示计划在美西时间 12 月 1 日约 16:00（北京时间 12 月 2 日约 08:00）进行全局额度重置。该公告未逐项列出适用套餐，也未报告执行结果。",
+          "category": "news",
+          "group": "tibo",
+          "groupLabel": "Tibo",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-12-01T06:13:50.862Z",
+          "urls": [
+            "https://x.com/thsottiaux/status/2127647342405054646"
+          ],
+          "limitation": "",
+          "rank": 17
+        },
+        {
+          "event_id": "quality-chrome-devtools-december-2026-css-debugging",
+          "title": "前端质量与效率｜Chrome DevTools 可逐一调试锚点布局回退",
+          "summary": "Matthias Rohmer 介绍 Chrome 157/158 的调试做法。Elements 可逐个强制 position-try-fallbacks 候选并高亮定位区域，也能强制 :buffering 和 :stalled 样式来检查视觉状态；后者不模拟真实网络。Sources 在有 ECMA-426 scope source map 时，可用源码变量名查看值或设置条件断点。",
+          "category": "quality",
+          "group": "quality",
+          "groupLabel": "前端质量与效率",
+          "digest_id": "2026-12-02",
+          "event_at": "2026-11-13",
+          "author": "Matthias Rohmer",
+          "urls": [
+            "https://developer.chrome.com/blog/new-in-devtools-december-2026"
+          ],
+          "limitation": "",
+          "rank": 18
+        },
+        {
+          "event_id": "github-tool-browser-use-browser-use",
+          "title": "GitHub 工具｜Browser Use 让代理在 Chromium 中运行页面流程",
+          "summary": "MIT 开源 Python 库，可让代理使用 Chromium 执行页面操作并读取结果，用于授权网页流程和测试。需 Python 3.11+、模型和浏览器；项目的托管云服务与库独立计费。",
+          "category": "github",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-02",
+          "event_at": null,
+          "urls": [
+            "https://github.com/browser-use/browser-use"
+          ],
+          "limitation": "",
+          "rank": 19
+        },
+        {
+          "event_id": "freebie-20261202-deepgram-starter",
+          "title": "免费资源｜Deepgram 给新账号 200 美元语音 API 试用余额",
+          "summary": "Deepgram Pay As You Go 新账号自助开通可获一次性 200 美元 API 余额，无需绑卡，额度不失效、不按周期刷新。Nova-3 等语音 API 按使用量和适用单价扣减，这不是通用大模型额度。",
+          "category": "freebie",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-02",
+          "event_at": null,
+          "urls": [
+            "https://deepgram.com/pricing"
+          ],
+          "limitation": "",
+          "rank": 20
+        }
+      ]
+    },
+    {
       "digest_id": "2026-12-01",
       "focus_event_id": "stepfun-step-5-flagship-api-20261130",
       "items": [
@@ -8540,6 +8867,24 @@
   ],
   "offers": [
     {
+      "provider": "Deepgram Pay As You Go",
+      "kind": "new_user_trial",
+      "kindLabel": "新用户试用，注意超额计费",
+      "status": "official_verified",
+      "models": [
+        "Nova-3"
+      ],
+      "other_models": [],
+      "quota": "新账号一次性 200 美元 API 余额，不按周期重置；按所用语音 API 与单价扣减。",
+      "conditions": "自助注册，开始无需绑卡；涵盖按需 API，Nova-3 为官方定价列出的示例。",
+      "expiry": "官网标明余额不失效。",
+      "privacy": "",
+      "caution": "不是 200 美元每月配额，也不是语言模型 token。",
+      "sources": [
+        "https://deepgram.com/pricing"
+      ]
+    },
+    {
       "provider": "Comet Opik Cloud Free",
       "kind": "recurring_free_api",
       "kindLabel": "周期性免费 API",
@@ -8956,40 +9301,6 @@
       ]
     },
     {
-      "provider": "Devin SWE-2 付费套餐限时免费使用",
-      "kind": "limited_time_free_coding_app",
-      "kindLabel": "官方免费计划，详见条件",
-      "status": "official_verified",
-      "models": [
-        "SWE-2 Medium",
-        "SWE-2 High",
-        "SWE-2 Max"
-      ],
-      "other_models": [],
-      "quota": "Pro 及更高自助付费套餐在 Devin Desktop 和 Devin CLI 中限时免费使用 SWE-2；未列本活动固定请求数或 Token 上限。",
-      "conditions": "适用于支持该模型的自助套餐及 Devin Desktop、CLI；不适用于 Devin Cloud 会话。付费套餐本身费用照常。",
-      "expiry": "免费至 2026 年 11 月 30 日，未明确截止时区；之后按每百万 token 输入 3 美元、输出 15 美元、缓存输入 0.30 美元计费。",
-      "caution": "不要与 SWE-2 Flash 的免费范围及截止日期混淆。",
-      "sources": [
-        "https://docs.devin.ai/desktop/models"
-      ]
-    },
-    {
-      "provider": "Kilo Enterprise 合约迁移优惠",
-      "kind": "limited_time_subscription_fee_waiver",
-      "kindLabel": "官方免费计划，详见条件",
-      "status": "official_verified",
-      "models": [],
-      "other_models": [],
-      "quota": "仅免 Kilo Enterprise 订阅费，不赠送 AI 推理额度；模型调用另行计费。席位按现有 Cursor Enterprise 合约席位 1:1 对应。",
-      "conditions": "面向持有效付费 Cursor Enterprise 合约的组织，须提交签署声明及仅含客户名称、档位、席位数和到期日的脱敏证明；由 Kilo 审核确认生效日期。优惠可调整或撤回，不取消或报销 Cursor 合约。",
-      "expiry": "申请截止 2026 年 11 月 30 日，获批优惠覆盖 Cursor 合约剩余期，最长 12 个月；未明确截止时区。",
-      "caution": "",
-      "sources": [
-        "https://kilo.ai/cursor-exodus"
-      ]
-    },
-    {
       "provider": "Kiro 首次升级 Pro 试用",
       "kind": "one_time_trial",
       "kindLabel": "一次性试用，需付款方式",
@@ -9188,25 +9499,6 @@
       ]
     },
     {
-      "provider": "Fish Audio S2.1 Pro Free",
-      "kind": "limited_time_free_api",
-      "kindLabel": "官方免费计划，详见条件",
-      "status": "official_verified",
-      "models": [
-        "s2.1-pro-free"
-      ],
-      "other_models": [],
-      "quota": "无硬性字符上限，受公平使用政策约束；没有公布独立的日/月总额度或重置安排。",
-      "conditions": "注册 Fish Audio 获取 API key，官方明确免绑卡；必须使用 s2.1-pro-free，s2.1-pro 为收费型号。地区限制未公布；超过 100 万美元 ARR 的产品须先联系厂商。",
-      "expiry": "免费至 2026 年 11 月 30 日，具体时刻及时区未公布。",
-      "privacy": "请求可能用于改进模型。",
-      "caution": "无 SLA 或延迟保证；不是无限并发，不保证所有商业场景适用。",
-      "sources": [
-        "https://fish.audio/blog/s2-1-pro-free-api/",
-        "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
-      ]
-    },
-    {
       "provider": "ZCode 新用户五天试用",
       "kind": "new_user_trial",
       "kindLabel": "新用户试用，注意超额计费",
@@ -9322,24 +9614,6 @@
       ]
     },
     {
-      "provider": "Fireworks Muse Glimmer 30B 免费SFT",
-      "kind": "limited_time_free_training",
-      "kindLabel": "官方免费计划，详见条件",
-      "status": "official_verified",
-      "models": [
-        "Muse Glimmer 30B"
-      ],
-      "other_models": [],
-      "quota": "Muse Glimmer 30B 的 SFT、DPO 和 RL 训练限时免费；官方未列统一训练 token 总额、任务数或重置周期。",
-      "conditions": "需要Fireworks账户；免信用卡。可通过网页Managed Training或Serverless Training API训练。推理和评估调用另行收费，地区限制未在活动页公布。",
-      "expiry": "2026年11月30日结束，精确时刻及时区未公布。",
-      "caution": "",
-      "sources": [
-        "https://fireworks.ai/blog/train-muse-glimmer-for-free",
-        "https://fireworks.ai/pricing"
-      ]
-    },
-    {
       "provider": "OpenRouter · Ling 3.2 Flash Free",
       "kind": "recurring_free_api",
       "kindLabel": "周期性免费 API",
@@ -9355,26 +9629,6 @@
       "caution": "",
       "sources": [
         "https://openrouter.ai/inclusionai/ling-3.2-flash:free",
-        "https://openrouter.ai/collections/free-models/"
-      ]
-    },
-    {
-      "provider": "OpenRouter · Recraft V4.1 Flash V2 Free",
-      "kind": "limited_time_free_image_api",
-      "kindLabel": "官方免费计划，详见条件",
-      "status": "official_verified",
-      "models": [
-        "recraft/recraft-v4.1-flash-v2:free"
-      ],
-      "other_models": [],
-      "quota": "免费变体共用每分钟 20 次、每日 50 次请求；失败尝试也计入日额度。累计购买 10 美元额度后提高至每日 1,000 次，容差门槛为 9 美元。",
-      "conditions": "需 OpenRouter 账户和 API key；:free 变体不要求购买额度。使用专用 Image API，仅文生图，不支持图像输入、styles或style references；支持1:1、4:3、3:4、16:9、9:16，单请求最多6张图。当前不支持 EU in-region routing，不等于禁止欧盟用户。",
-      "expiry": "官方标注 2026 年 11 月 28 日下线，未给精确时刻或时区。",
-      "privacy": "具体数据处理以所选提供商与账户路由设置为准，本页未公布统一留存期限。",
-      "caution": "",
-      "sources": [
-        "https://openrouter.ai/recraft/recraft-v4.1-flash-v2:free",
-        "https://openrouter.ai/docs/guides/overview/multimodal/image-generation",
         "https://openrouter.ai/collections/free-models/"
       ]
     }
