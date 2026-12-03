@@ -1,6 +1,330 @@
 {
   "issues": [
     {
+      "digest_id": "2026-12-03",
+      "focus_event_id": "google-gemini-4-live-live-translate",
+      "items": [
+        {
+          "event_id": "google-gemini-4-live-live-translate",
+          "title": "谷歌推出 Gemini 4 Live 和 Live Translate 两款语音模型",
+          "summary": "Gemini 4 Live 面向实时语音对话，可调思考档位，支持主动视频和 2,000 多种预设音色；Google 测得首段音频约 0.39 秒。Live Translate 为 70 多种语言提供语音到语音翻译，Google 测得起译降至 2 秒内，并加入回声抑制。两款开始在 Google AI Studio 和 Gemini Live API 推出。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-02T17:00:00Z",
+          "urls": [
+            "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+            "https://deepmind.google/models/model-cards/gemini-4-audio/",
+            "https://aistudio.google.com/docs/changelog",
+            "https://x.com/GoogleDeepMind/status/2128176059686248660"
+          ],
+          "limitation": "两项延迟均为 Google 在其评测中的测量。",
+          "rank": 1
+        },
+        {
+          "event_id": "zai-glm-5-4-standard-payg-api",
+          "title": "智谱 GLM-5.4 开放按量付费 API，价格沿用 5.3",
+          "summary": "GLM-5.4 现可在 Z.ai 按量 API 平台调用。模型支持图文输入和文本输出、100 万 token 上下文和最多 12.8 万 token 输出。每百万 token 输入 1.40 美元、缓存命中 0.26 美元、输出 4.40 美元。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-02T04:09:26.000Z",
+          "urls": [
+            "https://x.com/Zai_org/status/2127978422441767192",
+            "https://docs.z.ai/guides/llm/glm-5.4",
+            "https://docs.z.ai/guides/overview/pricing"
+          ],
+          "limitation": "这是按量 API 的新入口；此前 Coding Plan 已提供该型号。",
+          "rank": 2
+        },
+        {
+          "event_id": "ai2-molmoweb-2-visual-open-agent-family",
+          "title": "Ai2 正式公布 MolmoWeb 2 浏览器模型家族",
+          "summary": "三个档位为 4B、9B、27B，用网页画面和指令驱动长流程。Ai2 同时公布权重、训练数据、训练代码、数据生成流程和评测工具，供授权网站工作流或测试环境适配。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-02T16:24:46.632Z",
+          "urls": [
+            "https://x.com/allen_ai/status/2128163475713106245",
+            "https://allenai.org/blog/molmoweb2",
+            "https://huggingface.co/blog/allenai/molmoweb2",
+            "https://huggingface.co/allenai/molmoweb2_27B"
+          ],
+          "limitation": "",
+          "rank": 3
+        },
+        {
+          "event_id": "openai-dots-plus-global-multiplan-expansion",
+          "title": "ChatGPT Dots 面向 Plus 上线，扩大国家与地区覆盖",
+          "summary": "Dots 包含在 Plus、Pro、Business 计划内，在 ChatGPT 已支持的国家和地区扩大覆盖；Enterprise 默认开启，试用至 2027 年 1 月 13 日。移动端为 Plus、Pro、Business 增加单独入口、功能固定和 More 菜单。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-02T14:39:16.313Z",
+          "urls": [
+            "https://x.com/OpenAI/status/2128136924430991456",
+            "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+            "https://community.openai.com/t/dots-are-going-global-available-in-plus-pro-business-and-enterprise-worldwide/1424021"
+          ],
+          "limitation": "Dots 发起的 ChatGPT Work/Codex 仍使用原套餐额度。",
+          "rank": 4
+        },
+        {
+          "event_id": "tibo-global-reset-completed-next-planned-20261202",
+          "title": "Tibo 确认首轮 Codex 全局重置完成，并预告再重置",
+          "summary": "Tibo 表示首轮重置传播有所延迟、现已完成；他另预告计划在美西 12 月 2 日日终前再重置，未给具体时分。",
+          "category": "news",
+          "group": "tibo",
+          "groupLabel": "Tibo",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-02T04:44:12.784Z",
+          "urls": [
+            "https://x.com/thsottiaux/status/2127987172976529572"
+          ],
+          "limitation": "该帖确认首轮，不是第二轮完成公告；未逐项列出适用套餐或账户。",
+          "rank": 5
+        },
+        {
+          "event_id": "codex-cli-0-173-stable-policy-hooks-shared-mcp",
+          "title": "Codex CLI 0.173 正式版支持失败即拦截的工具钩子",
+          "summary": "命令和 MCP 同步钩子可设 onFailure:block，使钩子失败时不执行对应工具；MCP 默认复用连接，侧栏会随文件保存刷新，终端透传 Mermaid 和公式渲染，管理员可禁用守护进程更新。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-02T02:16:28Z",
+          "urls": [
+            "https://github.com/openai/codex/releases/tag/rust-v0.173.0"
+          ],
+          "limitation": "",
+          "rank": 6
+        },
+        {
+          "event_id": "openai-agents-python-1-0-alpha-3-codex-runtime",
+          "title": "OpenAI Agents Python 1.0 Alpha 将 Codex 引擎设为默认",
+          "summary": "预览版根命名空间 Agent/Runner 使用与 Codex CLI 同款运行循环，不再提供根命名空间后端切换。旧 Python 循环移到 openai_agents.classic，Realtime 独立模块。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-02T08:37:55Z",
+          "urls": [
+            "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3"
+          ],
+          "limitation": "目前为 GitHub 预览 wheel，未上 PyPI；既有会话不自动迁移。",
+          "rank": 7
+        },
+        {
+          "event_id": "openai-spacex-models-planned-grok-build",
+          "title": "Grok Build 将接入 OpenAI 的 Astra 和 Sol 6.2",
+          "summary": "Grok Build 与 OpenAI 分别宣布模型接入安排。Grok Build 点名 Astra 和 Sol 6.2，并表示仍提供其他厂商模型选项；双方未公布实际上线时点、账户覆盖或价格。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-02T23:46:02.102Z",
+          "urls": [
+            "https://x.com/build/status/2128274521883054094",
+            "https://x.com/OpenAI/status/2128275305320399293"
+          ],
+          "limitation": "",
+          "rank": 8
+        },
+        {
+          "event_id": "openai-salesforce-plugins-slack-voice-expansion",
+          "title": "OpenAI 扩大 Salesforce 插件 Beta，并预告 Slack Voice",
+          "summary": "扩展后的插件 Beta 含 Marketing Cloud、Revenue Cloud 和更多 Sales Cloud 操作。Business/Enterprise 管理员可开放或禁写；记录更新遵循既有权限并由用户审阅。双方还预告为 Slack Voice 引入 GPT-Live。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-02T21:12:32.660Z",
+          "urls": [
+            "https://x.com/OpenAI/status/2128235894683648028",
+            "https://openai.com/index/expanding-our-salesforce-partnership/"
+          ],
+          "limitation": "Slack Voice 属后续计划。",
+          "rank": 9
+        },
+        {
+          "event_id": "aws-anthropic-claude-ai-factories-managed-agents-preview",
+          "title": "AWS 增加 Claude 本地部署和 Bedrock 托管代理预览",
+          "summary": "Claude 可由 AWS AI Factories 在客户自有数据中心内通过 Bedrock 运行，推理输入输出留在当地。Claude Managed Agents 另作为公开预览，由 AWS 运维并使用 Bedrock 身份与治理控制。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-02T14:00:05.913Z",
+          "urls": [
+            "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+            "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws"
+          ],
+          "limitation": "本地部署为客户专用设施，由 AWS 建设并运营。",
+          "rank": 10
+        },
+        {
+          "event_id": "anthropic-claude-code-2-1-335-interrupt-hook",
+          "title": "Claude Code 2.1.335 增加中断钩子和云会话仓库技能",
+          "summary": "新 Interrupt 钩子区分用户、其他会话和系统导致的中断，云会话可加载仓库 .claude/skills。付费 CLI 可把远程 MCP 添加为 claude.ai 连接器；TypeScript SDK 用量可返回更精细的小数。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-03T00:17:36Z",
+          "urls": [
+            "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+            "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.335"
+          ],
+          "limitation": "",
+          "rank": 11
+        },
+        {
+          "event_id": "opencode-2-4-4-plugin-http-mock-session-link",
+          "title": "OpenCode 2.4.4 支持插件提供模型响应及跨服会话跳转",
+          "summary": "插件可在 session.http.request 中提供响应，适用于测试替身或自有网关。桌面端新增独立设置窗口、跨窗同步和主题实时预览；桌面和终端可按会话 ID 跨服务器跳转。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-03T00:37:51Z",
+          "urls": [
+            "https://github.com/anomalyco/opencode/releases/tag/v2.4.4"
+          ],
+          "limitation": "",
+          "rank": 12
+        },
+        {
+          "event_id": "vscode-1-149-wasm-highlight-pdf",
+          "title": "VS Code 1.149 预览 WASM 高亮，并加入 PDF 查看与比较",
+          "summary": "实验性 Rust/WASM TextMate 高亮在官方测试中对多数语言提速约 2 至 3 倍。新版可在编辑器里检索 PDF、查看大纲和并排比较；模型路由器可在界面中管理，代码评审可修改基准分支。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-02T14:32:49Z",
+          "urls": [
+            "https://github.com/microsoft/vscode/releases/tag/1.149.0",
+            "https://code.visualstudio.com/updates/v1_149"
+          ],
+          "limitation": "加速为官方高亮专项测试结果，不是编辑器总体性能。",
+          "rank": 13
+        },
+        {
+          "event_id": "nextjs-16-5-stable-navigation-prefetch",
+          "title": "Next.js 16.5 正式发布，Link 增加 navigation 预取模式",
+          "summary": "Link 增加 navigation 预取模式。相对导入按 next.config.ts 所在目录解析；Turbopack 默认启用 WebP，开发启动可增量更新 CSS。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-02T16:19:47Z",
+          "urls": [
+            "https://github.com/vercel/next.js/releases/tag/v16.5.0"
+          ],
+          "limitation": "",
+          "rank": 14
+        },
+        {
+          "event_id": "google-genai-3-7-sdk-argument-streaming",
+          "title": "Google GenAI JS 和 Python SDK 3.7 支持工具参数流式传输",
+          "summary": "两种语言的 SDK 加入工具参数流式处理、Interactions SystemInputStep、Agent Templates 与 agents.update，并可处理会话交互的重连信号。另新增语音文本规范化配置。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-03T00:07:20Z",
+          "urls": [
+            "https://github.com/googleapis/js-genai/releases/tag/v3.7.0",
+            "https://github.com/googleapis/python-genai/releases/tag/v3.7.0"
+          ],
+          "limitation": "",
+          "rank": 15
+        },
+        {
+          "event_id": "pydantic-ai-2-78-acp-hatchet-worklog",
+          "title": "Pydantic AI 2.78 为 Pax 加入 ACP，支持 Hatchet 后端",
+          "summary": "Pax 经 ACP 让客户端选择模型并查看外部上下文和工具卡。Hatchet 成为持久执行后端；WorkLog/ResetCompaction 保留可搜索的工作记录，StructuredJudge 可一次评估多项带类型的问题。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-02T16:07:21Z",
+          "urls": [
+            "https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0"
+          ],
+          "limitation": "",
+          "rank": 16
+        },
+        {
+          "event_id": "vue-core-suspense-main-dec2",
+          "title": "Vue 主分支修复 Suspense 切回旧分支时的异步竞态",
+          "summary": "未完成的分支被切走后，旧等待周期会失效，避免其异步子组件错误地解析一个已没有等待分支的边界，或拖住下一轮根分支切换。仓库新增两条回归场景；这是主分支提交。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-12-02T08:09:14Z",
+          "urls": [
+            "https://github.com/vuejs/core/commit/426ec6f3ecebe1ddcab69940342fab3482f7a8b2"
+          ],
+          "limitation": "",
+          "rank": 17
+        },
+        {
+          "event_id": "quality-gary-parker-playwright-reporter-outcome-20261123",
+          "title": "前端质量与效率｜Playwright 把重试次数和失败用例数分开",
+          "summary": "Gary Parker 在一组 13 条测试中对比两种统计：按 onTestEnd 累加失败尝试得到 8 次；在 onEnd 按 test.outcome() 汇总，最终为 2 条失败、2 条不稳定。启用单 worker 提前停止时，未执行项可与显式跳过一起归为 skipped，汇总还需标明测试是否跑完。",
+          "category": "quality",
+          "group": "quality",
+          "groupLabel": "前端质量与效率",
+          "digest_id": "2026-12-03",
+          "event_at": "2026-11-23",
+          "author": "Gary Parker",
+          "urls": [
+            "https://garyparker.dev/blog/writing-a-custom-playwright-reporter"
+          ],
+          "limitation": "",
+          "rank": 18
+        },
+        {
+          "event_id": "github-tool-vercel-streamdown",
+          "title": "GitHub 工具｜Streamdown 渲染逐段到达的 React Markdown",
+          "summary": "Streamdown 用于 React 流式 Markdown，处理传输时尚未闭合的标记，支持 GFM 表格，并可按需接入代码高亮、KaTeX、Mermaid 或 CJK 插件。Tailwind 项目需要让样式构建能扫描所装包。",
+          "category": "github",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-03",
+          "event_at": null,
+          "urls": [
+            "https://github.com/vercel/streamdown"
+          ],
+          "limitation": "",
+          "rank": 19
+        },
+        {
+          "event_id": "freebie-20261203-assemblyai-trial",
+          "title": "免费资源｜AssemblyAI 新账号提供 50 美元语音 API 试用",
+          "summary": "自助新账号无需绑卡，可一次性试用最多 50 美元的预录转录、语音理解或实时转录额度。官方估算最多 185 小时预录或 333 小时流式，使用同一余额；用完需手动升级，试用不含 LLM Gateway。",
+          "category": "freebie",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-03",
+          "event_at": null,
+          "urls": [
+            "https://www.assemblyai.com/pricing/",
+            "https://support.assemblyai.com/articles/5370767329-can-i-sign-up-for-free"
+          ],
+          "limitation": "",
+          "rank": 20
+        }
+      ]
+    },
+    {
       "digest_id": "2026-12-02",
       "focus_event_id": "amazon-ergo-1-0-open-weights-bedrock",
       "items": [
@@ -8866,6 +9190,23 @@
     }
   ],
   "offers": [
+    {
+      "provider": "AssemblyAI API Trial",
+      "kind": "new_user_trial",
+      "kindLabel": "新用户试用，注意超额计费",
+      "status": "official_verified",
+      "models": [],
+      "other_models": [],
+      "quota": "新账号一次性最多 50 美元语音额度。官方估算最高 185 小时预录或 333 小时流式，共用额度。",
+      "conditions": "自助注册试用，无需绑卡；涵盖预录语音转录、语音理解和流式 STT，实时最多 5 次新连接/分钟；不含 LLM Gateway，耗完须手动升级。",
+      "expiry": "一次性试用，不定期补发；本页未公布活动截止时点。",
+      "privacy": "",
+      "caution": "两类时长不是分别赠送。",
+      "sources": [
+        "https://www.assemblyai.com/pricing/",
+        "https://support.assemblyai.com/articles/5370767329-can-i-sign-up-for-free"
+      ]
+    },
     {
       "provider": "Deepgram Pay As You Go",
       "kind": "new_user_trial",
