@@ -1,6 +1,334 @@
 {
   "issues": [
     {
+      "digest_id": "2026-12-04",
+      "focus_event_id": "minimax-m4-api-flagship-launch",
+      "items": [
+        {
+          "event_id": "minimax-m4-api-flagship-launch",
+          "title": "MiniMax 发布 M4，API 已开放、权重待发布",
+          "summary": "M4 是原生多模态 MoE，2.74 万亿总参数、每 token 激活 660 亿，支持 100 万 token 上下文。已在 MiniMax API、M Plan 和 MiniMax Code 提供，技术报告已公开。 国际 API 每百万 token 输入 0.80 美元、输出 3.10 美元。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T15:15:47.802Z",
+          "urls": [
+            "https://x.com/MiniMax_AI/status/2128508504067436763",
+            "https://www.minimax.io/blog/m4",
+            "https://github.com/MiniMax-AI/MiniMax-M4",
+            "https://openrouter.ai/minimax/minimax-m4"
+          ],
+          "limitation": "官方另行安排权重发布，目前未给可下载权重或许可证。",
+          "rank": 1
+        },
+        {
+          "event_id": "ai2-molmo-3-open-vision-language",
+          "title": "Ai2 开放 Molmo 3 视觉语言模型，有 4B 和 8B 两档",
+          "summary": "Molmo 3 接受图像或视频，支持深度、表面法线、跨视图定位与原生分割。Ai2 提供两档权重、训练数据和代码。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T15:55:32.523Z",
+          "urls": [
+            "https://huggingface.co/blog/allenai/molmo3",
+            "https://allenai.org/blog/molmo3",
+            "https://huggingface.co/collections/allenai/molmo3",
+            "https://github.com/allenai/molmo3"
+          ],
+          "limitation": "",
+          "rank": 2
+        },
+        {
+          "event_id": "salesforce-sov-omni-1-mini-open-weights",
+          "title": "Salesforce 公布 SOV-Omni-1-Mini 语音模型及权重",
+          "summary": "31B 模型可接收语音和文字，输出文本或工具调用，按 Apache 2.0 发布。权重和推理示例可下载；语音到语音应用仍需接入单独的 TTS。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T16:34:16.159Z",
+          "urls": [
+            "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+            "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+          ],
+          "limitation": "",
+          "rank": 3
+        },
+        {
+          "event_id": "tether-visionpsy2-open-490m-850m",
+          "title": "Tether 开放 VisionPsy2，端侧版有 490M 和 850M 两档",
+          "summary": "两款小型视觉语言模型面向本地图片理解和文字识别。490M 是结构压缩版，850M 保留基础架构；团队提供适配 Transformers、vLLM、llama.cpp 和 QVAC SDK 的部署代码。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T05:01:31.806Z",
+          "urls": [
+            "https://huggingface.co/blog/qvac/visionpsy2-blog",
+            "https://tether.io/news/tethers-850m-vision-ai-model-outscored-larger-google-and-liquid-ai-models-in-tests/"
+          ],
+          "limitation": "",
+          "rank": 4
+        },
+        {
+          "event_id": "tibo-second-global-reset-confirmed-20261203",
+          "title": "Tibo 确认第二轮 Codex 全局额度重置完成",
+          "summary": "Tibo 发帖确认此前预告的第二轮重置已完成。帖子没有给实际开始时间、各套餐明细或个别账户结果。",
+          "category": "news",
+          "group": "tibo",
+          "groupLabel": "Tibo",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T07:47:17.115Z",
+          "urls": [
+            "https://x.com/thsottiaux/status/2128395632465576043"
+          ],
+          "limitation": "",
+          "rank": 5
+        },
+        {
+          "event_id": "codex-cli-exec-cloud-main-v0175-alpha28-source",
+          "title": "Codex CLI 主分支加入非交互云会话执行",
+          "summary": "合并后的 codex exec --cloud 可用已有 ChatGPT 登录开启或继续云端会话，并输出文本或 JSON；需要审批或人工补充时会返回错误。0.175.0-alpha.28 源码标签包含该变更，截至截稿仅有源码包，npm 仍为 alpha.27。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T22:19:49Z",
+          "urls": [
+            "https://github.com/openai/codex/pull/65586",
+            "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.27",
+            "https://github.com/openai/codex/releases/expanded_assets/rust-v0.175.0-alpha.28",
+            "https://registry.npmjs.org/@openai%2Fcodex"
+          ],
+          "limitation": "该改动未进入 alpha.27 或稳定版。",
+          "rank": 6
+        },
+        {
+          "event_id": "openai-node-python-api-key-monthly-spend-limit",
+          "title": "OpenAI SDK 支持项目密钥级月度开支上限",
+          "summary": "Node 7.69 与 Python 3.63 增加项目服务账号密钥的开支上限字段。可在服务账号密钥创建时设定上限，更新已有密钥时可改值或清空；响应包含限值和执行状态。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T05:40:45Z",
+          "urls": [
+            "https://github.com/openai/openai-node/releases/tag/v7.69.0",
+            "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+            "https://github.com/openai/openai-node/pull/3227",
+            "https://github.com/openai/openai-python/pull/4366"
+          ],
+          "limitation": "",
+          "rank": 7
+        },
+        {
+          "event_id": "vercel-ai-sdk-7-1-harnesses-workflow",
+          "title": "Vercel AI SDK 7.1 接入更多编码代理运行器",
+          "summary": "新增 Cline、Cursor、fx、Copilot 和 Grok Build 等适配；Codex 适配走应用服务器并可在轮内调节，实验性结构化决策支持选项、评分和定位框。WebSocket 聊天传输可按序号恢复，WorkflowAgent 增加非流式持久生成。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T20:32:53Z",
+          "urls": [
+            "https://github.com/vercel/ai/releases/tag/ai%407.1.0"
+          ],
+          "limitation": "",
+          "rank": 8
+        },
+        {
+          "event_id": "copilotkit-svelte-sdk-0-1-0-1",
+          "title": "CopilotKit 新增社区维护的 Svelte 5 SDK",
+          "summary": "SDK 提供流式聊天、前端工具与上下文、工具卡及人工审批，支持内联、弹窗和侧栏。随后 0.1.1 修 npm 启动及 SSR，并让组件同外部 createAgent 共享消息和状态。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T18:18:50Z",
+          "urls": [
+            "https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.0",
+            "https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.1"
+          ],
+          "limitation": "版本仍处 0.x；不含 A2UI 或音频输入。",
+          "rank": 9
+        },
+        {
+          "event_id": "vue-3-5-47-stable-suspense-backport",
+          "title": "Vue 3.5.47 稳定版带入 Suspense 异步竞态修复",
+          "summary": "稳定版本已包含此前主分支合入的修复：切回原分支时使被丢弃的异步等待周期失效，防止旧依赖阻挡后续分支更新。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T07:08:42Z",
+          "urls": [
+            "https://github.com/vuejs/core/releases/tag/v3.5.47",
+            "https://github.com/vuejs/core/commit/426ec6f3ecebe1ddcab69940342fab3482f7a8b2"
+          ],
+          "limitation": "",
+          "rank": 10
+        },
+        {
+          "event_id": "playwright-trace-json-inspection-main-44459",
+          "title": "Playwright 主分支为 Trace 命令加入 JSON 和诊断汇总",
+          "summary": "四个 Trace 检视命令增加 JSON 输出，并新增 trace summary。动作错误计数依据 trace 中记录的动作，不作为测试通过与否；响应头成功后传输失败仍计入失败请求。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T03:46:14Z",
+          "urls": [
+            "https://github.com/microsoft/playwright/pull/44459"
+          ],
+          "limitation": "已合并主分支，尚不代表稳定发布。",
+          "rank": 11
+        },
+        {
+          "event_id": "storybook-11-0-2-axe-pointer-reset",
+          "title": "Storybook 11.0.2 改进可访问性插件与组件测试",
+          "summary": "Vite 预打包 axe-core；Vitest 插件由每个 story 重置指针改为每页重置。React docgen 重新追踪组件依赖文件变更。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T12:57:38Z",
+          "urls": [
+            "https://github.com/storybookjs/storybook/releases/tag/v11.0.2"
+          ],
+          "limitation": "",
+          "rank": 12
+        },
+        {
+          "event_id": "google-adk-python-2-16-grounding-workflow-retry",
+          "title": "Google ADK Python 2.16 加入事实校验插件与子任务重试",
+          "summary": "实验性 GroundingPlugin 支持按会话或轮次检查依据。静态 Workflow 可原位重试失败子任务，不打断并行分支；优化器可遍历代理树参数并以多目标评分。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T19:30:36Z",
+          "urls": [
+            "https://github.com/google/adk-python/releases/tag/v2.16.0"
+          ],
+          "limitation": "",
+          "rank": 13
+        },
+        {
+          "event_id": "mastra-core-1-87-tenant-scheduled-signals",
+          "title": "Mastra Core 1.87 支持租户隔离的定时任务",
+          "summary": "定时任务可从其他进程触发调度。代理待处理信号可持久化，共享 Postgres 或 LibSQL 时能跨进程读取；内存方式仍仅限当前进程。知识导入增加可选的批处理。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T01:00:05Z",
+          "urls": [
+            "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.87.0"
+          ],
+          "limitation": "",
+          "rank": 14
+        },
+        {
+          "event_id": "pi-1-8-stateless-mcp",
+          "title": "Pi 1.8 增加无状态 MCP 支持",
+          "summary": "现有服务默认仍先初始化，遇到协议拒绝可回退到无状态模式；也可明确选协议版本。mcp.json 增加编辑器 schema，扩展可统计子代理用量。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T12:41:14Z",
+          "urls": [
+            "https://github.com/earendil-works/pi/releases/tag/v1.8.0"
+          ],
+          "limitation": "",
+          "rank": 15
+        },
+        {
+          "event_id": "anthropic-claude-code-2-1-336-enterprise-hooks",
+          "title": "Claude Code 2.1.336 增加企业集中管理钩子",
+          "summary": "企业管理员可统一配置 hooks 和状态栏；云连接可设定自定义基础 URL。Remote Control 可回复同进程队友的审批，TypeScript SDK 会把过大的上传拆成更小片段。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T20:16:11Z",
+          "urls": [
+            "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+            "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.336"
+          ],
+          "limitation": "",
+          "rank": 16
+        },
+        {
+          "event_id": "qwen-code-0-29-3-stoppable-hosted-runs",
+          "title": "Qwen Code 0.29.3 在 Web Shell 提供停止入口",
+          "summary": "Web Shell 在流式运行时可点击停止，长对话输入区可定位需审批的托管运行。只拉取模式的运行池可借对象存储预览托管扩展，领取时限覆盖运行准备。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-03T04:05:06Z",
+          "urls": [
+            "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3"
+          ],
+          "limitation": "",
+          "rank": 17
+        },
+        {
+          "event_id": "quality-wcag22-edikka-playwright-20261202",
+          "title": "前端质量与效率｜用 Playwright 对照 WCAG 2.2 有缺陷页与修正版",
+          "summary": "Bertrand Morel 在虚构商店对 六种规则各造一组有缺陷页和修正版，两语种、两宽度共执行 48 个 Chromium 用例，另做 24 次操作后扫描。一次 16×16 CSS 像素按钮、中心距 20 像素的样例中，axe 报目标尺寸问题，IBM 扫描器未报；焦点遮挡样例的命中结果相反。",
+          "category": "quality",
+          "group": "quality",
+          "groupLabel": "前端质量与效率",
+          "digest_id": "2026-12-04",
+          "event_at": "2026-12-02",
+          "author": "Bertrand Morel",
+          "urls": [
+            "https://www.edikka.com/en/insights/web-development/wcag-22-developer-guide-tests",
+            "https://www.edikka.com/en/library/wcag22-developer-lab"
+          ],
+          "limitation": "",
+          "rank": 18
+        },
+        {
+          "event_id": "github-tool-a2ui-project-a2ui",
+          "title": "GitHub 工具｜A2UI 让代理输出可逐步渲染的界面数据",
+          "summary": "开源协议以数据描述组件，代理侧可校验并编译为流式消息，前端用预先允许的组件目录逐步渲染。项目提供 React、Angular、Lit、Flutter 等示例或适配路径。",
+          "category": "github",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-04",
+          "event_at": null,
+          "urls": [
+            "https://github.com/a2ui-project/a2ui",
+            "https://a2ui.org/concepts/sdks/"
+          ],
+          "limitation": "",
+          "rank": 19
+        },
+        {
+          "event_id": "freebie-scaledown-december-cdm-2026",
+          "title": "免费资源｜ScaleDown 五款专用 API 模型在 12 月免费",
+          "summary": "公开文档列出分类、抽取、工具调用、摘要和上下文压缩五类专用模型，12 月可免费使用。需自助注册并在控制台生成 API key；活动未给出精确终止时刻或统一用量上限。",
+          "category": "freebie",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-04",
+          "event_at": null,
+          "urls": [
+            "https://docs.scaledown.ai/introduction",
+            "https://docs.scaledown.ai/quickstart",
+            "https://scaledown.ai/pricing/"
+          ],
+          "limitation": "",
+          "rank": 20
+        }
+      ]
+    },
+    {
       "digest_id": "2026-12-03",
       "focus_event_id": "google-gemini-4-live-live-translate",
       "items": [
@@ -9190,6 +9518,29 @@
     }
   ],
   "offers": [
+    {
+      "provider": "ScaleDown 12 月专用模型免费",
+      "kind": "limited_time_free_api",
+      "kindLabel": "官方免费计划，详见条件",
+      "status": "official_verified",
+      "models": [
+        "Classify",
+        "Extract",
+        "Toolcall",
+        "Summarize",
+        "Compress"
+      ],
+      "other_models": [],
+      "quota": "官网开发文档明确 12 月免费；当前文档未公布统一请求上限或刷新周期。",
+      "conditions": "需注册或登录并在仪表板生成 API key；限 ScaleDown 自有 API，五类接口接入方式并不完全相同。",
+      "expiry": "活动覆盖 2026 年 12 月；官方文档未列截止时刻和时区。",
+      "privacy": "",
+      "caution": "未将旧定价版本中的限速、用量或续期口径作为当前条款。",
+      "sources": [
+        "https://docs.scaledown.ai/introduction",
+        "https://docs.scaledown.ai/quickstart"
+      ]
+    },
     {
       "provider": "AssemblyAI API Trial",
       "kind": "new_user_trial",
