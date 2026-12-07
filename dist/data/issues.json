@@ -1,6 +1,330 @@
 {
   "issues": [
     {
+      "digest_id": "2026-12-07",
+      "focus_event_id": "qwen4-35b-a3b-open-weights",
+      "items": [
+        {
+          "event_id": "qwen4-35b-a3b-open-weights",
+          "title": "阿里通义开放 Qwen4-35B-A3B 权重，支持图像、视频和百万上下文",
+          "summary": "Qwen4-35B-A3B 采用 Apache 2.0，开放 BF16 和 FP8 权重。模型接收文字、图像和视频，输出文本，原生上下文 1,048,576 token。35B 指模型主干，另有约 20B 的 n-gram 嵌入和约 2B 的多 token 预测参数。首日提供 Transformers、llama.cpp、vLLM 和 SGLang 等运行支持；Qwen Cloud 也提供同名 API。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-04T02:06:17.213Z",
+          "urls": [
+            "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+            "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "https://huggingface.co/blog/qwen4",
+            "https://github.com/QwenLM/Qwen4",
+            "https://www.qwencloud.com/models/qwen4-35b-a3b"
+          ],
+          "limitation": "",
+          "rank": 1
+        },
+        {
+          "event_id": "black-forest-labs-flung-8b-announcement",
+          "title": "Black Forest Labs 发布 FLUNG 8B 语言流模型，开放非商用权重",
+          "summary": "FLUNG 是 Black Forest Labs 的文本模型，约 79 亿参数，算入嵌入后约 90 亿。它从噪声起草 128 token，再并行细化，官方在 32 步加提前停止的配置中报告每次前向计算最多生成 6.5 token。这个指标按前向次数计算。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-04T17:52:05.962Z",
+          "urls": [
+            "https://x.com/bfl_ai/status/2128910226787344455",
+            "https://bfl.ai/research/flung",
+            "https://huggingface.co/black-forest-labs/flung-8b"
+          ],
+          "limitation": "模型权重和推理代码按 CC BY-NC 4.0 发布；模型卡将用途限定为非商业研究。",
+          "rank": 2
+        },
+        {
+          "event_id": "magicpath-juice-1-research-preview",
+          "title": "MagicPath 发布设计模型 Juice-1，可输出带图的独立 HTML",
+          "summary": "Juice-1 面向网页与界面设计，从描述生成单个 HTML 文档及配套图像。网页预览可直接创建项目；平台提供异步生成 API，也发布可接入 Codex 或 Claude 的代理插件和 MCP 服务。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-04T17:39:57.841Z",
+          "urls": [
+            "https://x.com/skirano/status/2128907172826288167",
+            "https://tryjuice.ai/manifesto",
+            "https://tryjuice.ai/platform/docs/agents",
+            "https://tryjuice.ai/platform/docs"
+          ],
+          "limitation": "当前为研究预览。平台生成按积分计费，发起请求需有足够余额。",
+          "rank": 3
+        },
+        {
+          "event_id": "codex-cli-0-174-cloud-tui-stable",
+          "title": "Codex CLI 0.174 正式版支持在终端启动和恢复云会话",
+          "summary": "原先出现在 alpha 的交互式云会话入口进入稳定版。`codex --cloud` 新开云会话，`codex resume --cloud` 恢复；新会话可用 `--env` 指定环境，CLI 记住每个项目的选择。任务中心汇集本地与已连云任务，支持的宽终端启用 `features.tui_workspace` 后可把任务列表固定到对话旁。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-04T02:05:06Z",
+          "urls": [
+            "https://github.com/openai/codex/releases/tag/rust-v0.174.0"
+          ],
+          "limitation": "",
+          "rank": 4
+        },
+        {
+          "event_id": "tibo-sf-chatgpt-hackathon-api-credit-prize-1m",
+          "title": "Tibo 将旧金山 ChatGPT 插件黑客松奖池上调至 100 万美元 API 额度",
+          "summary": "OpenAI 与 Cerebral Valley 将于 12 月 10 日在旧金山举办 Built for ChatGPT Hackathon，主题是 ChatGPT 插件。Tibo 引用 OpenAI Developers 最初公布的 10 万美元奖池，将金额改为 100 万美元；主办方活动页确认奖品为 OpenAI API 额度。",
+          "category": "news",
+          "group": "tibo",
+          "groupLabel": "Tibo",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-04T05:11:24.397Z",
+          "urls": [
+            "https://x.com/thsottiaux/status/2128718792188703039",
+            "https://events.cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon"
+          ],
+          "limitation": "仅限线下，个人或最多三人组队申请，需经审核获邀。",
+          "rank": 5
+        },
+        {
+          "event_id": "qwen-code-0-29-5-session-javascript-tool-mode",
+          "title": "Qwen Code 0.29.5 让同一会话的 JavaScript 工具共享运行时",
+          "summary": "JavaScript REPL 工具模式在一个活跃会话内复用 QuickJS 实例。托管会话也可选用受限 Shell，使用只读镜像、独立临时存储且无网络。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-06T15:11:43Z",
+          "urls": [
+            "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5"
+          ],
+          "limitation": "",
+          "rank": 6
+        },
+        {
+          "event_id": "claude-code-2-1-337-review-rules-git-install",
+          "title": "Claude Code 2.1.337 可从 Git 地址安装插件，修复审阅规则漏载",
+          "summary": "`/plugin install` 可接收 `git@`、HTTPS 地址或 `owner/repo`。此次还修复部分大型仓库、较大的规则和含括号路径下的 `REVIEW.md` 加载问题，以及 Windows Git Bash 在特定第三方提供商和设置下执行长命令失败的问题。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-04T19:25:32Z",
+          "urls": [
+            "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+          ],
+          "limitation": "",
+          "rank": 7
+        },
+        {
+          "event_id": "opencode-2-4-5-mcp-reconnect",
+          "title": "OpenCode 2.4.5 在 MCP 断连时保留工具，调用时自动重连",
+          "summary": "MCP 服务掉线后工具仍出现在工具列表，下次调用时重连。新会话使用已保存的工具列表启动；桌面端新增可点击、按数字键或自填的提问界面。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-04T23:55:08Z",
+          "urls": [
+            "https://github.com/anomalyco/opencode/releases/tag/v2.4.5"
+          ],
+          "limitation": "",
+          "rank": 8
+        },
+        {
+          "event_id": "github-copilot-cli-1-0-121-zip-plugins",
+          "title": "GitHub Copilot CLI 1.0.121 支持 ZIP 插件和可选 SHA-256 校验",
+          "summary": "插件市场支持从 HTTPS ZIP 安装插件并配置可选校验；24 小时或更久后的额度重置时刻使用本地时区，MCP 列表订阅恢复被拒时连接继续保留。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-04T17:16:46Z",
+          "urls": [
+            "https://github.com/github/copilot-cli/releases/tag/v1.0.121"
+          ],
+          "limitation": "",
+          "rank": 9
+        },
+        {
+          "event_id": "openai-sdk-beta-agents-memory-history",
+          "title": "OpenAI Go、Python 和 Node SDK 新增 Beta Agents 记忆与历史存储",
+          "summary": "Go 4.3、Python 3.64 和 Node 7.70 为 Beta Agents 加入记忆与历史接口，用于持久化带修订记录的笔记和历史数据。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-05T02:58:56Z",
+          "urls": [
+            "https://github.com/openai/openai-go/releases/tag/v4.3.0",
+            "https://github.com/openai/openai-python/releases/tag/v3.64.0",
+            "https://github.com/openai/openai-node/releases/tag/v7.70.0"
+          ],
+          "limitation": "接口位于 Beta Agents 命名空间。",
+          "rank": 10
+        },
+        {
+          "event_id": "openai-go-sdk-organization-admin-settings",
+          "title": "OpenAI Go SDK 4.2 支持管理组织资料、服务档位和密钥创建策略",
+          "summary": "组织管理员可通过 Go SDK 管理显示名和简介、控制项目可用的可选服务档位，并管理是否允许创建用户或服务账号的项目密钥。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-04T20:17:10Z",
+          "urls": [
+            "https://github.com/openai/openai-go/releases/tag/v4.2.0",
+            "https://developers.openai.com/api/docs/changelog"
+          ],
+          "limitation": "组织管理接口需要 Admin API key。",
+          "rank": 11
+        },
+        {
+          "event_id": "openai-completions-costs-completion-window-sdk",
+          "title": "OpenAI Python 和 Node SDK 可按完成窗口分组 Completions 用量与费用",
+          "summary": "Python 3.65 和 Node 7.71 让使用批处理的团队按 completion window 分组查看 Completions 用量与费用。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-05T04:19:10Z",
+          "urls": [
+            "https://github.com/openai/openai-python/releases/tag/v3.65.0",
+            "https://github.com/openai/openai-node/releases/tag/v7.71.0"
+          ],
+          "limitation": "",
+          "rank": 12
+        },
+        {
+          "event_id": "pnpm-12-27-github-release-binaries",
+          "title": "pnpm 12.27 可从 GitHub Releases 安装命令行工具",
+          "summary": "项目可直接从 GitHub Releases 安装不在 Aqua 注册表里的命令行工具，存在多个平台包时可在 `ghReleaseTools` 指定资产和命令。Windows 的相应 `.exe` 放在 `node_modules/.bin`，与 `.cmd` 入口并存，便于 Cargo 或 rustc 调用。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-04T14:07:33Z",
+          "urls": [
+            "https://github.com/pnpm/pnpm/releases/tag/v12.27.0"
+          ],
+          "limitation": "",
+          "rank": 13
+        },
+        {
+          "event_id": "vue-3-6-rc18-hydration-vapor-fixes",
+          "title": "Vue 3.6 RC.18 修复 `v-show` 水合及 Vapor 事件和表单双向绑定",
+          "summary": "修复 `v-show` 在水合后恢复显示状态、Vapor 循环内动态事件绑定和初始 `v-model` 值晚于 mounted 钩子等问题。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-04T07:55:46Z",
+          "urls": [
+            "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.18",
+            "https://github.com/vuejs/core/blob/v3.6.0-rc.18/CHANGELOG.md"
+          ],
+          "limitation": "3.6 候选版。",
+          "rank": 14
+        },
+        {
+          "event_id": "nextjs-16-6-canary-5-mcp-dev-discovery",
+          "title": "Next.js 16.6 Canary 在开发启动时显示 MCP 端点",
+          "summary": "Canary.5 在 `next dev` 输出 MCP 端点，不连浏览器也可报告配置警告；同版默认开启 Canary 的 Turbopack 工作树缓存种子。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-05T23:42:56Z",
+          "urls": [
+            "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.5"
+          ],
+          "limitation": "适用于 Canary 通道；稳定版的默认值未由此变更。",
+          "rank": 15
+        },
+        {
+          "event_id": "langfuse-4-94-model-access-and-trace-sharing",
+          "title": "Langfuse 4.94 加入网关模型访问策略，公开追踪前增加确认",
+          "summary": "AI Gateway 增加模型访问策略；追踪表可选用元数据键作为列；公开会话或追踪之前显示确认，以区分项目内可见与公开分享。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-04T10:53:21Z",
+          "urls": [
+            "https://github.com/langfuse/langfuse/releases/tag/v4.94.0"
+          ],
+          "limitation": "",
+          "rank": 16
+        },
+        {
+          "event_id": "pydantic-ai-2-79-convertfiles-and-read-limits",
+          "title": "Pydantic AI 2.79 可把模型不支持的图像转为 JPEG 或 PNG",
+          "summary": "`ConvertFiles` 提供图像格式转换。`FileSystem(max_media_bytes=…)` 可限制 `read_file` 直接返回的图像、PDF 或视频大小。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-04T21:37:44Z",
+          "urls": [
+            "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0"
+          ],
+          "limitation": "",
+          "rank": 17
+        },
+        {
+          "event_id": "quality-currents-playwright-retain-failed-attempt-20261204",
+          "title": "前端质量与效率｜Playwright 重试通过后，如何保留首轮失败的证据",
+          "summary": "Walter Galvão（Currents，12 月 4 日）解释了两种 Trace 策略的差别。`on-first-retry` 录的是第一次重试；如果首轮失败、重试通过，文件只记录通过那轮。`retain-on-failure` 在每次尝试时先录制，最后保留失败尝试的文件。文章用 JSON 报告里的逐次状态和错误，结合失败 Trace 与 CI 日志，区分浏览器崩溃、服务没启动、断言失败等线索。",
+          "category": "quality",
+          "group": "quality",
+          "groupLabel": "前端质量与效率",
+          "digest_id": "2026-12-07",
+          "event_at": "2026-12-04",
+          "author": "Walter Galvão",
+          "urls": [
+            "https://currents.dev/posts/playwright-test-failure-analysis-flaky-real-or-infra",
+            "https://playwright.dev/docs/test-use-options"
+          ],
+          "limitation": "逐次录制会增加执行开销；重试通过只描述最后结果。",
+          "rank": 18
+        },
+        {
+          "event_id": "github-tool-shuaimxu-happyhands",
+          "title": "GitHub 工具｜HappyHands 用浏览器截图审查编码代理改动",
+          "summary": "本地工作台从 Chrome 或 Edge 截取项目实际预览；代理可按诊断范围在隔离的 Git worktree 修复，再对照前后截图交由用户决定。",
+          "category": "github",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-07",
+          "event_at": null,
+          "urls": [
+            "https://github.com/ShuaiMXu/happyhands",
+            "https://github.com/ShuaiMXu/happyhands/releases/tag/v1.1.1"
+          ],
+          "limitation": "Alpha；运行需要 Node.js 22.15+、Git、兼容浏览器和编码代理的模型访问。",
+          "rank": 19
+        },
+        {
+          "event_id": "freebie-trae-china-kuka-t-december-2026",
+          "title": "免费资源｜TRAE 中国版个人用户每天可限额免费用 Kuka-T",
+          "summary": "TRAE 中国版个人客户端限额免费提供匿名模型 Kuka-T。新老账号、免费及付费用户都可参加，每日在账号限额内扣 0 积分。次数由设备和会话共用，每天北京时间 00:00 重置、不累计。付费仅影响排队优先级，官方未公布每日具体次数。",
+          "category": "freebie",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-07",
+          "event_at": null,
+          "urls": [
+            "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial"
+          ],
+          "limitation": "到 12 月 17 日 12:00（北京时间），企业版不参加。",
+          "rank": 20
+        }
+      ]
+    },
+    {
       "digest_id": "2026-12-04",
       "focus_event_id": "minimax-m4-api-flagship-launch",
       "items": [
@@ -9518,6 +9842,24 @@
     }
   ],
   "offers": [
+    {
+      "provider": "TRAE 中国版 Kuka-T 限时免费",
+      "kind": "limited_time_free_api_and_coding",
+      "kindLabel": "限时免费 API / 编程",
+      "status": "official_verified",
+      "models": [
+        "Kuka-T"
+      ],
+      "other_models": [],
+      "quota": "每日使用次数上限未公开。额度内扣 0 积分；同一账号的设备和会话共享额度，北京时间每日 00:00 重置，不累计。",
+      "conditions": "在 TRAE 中国版个人客户端中选择 Kuka-T，对个人版新老、免费和付费账号开放，企业版不参加。无需购买套餐；付费仅影响排队优先级。",
+      "expiry": "2026 年 12 月 17 日 12:00（北京时间）",
+      "privacy": "活动规则未另列数据处理条件。",
+      "caution": "",
+      "sources": [
+        "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial"
+      ]
+    },
     {
       "provider": "ScaleDown 12 月专用模型免费",
       "kind": "limited_time_free_api",
