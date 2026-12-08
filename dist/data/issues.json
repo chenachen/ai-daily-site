@@ -1,6 +1,298 @@
 {
   "issues": [
     {
+      "digest_id": "2026-12-08",
+      "focus_event_id": "vidu-s3-avatar-editing-weight-release",
+      "items": [
+        {
+          "event_id": "vidu-s3-avatar-editing-weight-release",
+          "title": "生数科技开放 Vidu S3 数字人和实时视频编辑权重",
+          "summary": "Avatar 接收语音或文字指令和参考图，持续生成口型同步和身体动作；Editing 用文字和参考图修改摄像头画面或现有视频，沿用源视频的运动。官方模型卡列出 Pro 的 W4A8 和 Mini 的 INT8 量化导出。仓库 Studio 配置使用八块 NVIDIA GPU，建议每块至少 32 GB 显存；离线 CLI 示例使用四块 GPU。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-07T14:05:24.434Z",
+          "urls": [
+            "https://x.com/ViduAI_official/status/2129940341440786600",
+            "https://huggingface.co/GensPI/Vidu-S3",
+            "https://github.com/shengshu-ai/Vidu-S3/commit/73e7f25137333459ab7d7598087ef11981b1db2b",
+            "https://huggingface.co/GensPI/Vidu-S3/blob/main/LICENSE"
+          ],
+          "limitation": "采用自定义社区许可。美国、欧盟、英国、韩国使用须另获书面授权；基于模型的相关产品和服务年收入超过 100 万美元也须另行取得商用授权。",
+          "rank": 1
+        },
+        {
+          "event_id": "azure-speech-llm-11-2026-103-languages",
+          "title": "微软 Azure Speech LLM 11-2026 将转写覆盖扩至 103 种语言",
+          "summary": "语音转写增加豪萨语、约鲁巴语、塔吉克语、马达加斯加语等语言及地区变体。接口仍使用 Azure 快速转写 API 的增强模式，模型升级在服务端滚动部署，无需替换 SDK 或现有请求代码。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-07T18:02:11Z",
+          "urls": [
+            "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/"
+          ],
+          "limitation": "",
+          "rank": 2
+        },
+        {
+          "event_id": "meta-muse-eu-rollout-20261207",
+          "title": "Meta 开始在欧盟提供个人代理 Muse",
+          "summary": "Muse 在欧盟开放，支持连接邮件、日历及合作服务来处理任务，也可连接 Meta 账号生态中的服务；用户可选连接项。Meta 提供免费入口及提高用量的可选付费方案，眼镜支持列为后续计划。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-07T14:00:55Z",
+          "urls": [
+            "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+          ],
+          "limitation": "",
+          "rank": 3
+        },
+        {
+          "event_id": "codex-cli-0-176-alpha-37-dot-tui",
+          "title": "Codex CLI 0.176 预览加入终端 Dot 会话入口",
+          "summary": "本地 Codex 会话以 ChatGPT 登录后，可在实验开关下用 /dot 或通过代理任务中心打开个人或共享 Dot。切换回编码时保留原线程；返回 Dot 会话时保留草稿。应用服务器另在 v2 Turn 通知和相应历史记录中携带可选的 clientTurnId。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-07T22:36:11Z",
+          "urls": [
+            "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37",
+            "https://github.com/openai/codex/pull/66228",
+            "https://github.com/openai/codex/pull/66236"
+          ],
+          "limitation": "features.tui_dots 为开发中开关；此版本为 alpha，稳定版仍为 0.174.0。",
+          "rank": 4
+        },
+        {
+          "event_id": "copilotkit-angular-0-7-native-generative-ui",
+          "title": "CopilotKit Angular 0.7 增加原生生成式 UI 和 MCP Apps 全屏",
+          "summary": "Angular 接入 A2UI 1.0，代理可以把组件渲染到对话或页面指定位置。MCP 小部件可在浏览器原生 dialog 中进入全屏并保留挂载状态；可选择将选中项等状态带入下一轮。默认不向模型共享小部件状态，WebMCP 默认批量发布也关闭。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-07T12:59:56Z",
+          "urls": [
+            "https://github.com/CopilotKit/CopilotKit/releases/tag/angular/v0.7.0"
+          ],
+          "limitation": "",
+          "rank": 5
+        },
+        {
+          "event_id": "openai-images-edit-moderation-cli-python-20261207",
+          "title": "OpenAI API CLI 与 Python SDK 新增图像编辑审核参数",
+          "summary": "OpenAI API CLI 1.63.0 的图像编辑可显式传入 moderation，Python SDK 3.66.0 同样接入。不显式传参沿用 API 默认。同日 CLI 1.62.0 暴露 image.context_compression；默认自动，显式开启取决于模型支持，也可关闭。CLI 1.63.1 更新到 Go SDK v4 并保留本地 HTTP 支持。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-07T20:02:23Z",
+          "urls": [
+            "https://github.com/openai/openai-cli/releases/tag/v1.63.0",
+            "https://github.com/openai/openai-python/releases/tag/v3.66.0",
+            "https://github.com/openai/openai-cli/releases/tag/v1.62.0",
+            "https://github.com/openai/openai-cli/releases/tag/v1.63.1",
+            "https://github.com/openai/openai-cli/pull/916",
+            "https://github.com/openai/openai-cli/pull/901"
+          ],
+          "limitation": "",
+          "rank": 6
+        },
+        {
+          "event_id": "openai-agents-python-1-0-alpha-5-env",
+          "title": "OpenAI Agents SDK Python 1.0 alpha.5 调整沙箱环境继承",
+          "summary": "新参数控制沙箱命令及命令钩子读取执行器环境变量的范围。默认 core 只传核心变量；显式 all 仍排除 SDK 和运行时保留变量。Stdio MCP 服务器的环境配置单独管理。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-07T19:05:24Z",
+          "urls": [
+            "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5"
+          ],
+          "limitation": "这是 1.0 alpha，仍以 openai-agents 包名分发。",
+          "rank": 7
+        },
+        {
+          "event_id": "storybook-11-0-3-change-detection",
+          "title": "Storybook 11.0.3 改进大项目编辑后的变更检测",
+          "summary": "更新修复带非 ASCII 名称的文件识别，并优化编辑后开发服务器的变更扫描。维护者发布记录中的大项目样例，编辑后停顿由 39 秒降至约 2.2 秒；doctor 将同一包的多项提醒合并。Vue 3 Vite 只对裸 vue 模块名设置别名。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-07T12:06:13Z",
+          "urls": [
+            "https://github.com/storybookjs/storybook/releases/tag/v11.0.3"
+          ],
+          "limitation": "",
+          "rank": 8
+        },
+        {
+          "event_id": "qwen-code-0-29-6-subagent-max-turns",
+          "title": "Qwen Code 0.29.6 为扩展子代理增加模型轮次上限",
+          "summary": "maxTurns 在扩展配置校验后作为单轮模型交互上限执行。Hosted Harness 更快关闭已失效会话持有者的排队请求，恢复中的任务计入轮次上限，并减少文本流写入日志的次数。VS Code 扩展还修复 Linux 自带 CLI 运行与制品预览。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-07T16:11:35Z",
+          "urls": [
+            "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6"
+          ],
+          "limitation": "",
+          "rank": 9
+        },
+        {
+          "event_id": "claude-code-2-1-339-haiku-and-session",
+          "title": "Claude Code 2.1.339 扩展 Haiku 5.5 渠道并修复恢复会话重复计费",
+          "summary": "Claude Code 为 Bedrock、Vertex 和 Foundry 用户增加 Haiku 5.5 模型选择。跨账号或组织续聊前开始提示，以便退出、换登录或在副本中继续。Code Mode 可用 Remote Control、/background、/fork；更新同时修复混合换行文件被 Edit 整体改写。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-07T21:23:46Z",
+          "urls": [
+            "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
+          ],
+          "limitation": "",
+          "rank": 10
+        },
+        {
+          "event_id": "gemini-cli-0-72-1-search-abort",
+          "title": "Gemini CLI 0.72.1 为网页搜索加上超时并在取消后停止重试",
+          "summary": "此补丁把网页搜索超时与取消后停止重试的修复带入 0.72 稳定分支；用户中止和超时退出会结束该调用。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-07T09:17:40Z",
+          "urls": [
+            "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+            "https://github.com/google-gemini/gemini-cli/commit/d2d10b90a3213704c77c31b58cbb5669cfdadecd"
+          ],
+          "limitation": "",
+          "rank": 11
+        },
+        {
+          "event_id": "nextjs-16-6-canary-7-to-9-lazy-hmr-image",
+          "title": "Next.js 16.6 Canary 默认延迟加载动态导入并改进热更新",
+          "summary": "Canary.7 在开发时默认按需加载动态导入，并在新页面 WebSocket 比旧连接先建立时保持 HMR。Canary.9 取消 experimental.cachedNavigations，为已加载的 next/image 候选资源避免再次预加载。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-07T16:04:17Z",
+          "urls": [
+            "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.7",
+            "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.9"
+          ],
+          "limitation": "Canary 预览。",
+          "rank": 12
+        },
+        {
+          "event_id": "pnpm-12-28-global-aqua-gh-release",
+          "title": "pnpm 12.28 支持全局安装 aqua 与 GitHub Release 工具",
+          "summary": "来自 aqua: 和 gh-release: 的可执行文件可链接到 pnpm 全局 bin，并受全局更新、移除、查看过期命令管理。安装输出标记同行依赖解析阶段；pnpm 13 的弃用提示不会让这些设置在 pnpm 12 停止工作。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-07T21:14:40Z",
+          "urls": [
+            "https://github.com/pnpm/pnpm/releases/tag/v12.28.0"
+          ],
+          "limitation": "",
+          "rank": 13
+        },
+        {
+          "event_id": "agno-3-3-1-mcp-elicitation-and-tasks",
+          "title": "Agno 3.3.1 支持 MCP 工具请求用户补充信息和长任务",
+          "summary": "MCPTools 可用同步或异步回调接受、拒绝或取消服务器提出的补充信息请求。MCP Tasks 单独开启，长工具调用在超时或取消时发送取消通知；其他客户端不会被同时开启。AgentOS 增加基于 Agno 的 MCP 登录和按人区分的会话身份。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-07T14:10:35Z",
+          "urls": [
+            "https://github.com/agno-agi/agno/releases/tag/v3.3.1"
+          ],
+          "limitation": "",
+          "rank": 14
+        },
+        {
+          "event_id": "github-copilot-cli-1-0-122-workspace-independent",
+          "title": "GitHub Copilot CLI 1.0.122 支持跨工作区加载合条件的本地 MCP 工具",
+          "summary": "符合条件的本地 MCP 服务启用 workspaceIndependent 后，可更快在不同工作区提供工具。/tasks 停止前台子代理时，在转录记录和恢复会话中同步标记工具调用中断；/restart 改进对首次提示前已设置额度的保留。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-07T14:55:03Z",
+          "urls": [
+            "https://github.com/github/copilot-cli/releases/tag/v1.0.122"
+          ],
+          "limitation": "",
+          "rank": 15
+        },
+        {
+          "event_id": "quality-argos-sfez-nextjs-images-visual-regression-20261203",
+          "title": "前端质量与效率｜Playwright 等到 Next.js 懒加载图像解码再做截图回归",
+          "summary": "Jeremy Sfez 以 Next.js 16.4 和 Playwright 1.63 的小型仪表盘做对照。两张懒加载图像各延迟 3 秒，普通截图在画面连续稳定时取得模糊占位图，和加载完成的基准相差 246,800 像素。显式触发加载并等待图像解码后，该样例的延迟与正常路径取得相同基准。文章另演示用生产构建、可预测的服务端数据及独立加载态截图减少噪声。",
+          "category": "quality",
+          "group": "quality",
+          "groupLabel": "前端质量与效率",
+          "digest_id": "2026-12-08",
+          "event_at": "2026-12-03",
+          "author": "Jeremy Sfez",
+          "urls": [
+            "https://argos-ci.com/blog/nextjs-visual-regression-testing"
+          ],
+          "limitation": "数字来自作者的固定样例和环境。",
+          "rank": 16
+        },
+        {
+          "event_id": "github-tool-argos-ci-argos",
+          "title": "GitHub 工具｜Argos 记录截图变化并在 PR 中审阅",
+          "summary": "Argos 在测试上传截图后生成视觉差异，并把检查结果关联到 Pull Request。支持与 Playwright、Cypress、Storybook 等集成，利用浏览器环境与截图名称等信息组织对比。",
+          "category": "github",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-08",
+          "event_at": null,
+          "urls": [
+            "https://github.com/Argos-CI/argos",
+            "https://argos-ci.com/docs/playwright"
+          ],
+          "limitation": "公开仓库为 MIT 许可；托管截图比较需要 Argos 项目与上传配置。",
+          "rank": 17
+        },
+        {
+          "event_id": "freebie-cloudflare-workers-ai-neurons-20261208",
+          "title": "免费资源｜Cloudflare Workers AI 每日提供 10,000 Neurons 免费额度",
+          "summary": "Cloudflare Workers AI 的免费用量按计算单位 Neurons 计，不按 token 数计；GPT-OSS 120B、20B 与 GLM-4.7-Flash 等公开计价型号可使用。北京时间每日 08:00 重置。免费档用尽后请求失败；付费档超额按用量收费。",
+          "category": "freebie",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-08",
+          "event_at": null,
+          "urls": [
+            "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+            "https://developers.cloudflare.com/workers-ai/models/gpt-oss-120b/",
+            "https://developers.cloudflare.com/workers-ai/models/gpt-oss-20b/"
+          ],
+          "limitation": "需要 Cloudflare 账户；部分计价页标注的型号要求 Workers Paid 或 AI Gateway 预付额度。规则页未公布结束日期或免费档统一绑卡及地区条件。",
+          "rank": 18
+        }
+      ]
+    },
+    {
       "digest_id": "2026-12-07",
       "focus_event_id": "qwen4-35b-a3b-open-weights",
       "items": [
@@ -10174,8 +10466,7 @@
       "status": "official_verified",
       "models": [
         "nvidia/nemotron-3-ultra-550b-a55b:free",
-        "nvidia/nemotron-3.5-super-vl:free",
-        "baidu/ernie-5.5-flash-preview:free"
+        "nvidia/nemotron-3.5-super-vl:free"
       ],
       "other_models": [],
       "quota": "免费变体共用每分钟 20 请求、每日 50 请求；失败尝试也计入日额度。累计购买 10 美元额度后提升至每日 1,000 请求，官方容差门槛为 9 美元。按 UTC 日统计，即北京时间每日 08:00 重置。",
@@ -10187,8 +10478,7 @@
         "https://openrouter.ai/collections/free-models",
         "https://openrouter.ai/docs/api_reference/limits",
         "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
-        "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
-        "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free"
+        "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free"
       ]
     },
     {
