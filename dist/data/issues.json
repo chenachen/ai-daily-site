@@ -1,6 +1,251 @@
 {
   "issues": [
     {
+      "digest_id": "2026-12-09",
+      "focus_event_id": "google-nano-banana-3-ga",
+      "items": [
+        {
+          "event_id": "google-nano-banana-3-ga",
+          "title": "Google 发布 Nano Banana 3：原生透明 PNG、分层编辑和 8K",
+          "summary": "Nano Banana 3 通过 Gemini API 的 Interactions 和 generateContent 正式提供。可生成透明 RGBA PNG、用硬遮罩限制编辑区域，将现图拆成 3 至 6 张同尺寸栅格图层，或单独生成可编辑 SVG 和扁平预览 PNG。标准 API 的 1K、2K、4K、8K 图像输出分别约 0.0336、0.0504、0.113、0.3402 美元，不含输入和适用的其他费用。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-09",
+          "event_at": "2026-12-08T17:00:00Z",
+          "urls": [
+            "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "https://aistudio.google.com/docs/changelog#12-08-2026",
+            "https://aistudio.google.com/docs/image-generation#gemini-3-capabilities",
+            "https://aistudio.google.com/docs/pricing#gemini-nano-banana-3"
+          ],
+          "limitation": "Gemini API 仅付费档，产品界面可用功能因入口而异，部分高级参数要求特定 API 版本。",
+          "rank": 1
+        },
+        {
+          "event_id": "openai-chatgpt-dotmail-launch",
+          "title": "OpenAI 推出 Dotmail：可给 Dot 发邮件、转发或抄送",
+          "summary": "Dot 可建立一个 dotmail.com 邮箱，不必为邮件通道连接整个 Gmail 或 Outlook 邮箱。可以写新邮件、转发邮件或把 Dot 抄送进线程，Dot 可从自己的地址回复。指令需来自该 Dot 所有者的 ChatGPT 账号邮箱，每个 Dot 一个地址，创建后不能更改。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-09",
+          "event_at": "2026-12-08T22:08:02.464Z",
+          "urls": [
+            "https://x.com/ChatGPT/status/2130424188087533570",
+            "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+            "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+          ],
+          "limitation": "全球逐步向 Pro 和 Business 开放；Enterprise 管理员预览默认关闭。",
+          "rank": 2
+        },
+        {
+          "event_id": "vercel-ai-sdk-7-1-3-tool-exchange-history",
+          "title": "Vercel AI SDK 7.1.3 支持按完整工具交换裁剪会话",
+          "summary": "mapToolResults 可改写、缩短、脱敏或转存工具结果，保留原有工具交换。groupMessageExchanges 和 splitMessages 处理 ModelMessage 历史的完整工具交换与轮次边界；同版增加摘要标记、创建及提取辅助方法。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-09",
+          "event_at": "2026-12-09T00:42:33Z",
+          "urls": [
+            "https://github.com/vercel/ai/releases/tag/ai%407.1.3"
+          ],
+          "limitation": "",
+          "rank": 3
+        },
+        {
+          "event_id": "vite-8-4-2-oxc-sourcemaps",
+          "title": "Vite 8.4.2 在关闭 sourcemap 时跳过原生 Oxc 映射",
+          "summary": "原逻辑使用通常为 production/development 的 mode 区分命令，改为使用区分 build/serve 的 command。回归测试涵盖 build 下 false、true、hidden 以及 serve。提交者在约 1.8 万模块的合成样例中测得此前未使用映射峰值占用 493 MiB。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-09",
+          "event_at": "2026-12-08T07:59:37Z",
+          "urls": [
+            "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+            "https://github.com/vitejs/vite/pull/24337"
+          ],
+          "limitation": "493 MiB 是作者单一合成环境测试。",
+          "rank": 4
+        },
+        {
+          "event_id": "opencode-2-4-6-gemini-media-read",
+          "title": "OpenCode 2.4.6 在 Gemini 原生 API 会话中读取音视频",
+          "summary": "对 Gemini generateContent 和 Interactions 原生路径，代理可用 read 读取支持的本地音频和视频。媒体按独立预算处理，加入历史压缩体积估算；针对部分媒体载荷错误改进会话恢复。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-09",
+          "event_at": "2026-12-08T06:21:40Z",
+          "urls": [
+            "https://github.com/anomalyco/opencode/releases/tag/v2.4.6"
+          ],
+          "limitation": "本项音视频读取适用于列出的 Gemini 原生 API 路径。",
+          "rank": 5
+        },
+        {
+          "event_id": "opencode-native-rust-terminal-preview",
+          "title": "OpenCode 发布 Rust 终端前端预览 opencode-native",
+          "summary": "这是独立下载、使用同一 OpenCode 服务端的 Rust TUI；下载包包含服务端。当天 preview.3 的发布记录列出 Linux x64 已测试，并提供 macOS、Windows 和 Linux arm64 构建。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-09",
+          "event_at": "2026-12-08T13:33:27Z",
+          "urls": [
+            "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.1",
+            "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.3"
+          ],
+          "limitation": "为预览版；其它列出的系统构建未由该版维护者验证。",
+          "rank": 6
+        },
+        {
+          "event_id": "claude-code-2-1-340-locked-effort",
+          "title": "Claude Code 2.1.340 为组织增加推理强度锁定",
+          "summary": "组织托管设置新增 lockedEffortLevel；使用 Vertex AI 且由 Anthropic Enterprise Admin Console 管理的组织可在 /login 使用 Google 登录。同版修复远程 MCP 慢响应后工具不可用、异常回复导致的挂起及多图结果截断。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-09",
+          "event_at": "2026-12-08T22:05:51Z",
+          "urls": [
+            "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
+          ],
+          "limitation": "",
+          "rank": 7
+        },
+        {
+          "event_id": "qwen-code-0-29-7-hosted-hook-limit",
+          "title": "Qwen Code 0.29.7 改进 Hosted Hook 大输入处理",
+          "summary": "对超过 60 KiB 的 Hosted Hook 输入，运行器可以分块或以外部引用传递；合计仍受 8 MiB 上限。该版也调整临时运行器调用远端 Docker 的方式，并隔离子环境的 GitHub 凭据。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-09",
+          "event_at": "2026-12-08T16:49:56Z",
+          "urls": [
+            "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7"
+          ],
+          "limitation": "",
+          "rank": 8
+        },
+        {
+          "event_id": "nextjs-16-6-canary-10-hmr-recovery",
+          "title": "Next.js 16.6 Canary.10 保留编译出错时的服务端组件变更",
+          "summary": "本次预览修复编译有错时丢弃服务端组件变化的问题；样式表在暂存 HMR 期间被移除再加入时会重载。next-server 运行时包的 sourcemap 不再内嵌 sourcesContent。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-09",
+          "event_at": "2026-12-08T23:48:06Z",
+          "urls": [
+            "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.10"
+          ],
+          "limitation": "Canary 预览。",
+          "rank": 9
+        },
+        {
+          "event_id": "go-1-27-5-1-26-12-patch",
+          "title": "Go 发布 1.27.5 与 1.26.12 维护补丁",
+          "summary": "Go 团队发布两个维护版本，包含 MIME、multipart 与 HTTP 相关标准库更新，以及各版本说明所列的一般修复。模块声明的最低 Go 版本和 CI 实际选择的可执行工具链是不同的配置。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-09",
+          "event_at": "2026-12-08T17:24:13Z",
+          "urls": [
+            "https://go.dev/doc/devel/release#go1.26.12",
+            "https://openwall.com/lists/oss-security/2026/12/08/7"
+          ],
+          "limitation": "",
+          "rank": 10
+        },
+        {
+          "event_id": "agno-3-3-2-nano-banana-3-run-references",
+          "title": "Agno 3.3.2 图像工具可使用任务附件作为参考图",
+          "summary": "NanoBananaTools 的 create_image 会读取附加到本次运行的图片作为参考，因此同一工具能执行有参考图的编辑或风格转换。默认标识为 gemini-nano-banana-3，显式选择旧版 gemini-2.5-flash-image 仍受支持。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-09",
+          "event_at": "2026-12-08T21:27:21Z",
+          "urls": [
+            "https://github.com/agno-agi/agno/releases/tag/v3.3.2"
+          ],
+          "limitation": "",
+          "rank": 11
+        },
+        {
+          "event_id": "openai-codex-test-parallel-66448",
+          "title": "OpenAI Codex 将工具并发测试改为同步屏障验证",
+          "summary": "测试先验证多个工具调用都到达同一同步点，再释放执行；按调用 ID 核实结果及只执行一次，不再以耗时是否低于阈值判定并行。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-09",
+          "event_at": "2026-12-08T17:13:56Z",
+          "urls": [
+            "https://github.com/openai/codex/pull/66448"
+          ],
+          "limitation": "这是主分支的测试改动。",
+          "rank": 12
+        },
+        {
+          "event_id": "quality-game-recreation-bench-godot",
+          "title": "前端质量与效率｜Godot 复刻基准：独立回放覆盖开场之后",
+          "summary": "GameRecreationBench 作者团队用 100 款游戏评估七个多模态编码代理系统。提交的 Godot 项目冻结后，独立演示阶段按固定路径重放原作与复刻，并依据视频核对机制、流程和运行稳定性。最佳系统开场场景拿到 69.9% 的可得分，后续场景为 45.7%；研究另把未被代理探索的功能与探索后没有实现的功能分开统计。",
+          "category": "quality",
+          "group": "quality",
+          "groupLabel": "前端质量与效率",
+          "digest_id": "2026-12-09",
+          "event_at": "2026-11-30",
+          "author": "GameRecreationBench 作者团队",
+          "urls": [
+            "https://arxiv.org/abs/2611.41733",
+            "https://arxiv.org/html/2611.41733v1"
+          ],
+          "limitation": "数据来自该预印本的复刻场景与评分规则。",
+          "rank": 13
+        },
+        {
+          "event_id": "github-tool-microsoft-waza",
+          "title": "GitHub 工具｜Waza 为代理与技能保存可重复评测",
+          "summary": "Waza 支持以固定场景、可配置评分器和结果文件运行可重复评测，支持 mock 和真实执行引擎，也可把用例或结果转换到外部评测流程。",
+          "category": "github",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-09",
+          "event_at": null,
+          "urls": [
+            "https://github.com/microsoft/waza",
+            "https://github.com/microsoft/waza/releases/tag/v0.42.4"
+          ],
+          "limitation": "真实模型运行需要对应引擎和凭证；复制到新工作目录不提供网络或主机隔离。",
+          "rank": 14
+        },
+        {
+          "event_id": "freebie-qoder-m4-openrouter-ember-1-1",
+          "title": "免费资源｜Qoder MiniMax M4 日额度与 OpenRouter Muse Ember 1.1",
+          "summary": "Qoder 国际版新用户试用期和现有个人付费档可共享 MiniMax M4 日免费额度，额度在产品显示、北京时间每日 00:00 重置，活动截至 12 月 12 日结束。OpenRouter 揭晓 Tinsel Alpha 为 Meta Muse Ember 1.1，具名 API meta/muse-ember-1.1:free 的输入输出价均为 0，目录列出 1,048,576 上下文、工具和结构化输出。",
+          "category": "freebie",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-09",
+          "event_at": null,
+          "urls": [
+            "https://docs.qoder.com/events/minimax-m4-discount",
+            "https://openrouter.ai/stealth/tinsel-alpha",
+            "https://openrouter.ai/meta/muse-ember-1.1:free",
+            "https://openrouter.ai/docs/api-reference/limits"
+          ],
+          "limitation": "Qoder 旧免费账户、团队及企业无该日额度，使用折扣费率；合资格账户超额可消耗已有积分。OpenRouter 受账户免费限速，未列活动结束时间。",
+          "rank": 15
+        }
+      ]
+    },
+    {
       "digest_id": "2026-12-08",
       "focus_event_id": "vidu-s3-avatar-editing-weight-release",
       "items": [
@@ -10135,6 +10380,24 @@
   ],
   "offers": [
     {
+      "provider": "Qoder International · MiniMax M4",
+      "kind": "limited_time_free_coding",
+      "kindLabel": "官方免费计划，详见条件",
+      "status": "official_verified",
+      "models": [
+        "MiniMax M4"
+      ],
+      "other_models": [],
+      "quota": "合资格账户共享每日 0× 额度，数值在产品内显示；北京时间 00:00 重置。",
+      "conditions": "限新用户试用与现有个人 Lite、Pro、Pro+、Ultra。旧免费、团队及企业账户仅适用折扣；超额可消耗已有积分。",
+      "expiry": "截至 2026 年 12 月 12 日结束（北京时间）",
+      "privacy": "",
+      "caution": "",
+      "sources": [
+        "https://docs.qoder.com/events/minimax-m4-discount"
+      ]
+    },
+    {
       "provider": "TRAE 中国版 Kuka-T 限时免费",
       "kind": "limited_time_free_api_and_coding",
       "kindLabel": "限时免费 API / 编程",
@@ -10466,7 +10729,8 @@
       "status": "official_verified",
       "models": [
         "nvidia/nemotron-3-ultra-550b-a55b:free",
-        "nvidia/nemotron-3.5-super-vl:free"
+        "nvidia/nemotron-3.5-super-vl:free",
+        "meta/muse-ember-1.1:free"
       ],
       "other_models": [],
       "quota": "免费变体共用每分钟 20 请求、每日 50 请求；失败尝试也计入日额度。累计购买 10 美元额度后提升至每日 1,000 请求，官方容差门槛为 9 美元。按 UTC 日统计，即北京时间每日 08:00 重置。",
@@ -10478,7 +10742,8 @@
         "https://openrouter.ai/collections/free-models",
         "https://openrouter.ai/docs/api_reference/limits",
         "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
-        "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free"
+        "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+        "https://openrouter.ai/meta/muse-ember-1.1:free"
       ]
     },
     {
