@@ -1,6 +1,294 @@
 {
   "issues": [
     {
+      "digest_id": "2026-12-11",
+      "focus_event_id": "google-gemini-transcribe-1-live-launch",
+      "items": [
+        {
+          "event_id": "google-gemini-transcribe-1-live-launch",
+          "title": "Google 发布 Gemini Transcribe 1 和 Live 1，分别用于长录音和实时转写",
+          "summary": "Gemini Transcribe 1 处理最长 8 小时的录音，返回词级时间戳；15 分钟以下的录音可区分最多 8 位说话者。Live 1 通过 Gemini Live API 流式返回文本，接受 8 kHz 与 16 kHz PCM 音频。两款均支持最多 1000 个自定义术语，可在 AI Studio 和 Gemini API 使用。付费标准每百万 token：批量版音频输入 1.25 美元、文本输出 7.50 美元，实时版分别为 2.50 与 15 美元；也有免费层。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-10T17:00:00Z",
+          "urls": [
+            "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+            "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+            "https://aistudio.google.com/docs/pricing#gemini-transcribe-1",
+            "https://aistudio.google.com/docs/rate-limits#gemini-transcribe-1"
+          ],
+          "limitation": "说话人分离只适用于不足 15 分钟的批量音频。批量转写模型不支持 Gemini Batch API；实时连接有时长限制。",
+          "rank": 1
+        },
+        {
+          "event_id": "playwright-1-66-conditional-and-deferred-retries",
+          "title": "Playwright 1.66 支持按错误类型重试和项目级 Web 服务",
+          "summary": "retries 可用规则数组，最新一次失败的错误消息决定匹配项，取匹配规则中最大重试数。deferred 先运行还没执行的测试，再以 worker 上限为界并行重试。项目级 webServer 只随选中的项目或依赖它的项目启动。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-10T20:33:27Z",
+          "urls": [
+            "https://github.com/microsoft/playwright/releases/tag/v1.66.0",
+            "https://playwright.dev/docs/test-retries"
+          ],
+          "limitation": "",
+          "rank": 2
+        },
+        {
+          "event_id": "codex-cli-0-177-stable-cloud-plugin-picker",
+          "title": "Codex CLI 0.177 稳定版为云端增加插件搜索与自动补全",
+          "summary": "稳定版允许在 Cloud 会话中通过 /plugins 搜索已安装插件，并从输入框自动补全引用。会话、侧聊与 Command Center 任务之间切换可保留现场；也增加 Vim 数字计数及 Dot 对话中的自动化审阅卡片显示。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-11T00:32:06Z",
+          "urls": [
+            "https://github.com/openai/codex/releases/tag/rust-v0.177.0"
+          ],
+          "limitation": "",
+          "rank": 3
+        },
+        {
+          "event_id": "github-issue-artifacts-ga",
+          "title": "GitHub Issue Artifacts 正式可用，可将文档和交互原型附到议题",
+          "summary": "GitHub 为 Issue Artifacts 增加全屏查看，Copilot 应用可直接创建、修改或查看 HTML 产物；GitHub Slack 应用将从线程创建议题时把线程上下文附上。产物更新进入版本历史，CLI 从 2.103.0 起提供 gh issue artifact。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-10T18:37:50Z",
+          "urls": [
+            "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+            "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/using-artifacts-with-issues"
+          ],
+          "limitation": "HTML 默认显示源码，需切到预览才会在受限沙箱渲染。",
+          "rank": 4
+        },
+        {
+          "event_id": "github-copilot-programmatic-tool-calling-preview",
+          "title": "GitHub Copilot 预览用 JavaScript 串联多次工具调用",
+          "summary": "公开预览覆盖 Copilot CLI、Copilot app、VS Code 和 SDK。程序在受限本地 JavaScript 环境执行，可循环、过滤工具输出，再把结果送回模型。CLI 从 1.0.123 起已有开关；本条时间是多端公开预览公告。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-10T19:34:24Z",
+          "urls": [
+            "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+          ],
+          "limitation": "默认关闭。程序本身没有直接文件、网络或 shell 访问；调用沿用现有工具权限和沙箱。",
+          "rank": 5
+        },
+        {
+          "event_id": "claude-code-2-1-345-resume-workflows",
+          "title": "Claude Code 2.1.345 支持恢复失败或停止的工作流",
+          "summary": "在 /workflows 中选择失败或手动停止的工作流后，可按 p 恢复，已完成的代理不重跑。订阅用户可在启动或 /fast 中看到 Fast 模式会消耗使用额度的提醒。该版还修复大型 MCP 工具列表导致会话卡在提示过长的问题。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-10T22:04:55Z",
+          "urls": [
+            "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+          ],
+          "limitation": "",
+          "rank": 6
+        },
+        {
+          "event_id": "antigravity-cli-1-5-28-unknown-quota",
+          "title": "Antigravity CLI 1.5.28 修复未知配额误报为零",
+          "summary": "agy usage、非交互 /usage 与状态栏 JSON 不再把缺失的配额余额填成 0；文本显示 quota info unavailable，JSON 省略 remaining_amount 和 remaining_fraction。/config 可选显示当前模型额度、上下文或个人账户重置倒计时。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-10T07:34:16Z",
+          "urls": [
+            "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.28"
+          ],
+          "limitation": "用量指示默认关闭，重置倒计时仅适用于个人账户。",
+          "rank": 7
+        },
+        {
+          "event_id": "codex-0-178-alpha-windows-cloud-switch",
+          "title": "Codex CLI 0.178 预览在 Windows 终端接入 Cloud",
+          "summary": "0.178.0-alpha.1 加入 Windows 交互终端切换 Cloud 和首条提示排队；本期核对 alpha.2 同样包含两个补丁。连接就绪后向目标云会话提交；连接失败则保留草稿，不会误发给本地会话。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-10T17:31:44Z",
+          "urls": [
+            "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1",
+            "https://github.com/openai/codex/pull/66867",
+            "https://github.com/openai/codex/pull/66860",
+            "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.2"
+          ],
+          "limitation": "预览，要求启用 tui_multi_backend 且账户具备 Cloud 访问；云环境之间切换期间只可编辑。",
+          "rank": 8
+        },
+        {
+          "event_id": "astro-7-5-server-island-route-prefix",
+          "title": "Astro 7.5 可为服务端岛屿配置自定义路由前缀",
+          "summary": "serverIslands.routePrefix 把请求从默认 /_server-islands/ 分流到应用自己的路径。服务端构建移除构建机绝对路径，允许将输出迁移到部署机器。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-10T11:49:07Z",
+          "urls": [
+            "https://github.com/withastro/astro/releases/tag/astro%407.5.0"
+          ],
+          "limitation": "前缀必须以斜线开头、结尾；迁移构建输出时仍需让 node_modules 与 dist 在同级。",
+          "rank": 9
+        },
+        {
+          "event_id": "github-copilot-image-generation-ga",
+          "title": "GitHub Copilot 图像生成正式上线，使用 GPT Image 2.5 Flare",
+          "summary": "Copilot 用 GPT Image 2.5 Flare 生成图像，可在 VS Code、Copilot 应用、CLI 和 GitHub 云端会话里预览、保存并继续改图。可选可见的 AI 水印。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-10T17:42:01Z",
+          "urls": [
+            "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/"
+          ],
+          "limitation": "适用于 Pro、Pro+、Business 和 Enterprise；图像按独立模型消耗 AI credits。",
+          "rank": 10
+        },
+        {
+          "event_id": "opencode-native-preview-5-self-update",
+          "title": "OpenCode 原生终端预览加入客户端与服务器自更新",
+          "summary": "OpenCode 的 Rust 终端客户端新增 update/upgrade 与检查版本选项，可校验发行包 SHA256 并原子替换终端程序及附带服务端。打包服务端由 2.5.0 升至 2.5.1。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-10T06:35:57Z",
+          "urls": [
+            "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5"
+          ],
+          "limitation": "发布者报告在 Linux x64 运行；为 Windows、macOS、Linux arm64 提供构建，未报告同等运行验收。",
+          "rank": 11
+        },
+        {
+          "event_id": "nextjs-16-6-canary-12-opengraph-video",
+          "title": "Next.js 16.6 Canary.12 增加 Open Graph 视频文件约定",
+          "summary": "Canary.12 增加 opengraph-video metadata 文件约定，且不再向 standalone 输出复制 *.nft.json 追踪清单。Turbopack 改用 auto 插件运行策略并修复 Worker 的 Node 版本判断。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-11T00:22:53Z",
+          "urls": [
+            "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.12"
+          ],
+          "limitation": "Canary 预览版。",
+          "rank": 12
+        },
+        {
+          "event_id": "qwen-code-0-29-9-workspace-extensions",
+          "title": "Qwen Code 0.29.9 可固定工作区扩展及启用状态",
+          "summary": "工作区可用 .qwen/extensions.json 固定扩展及启停状态，CLI 安装、链接、切换、卸载和同步时更新声明。Web Shell 新增磁盘空间提示，切换或清除会话时终止原事件流。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-10T17:55:12Z",
+          "urls": [
+            "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9"
+          ],
+          "limitation": "",
+          "rank": 13
+        },
+        {
+          "event_id": "google-adk-js-2-6-a2a-and-parallel-tools",
+          "title": "Google ADK JS 2.6 增加 A2A 超时与并行工具执行",
+          "summary": "JavaScript ADK 2.6 为 RemoteA2AAgent 增加请求超时、代理卡解析错误及自定义内容转换；另外使平行工具调用并发执行并保留最新状态写入。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-10T22:19:51Z",
+          "urls": [
+            "https://github.com/google/adk-js/releases/tag/main-v2.6.0"
+          ],
+          "limitation": "",
+          "rank": 14
+        },
+        {
+          "event_id": "stagehand-3-7-5-svg-observe-xpath",
+          "title": "Stagehand 3.7.5 修复 SVG 观察结果无法继续操作",
+          "summary": "Stagehand 3.7.5 修复 SVG 元素观察结果中的 XPath 无法被 act 和定位组件使用的问题；同时修正在含 Shadow Root 的页面上，部分 local-name() 或 name() XPath 指向错误节点。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-11T00:00:19Z",
+          "urls": [
+            "https://github.com/browserbase/stagehand/releases/tag/%40browserbasehq/stagehand%403.7.5"
+          ],
+          "limitation": "",
+          "rank": 15
+        },
+        {
+          "event_id": "litalico-vue-nuxt-native-ime-regression",
+          "title": "前端质量与效率｜Vue 迁移时，截图和单测都通过了，真实输入法却打出重复数字",
+          "summary": "LITALICO 工程师 ぽ。分享 Vue 2 / Nuxt 2 向 Vue 3 / Nuxt 4 的迁移：先让 AI 梳理页面功能和测试要点，再写用例，由人审核和实际操作。迁移基线单测和截图比对没有发现某些日文输入法会重复插入邮编全角数字，人工复现还发现候选下拉框在长按时可能无法选择。",
+          "category": "quality",
+          "group": "quality",
+          "groupLabel": "前端质量与效率",
+          "digest_id": "2026-12-11",
+          "event_at": "2026-12-10T00:00:06.327+09:00",
+          "author": "ぽ。｜LITALICO",
+          "urls": [
+            "https://zenn.dev/litalico/articles/5e5ee73ec2815d?redirected=1"
+          ],
+          "limitation": "单个迁移案例，未披露量化工时。",
+          "rank": 16
+        },
+        {
+          "event_id": "github-remotion-react-video-agent-skills",
+          "title": "GitHub 工具｜Remotion 用 React 组件生成视频，为编码助手提供官方技能",
+          "summary": "Remotion 的 React 组件可用参数与帧计算生成视频、字幕及转场；Studio 提供预览和渲染，Player 可以嵌入 Web 应用。官方 Agent Skills 覆盖在编码助手中生成和编辑 Remotion 项目。",
+          "category": "github",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-11",
+          "event_at": null,
+          "urls": [
+            "https://github.com/remotion-dev/remotion",
+            "https://www.remotion.dev/docs/ai/skills",
+            "https://www.remotion.dev/docs/license"
+          ],
+          "limitation": "个人与部分小团队可按官方许可使用；企业使用条件依 Remotion License。",
+          "rank": 17
+        },
+        {
+          "event_id": "freebie-vercel-gateway-muse-ember-1-1-dec15",
+          "title": "免费资源｜Vercel AI Gateway 的 Muse Ember 1.1 免费至 12 月 15 日",
+          "summary": "Vercel AI Gateway 宣布 meta/muse-ember-1.1 免费至 12 月 15 日。可从 AI SDK、Chat Completions、Responses 或 Anthropic Messages API 调用，也可由连接的编码助手使用。与此前 OpenRouter 的免费入口分属不同平台。",
+          "category": "freebie",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-11",
+          "event_at": null,
+          "urls": [
+            "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+            "https://vercel.com/docs/ai-gateway/pricing"
+          ],
+          "limitation": "需 Vercel AI Gateway 密钥，不需单独的 Meta 账户；官方未列此活动专用配额、重置周期、地区或精确截止时区。活动结束恢复标准计费。",
+          "rank": 18
+        }
+      ]
+    },
+    {
       "digest_id": "2026-12-10",
       "focus_event_id": "vscode-1-150-multi-root-agents",
       "items": [
@@ -10603,6 +10891,46 @@
     }
   ],
   "offers": [
+    {
+      "provider": "Vercel AI Gateway · Muse Ember 1.1",
+      "kind": "limited_time_free_api_and_coding",
+      "kindLabel": "限时免费 API / 编程",
+      "status": "official_verified",
+      "models": [
+        "meta/muse-ember-1.1"
+      ],
+      "other_models": [],
+      "quota": "活动期间请求零价；活动专用额度与重置周期未公布。",
+      "conditions": "要有 Vercel AI Gateway 密钥，不需要 Meta 账户；官方未公布活动特定地区和绑卡条件。可从 SDK、Responses、Chat Completions、Anthropic Messages 或已连接编码助手使用。",
+      "expiry": "官方发布截至 2026 年 12 月 15 日，未标明精确小时和时区。",
+      "privacy": "官方公告标注支持零数据保留和不训练。",
+      "caution": "活动结束后使用标准价格。",
+      "sources": [
+        "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+        "https://vercel.com/docs/ai-gateway/pricing"
+      ]
+    },
+    {
+      "provider": "Google Gemini API · 语音转写免费层",
+      "kind": "ongoing_free_tier",
+      "kindLabel": "官方免费计划，详见条件",
+      "status": "official_verified",
+      "models": [
+        "gemini-transcribe-1",
+        "gemini-transcribe-live-1"
+      ],
+      "other_models": [],
+      "quota": "批量模型免费层每分钟 30 请求、100,000 token、每天 300 请求；官方通用每日请求额度在太平洋时间午夜重置。实时模型免费层每分钟 50,000 token，未设置 RPM/RPD 指标。",
+      "conditions": "通过有资格的 Google AI Studio 或 Gemini API 账户，受 Gemini API 支持地区与服务条款约束；实时版走 Live API。",
+      "expiry": "官方免费层未给固定结束日期。",
+      "privacy": "Google 免费层输入与输出可用于改进产品。",
+      "caution": "配额以项目和账户的实际可用额度为准。",
+      "sources": [
+        "https://aistudio.google.com/docs/pricing#gemini-transcribe-1",
+        "https://aistudio.google.com/docs/rate-limits#gemini-transcribe-1",
+        "https://ai.google.dev/gemini-api/docs/available-regions"
+      ]
+    },
     {
       "provider": "SubQ · Savant 1.4",
       "kind": "limited_time_free_api",

@@ -1,7 +1,12 @@
 {
   "schema_version": 1,
-  "latest": "2026-12-10",
+  "latest": "2026-12-11",
   "digests": {
+    "2026-12-11": {
+      "path": "daily/2026-12-11/",
+      "content_sha256": "57af382dfc8947718539e44b18b4c54a75c2741156ca2b2a0642d069dc541c90",
+      "source_sha256": "23e828c2284bd908f2fb31affdbfce29fe32a8e8f1b5fb774df603020cf0d8b2"
+    },
     "2026-12-10": {
       "path": "daily/2026-12-10/",
       "content_sha256": "83aa31d95edf3fcdca8c125bc256a017979301d05060fb4cd2270ee7cf5b5c63",
@@ -204,7 +209,7 @@
     }
   },
   "artifacts": {
-    "archive/index.html": "96ebdfb43116dd567e85052be782949b0b14f192448538e34d498b4b2c38a71d",
+    "archive/index.html": "01adb079e1daf977d8cacf6247c9371c2ec8dad81331054cd196e74b743ccc56",
     "assets/client.mjs": "a3baef1cbf9b0ebd397239d5cf36423c2d864b021ce028c09d3599d8bc5698c7",
     "assets/production.css": "76b7a5b887299c226fcf0567ad300261e9ad287a6c8b43427b21004c19b87e15",
     "assets/render.mjs": "a7b118c33468f83e58d65edc13b91caebaa8414b82c516e23c17838b6f8b5c94",
@@ -213,8 +218,8 @@
     "assets/theme-b.css": "e9b047c32c1a0a34bd62564325c158fa12b41007931fa16fbc14b2f60c9ad72e",
     "assets/theme-c.css": "3c42f384a5c95297ce1627d8551fc5d2fd0c0bcbdd111e75af9b9c886c7cb032",
     "assets/theme-init.js": "384cc9db53617dc23fccfe8f198deeb12ed45057f09e47876d168ebd0557a2be",
-    "data/issues.json": "28b249c12b300f8485acb44e197cc24458fe26df5e730f0d53cc7ecd80553b45",
-    "index.html": "6ce74df6102c79592a19466accd4e19fcc23190ca61039ab5c14c5fa0aee0bab",
-    "offers/index.html": "a8c3da0713c622b13adc78da8d1bb853a36285f10e538e8126d8c8b4c7b4f0b7"
+    "data/issues.json": "f5b216ab39368b302cf1bd488baad14c067e3e2e559ffea0f3bd0954ba758295",
+    "index.html": "91845a6ff8ead7d45dd4daa81ff24641b12e23f57edde3bfaee8914bf62ac210",
+    "offers/index.html": "0c35a950d36df511aaf2d8af6d921c4ca371decba6868a6daabca5fdef7b6be9"
   }
 }
