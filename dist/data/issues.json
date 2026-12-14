@@ -1,6 +1,279 @@
 {
   "issues": [
     {
+      "digest_id": "2026-12-14",
+      "focus_event_id": "openai-gpt-6-3-astra-launch",
+      "items": [
+        {
+          "event_id": "openai-gpt-6-3-astra-launch",
+          "title": "OpenAI 发布 GPT‑6.3 Astra，支持原生音视频理解与长时任务",
+          "summary": "GPT‑6.3 Astra 面向编程、设计和专业任务，原生处理音频与视频。Codex 和 Responses API 的持久模式可让单次任务持续多小时。ChatGPT 与 Codex 从符合条件的 Plus、Pro、Business、Edu、Enterprise 逐步推出；API 型号 gpt-6.3-astra，每百万 token 输入 8 美元、缓存输入 0.40 美元、输出 40 美元。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-14",
+          "event_at": "2026-12-11T19:14:53Z",
+          "urls": [
+            "https://x.com/OpenAIDevs/status/2131467777986945381",
+            "https://openai.com/index/introducing-gpt-6-3-astra/",
+            "https://help.openai.com/en/articles/9624314-model-release-notes"
+          ],
+          "limitation": "",
+          "rank": 1
+        },
+        {
+          "event_id": "tibo-codex-gpt-6-3-astra-launch-reset-complete",
+          "title": "Tibo 确认 GPT‑6.3 Astra 发布后的 Codex 额度重置已完成",
+          "summary": "Tibo 在 12 月 12 日 05:00（北京时间）预告将在美西当晚 20:00 前重置，随后确认重置已生效；原帖没有列明覆盖套餐，也没有宣布发放可存储的重置卡。",
+          "category": "news",
+          "group": "tibo",
+          "groupLabel": "Tibo",
+          "digest_id": "2026-12-14",
+          "event_at": "2026-12-12T04:09:55Z",
+          "urls": [
+            "https://x.com/thsottiaux/status/2131602423676641488",
+            "https://x.com/thsottiaux/status/2131494304573215049"
+          ],
+          "limitation": "",
+          "rank": 2
+        },
+        {
+          "event_id": "tibo-gpt-6-3-astra-usage-permanent-weekly",
+          "title": "Tibo：GPT‑6.3 Astra 的 3 倍用量长期有效，Plus 的 5 小时上限不变",
+          "summary": "12 月 13 日 13:18（北京时间），Tibo 说明 3 倍用量长期有效。之后他补充：3 倍对应周限额，Plus 的 5 小时限制不变，Pro 没有这一限制。在另一个回复中，他也否认 3 倍只适用于低、中推理强度。OpenAI 公告的比较基准是同套餐的 GPT‑6.2 Astra，列出的套餐为 Plus、Pro、Business。",
+          "category": "news",
+          "group": "tibo",
+          "groupLabel": "Tibo",
+          "digest_id": "2026-12-14",
+          "event_at": "2026-12-13T18:16:35Z",
+          "urls": [
+            "https://x.com/thsottiaux/status/2132177882277662828",
+            "https://x.com/thsottiaux/status/2131981965352116608",
+            "https://x.com/thsottiaux/status/2132228712339001574",
+            "https://openai.com/index/introducing-gpt-6-3-astra/"
+          ],
+          "limitation": "",
+          "rank": 3
+        },
+        {
+          "event_id": "tibo-pro-100-500-one-month-codes",
+          "title": "Tibo 宣布送出 500 个 Pro 100 免费月兑换码",
+          "summary": "Tibo 表示准备 500 个兑换码，每个可兑换一月 Pro 100，申请渠道为向他发 X 私信。原帖未公布剩余名额、申请截止时间、地区或现有订阅能否叠加。",
+          "category": "news",
+          "group": "tibo",
+          "groupLabel": "Tibo",
+          "digest_id": "2026-12-14",
+          "event_at": "2026-12-13T05:21:47Z",
+          "urls": [
+            "https://x.com/thsottiaux/status/2131982894872789205"
+          ],
+          "limitation": "",
+          "rank": 4
+        },
+        {
+          "event_id": "codex-cli-0-177-3-astra-catalog",
+          "title": "Codex CLI 0.177.3 将 GPT‑6.3 Astra 设为默认模型",
+          "summary": "0.177.3 更新了内置模型目录，并加入 Bedrock、Vertex AI 的 Astra。相关提供商会隐藏不支持的持久推理选项，Vertex AI 也不展示 Fast 模式。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-14",
+          "event_at": "2026-12-11T23:26:08Z",
+          "urls": [
+            "https://github.com/openai/codex/releases/tag/rust-v0.177.3"
+          ],
+          "limitation": "",
+          "rank": 5
+        },
+        {
+          "event_id": "openai-node-7-74-retry-summaries",
+          "title": "OpenAI TypeScript SDK 7.74 暴露重试等待与调用摘要",
+          "summary": "openai-node 7.74 向 TypeScript 应用提供重试等待和调用概要，另外支持 agent session 到期；版本也标记混用查询参数与请求选项的情况。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-14",
+          "event_at": "2026-12-12T04:27:41Z",
+          "urls": [
+            "https://github.com/openai/openai-node/releases/tag/v7.74.0"
+          ],
+          "limitation": "",
+          "rank": 6
+        },
+        {
+          "event_id": "qwen-code-0-30-worktree-isolation",
+          "title": "Qwen Code 0.30 支持用独立 Git worktree 运行子会话",
+          "summary": "本地子会话可设置 isolation: worktree，在与父会话已提交 HEAD 对应的独立检出中改代码，启动失败时清理。Web Shell 的跨会话搜索可一次流式请求并显示进度，覆盖最多 256 个工作区；Hook 可独立停用并查看健康状态。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-14",
+          "event_at": "2026-12-13T18:52:48Z",
+          "urls": [
+            "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0"
+          ],
+          "limitation": "",
+          "rank": 7
+        },
+        {
+          "event_id": "nextjs-16-6-canary-17-mcp-config-warnings",
+          "title": "Next.js 16.6 Canary.17 把配置警告纳入 MCP",
+          "summary": "Next.js MCP 可提供框架配置警告。静态生成调整为分批处理耗时较短的路由，并简化调度实现；Turbopack 同版修复 worker 更新后仍读取旧快照的问题。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-14",
+          "event_at": "2026-12-12T23:53:06Z",
+          "urls": [
+            "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.17"
+          ],
+          "limitation": "Canary 预览版。",
+          "rank": 8
+        },
+        {
+          "event_id": "claude-code-2-1-346-worktree-safety",
+          "title": "Claude Code 2.1.346 修复删除后台会话时误删共享工作树",
+          "summary": "这一版保留其他会话仍在使用的 worktree 与其中未提交的修改，修复长对话在大版 CLAUDE.md 更新后的部分上下文问题。OpenTelemetry 增加错误类型、请求设置和工具名，系统提示的采集另有开关且默认关闭。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-14",
+          "event_at": "2026-12-11T19:54:56Z",
+          "urls": [
+            "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+          ],
+          "limitation": "",
+          "rank": 9
+        },
+        {
+          "event_id": "copilot-cli-1-0-125-acp-followups",
+          "title": "Copilot CLI 1.0.125 支持在 ACP 任务运行时补充消息",
+          "summary": "ACP 客户端可在当前 turn 进行时提交后续消息。copilot sessions list 可在不进入交互界面的情况下列出本地或远程会话，并提供 --json。该版也修复部分 Gemini 会话连接复杂参数 MCP 工具时发生的 HTTP 400。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-14",
+          "event_at": "2026-12-11T17:38:52Z",
+          "urls": [
+            "https://github.com/github/copilot-cli/releases/tag/v1.0.125"
+          ],
+          "limitation": "",
+          "rank": 10
+        },
+        {
+          "event_id": "antigravity-cli-1-5-30-bundled-python",
+          "title": "Antigravity CLI 1.5.30 为部分 MCP 插件提供内置 Python 回退",
+          "summary": "在 Linux、macOS、Windows 上，官方第一方 Marketplace 插件和组织管理插件中的本地 MCP，找不到可用 Python 时可用 CLI 内置解释器，仍优先使用系统 PATH 上已安装的 Python。可选的上下文指示改用以自动压缩阈值为基准的百分比。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-14",
+          "event_at": "2026-12-12T08:02:08Z",
+          "urls": [
+            "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.30"
+          ],
+          "limitation": "",
+          "rank": 11
+        },
+        {
+          "event_id": "vercel-ai-sdk-7-1-5-pre-output-stream-retries",
+          "title": "Vercel AI SDK 7.1.5 可重试首段输出前的流错误",
+          "summary": "请求失败与首段输出之前的可重试流错误共用 maxRetries 和退避配置，因此每次模型调用最多尝试 maxRetries+1 次。流已经产出内容后不走这一回退；显式的流重试或 onError 重试仍单独计数。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-14",
+          "event_at": "2026-12-12T02:57:14Z",
+          "urls": [
+            "https://github.com/vercel/ai/releases/tag/ai%407.1.5"
+          ],
+          "limitation": "",
+          "rank": 12
+        },
+        {
+          "event_id": "opencode-web-advisory-dec12-2026",
+          "title": "OpenCode 披露旧版本地 Web UI 安全问题，2.2.6 已修复",
+          "summary": "维护者披露本地 Web UI 安全问题，受影响范围为 2.0.0 至 2.2.6 之前，修复已随 11 月的 2.2.6 发布。12 月 9 日发布的 2.5.1 不在影响范围。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-14",
+          "event_at": "2026-12-12T18:56:30Z",
+          "urls": [
+            "https://github.com/anomalyco/opencode/security/advisories/GHSA-6rrh-crf8-pfvx",
+            "https://github.com/anomalyco/opencode/releases/tag/v2.2.6",
+            "https://github.com/anomalyco/opencode/releases/tag/v2.5.1"
+          ],
+          "limitation": "",
+          "rank": 13
+        },
+        {
+          "event_id": "opencode-native-preview-6-subagent-tabs",
+          "title": "OpenCode 原生终端预览统一子代理、Shell、脚本和终端视图",
+          "summary": "Rust 终端 preview.6 用四标签浮层代替底部抽屉，支持查找任务和切换后台终端；多层子任务里的授权与表单请求可显示到父会话。该版继续随包附带 OpenCode 服务端。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-14",
+          "event_at": "2026-12-11T19:49:29Z",
+          "urls": [
+            "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6"
+          ],
+          "limitation": "预览版；发布者说明运行核验仅覆盖 Linux x64，其余平台提供构建。",
+          "rank": 14
+        },
+        {
+          "event_id": "canly-ai-test-suite-pruning-case",
+          "title": "前端质量与效率｜Canly 用 AI 起草回归用例，瓶颈转到删改与执行",
+          "summary": "Canly QA 影山（kageP）用 PR 信息生成用例初稿，开发者审查并在预发手工执行。11 月的 6 份问卷全部自报用例设计耗时至少减半，5 人指出冗余用例过多，审阅耗时有增有减。团队另有 9 条在生产环境运行的 Playwright 业务流程，与手工执行的新用例不同。",
+          "category": "quality",
+          "group": "quality",
+          "groupLabel": "前端质量与效率",
+          "digest_id": "2026-12-14",
+          "event_at": "2026-12-09T11:30:05.117+09:00",
+          "author": "影山（kageP）｜Canly QA",
+          "urls": [
+            "https://zenn.dev/canly/articles/1c9ea99da2ba6e"
+          ],
+          "limitation": "单团队自报问卷，未测量端到端时间或缺陷检出率。",
+          "rank": 15
+        },
+        {
+          "event_id": "github-xsignon-e2e-playwright-test-guard",
+          "title": "GitHub 工具｜E2E 为 Playwright 修复建议加入断言守卫",
+          "summary": "Playwright 兼容的 E2E MCP 可以用 trace 定位失败的操作、请求和页面状态，并提出测试修改。断言守卫支持检查部分结构性变化，JavaScript/TypeScript 用例可选择运行旧版、新版并比较断言执行次数。",
+          "category": "github",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-14",
+          "event_at": null,
+          "urls": [
+            "https://github.com/xsignon-secure/E2E",
+            "https://github.com/xsignon-secure/E2E/releases/tag/v0.12.0",
+            "https://github.com/xsignon-secure/E2E/releases/tag/v0.16.2"
+          ],
+          "limitation": "动态核验会运行测试；断言次数相同不代表行为等价。",
+          "rank": 16
+        },
+        {
+          "event_id": "freebie-openrouter-flint-v1-1-free-tier",
+          "title": "免费资源｜OpenRouter 提供 Flint 1.1 免费 API",
+          "summary": "免费模型 ID 为 recursive/flint-v1.1:free，上下文上限 262,144 token。OpenRouter 免费端点通用上限每分钟 20 次，未达累计购入门槛的账户每天 50 次；达到平台认定的高额度档后每天 1,000 次。",
+          "category": "freebie",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-14",
+          "event_at": null,
+          "urls": [
+            "https://openrouter.ai/recursive/flint-v1.1%3Afree",
+            "https://openrouter.ai/docs/api_reference/limits"
+          ],
+          "limitation": "需 OpenRouter 账号和 API 密钥，基础免费档不要求充值；当前不支持欧盟区域内路由。未公布结束日期或日配额精确刷新时刻。",
+          "rank": 17
+        }
+      ]
+    },
+    {
       "digest_id": "2026-12-11",
       "focus_event_id": "google-gemini-transcribe-1-live-launch",
       "items": [
@@ -10892,6 +11165,25 @@
   ],
   "offers": [
     {
+      "provider": "OpenRouter · Flint 1.1",
+      "kind": "recurring_free_api",
+      "kindLabel": "周期性免费 API",
+      "status": "official_verified",
+      "models": [
+        "recursive/flint-v1.1:free"
+      ],
+      "other_models": [],
+      "quota": "输入和输出零价；免费模型通用每分钟 20 次，基础档每日 50 次，更高累计购买档每日 1,000 次。未公布精确日刷新时刻。",
+      "conditions": "需 OpenRouter 账号和 API 密钥，基础档无需充值；暂不可用欧盟区域内路由。",
+      "expiry": "官方未公布结束日期。",
+      "privacy": "",
+      "caution": "",
+      "sources": [
+        "https://openrouter.ai/recursive/flint-v1.1%3Afree",
+        "https://openrouter.ai/docs/api_reference/limits"
+      ]
+    },
+    {
       "provider": "Vercel AI Gateway · Muse Ember 1.1",
       "kind": "limited_time_free_api_and_coding",
       "kindLabel": "限时免费 API / 编程",
@@ -10929,44 +11221,6 @@
         "https://aistudio.google.com/docs/pricing#gemini-transcribe-1",
         "https://aistudio.google.com/docs/rate-limits#gemini-transcribe-1",
         "https://ai.google.dev/gemini-api/docs/available-regions"
-      ]
-    },
-    {
-      "provider": "SubQ · Savant 1.4",
-      "kind": "limited_time_free_api",
-      "kindLabel": "官方免费计划，详见条件",
-      "status": "official_verified",
-      "models": [
-        "SubQ Savant 1.4"
-      ],
-      "other_models": [],
-      "quota": "活动期间输入、缓存输入和输出免费；活动专属额度与重置周期未公布。",
-      "conditions": "需要 SubQ 账号和 API 密钥，模型为预览版；活动页面未列具体地区或绑卡条件。",
-      "expiry": "官方标注 2026 年 12 月 13 日结束，未标明小时与时区。",
-      "privacy": "",
-      "caution": "",
-      "sources": [
-        "https://subq.ai/",
-        "https://docs.subq.ai/using-the-api/models/",
-        "https://docs.subq.ai/cookbook/coding-agents/codex/"
-      ]
-    },
-    {
-      "provider": "Qoder International · MiniMax M4",
-      "kind": "limited_time_free_coding",
-      "kindLabel": "官方免费计划，详见条件",
-      "status": "official_verified",
-      "models": [
-        "MiniMax M4"
-      ],
-      "other_models": [],
-      "quota": "合资格账户共享每日 0× 额度，数值在产品内显示；北京时间 00:00 重置。",
-      "conditions": "限新用户试用与现有个人 Lite、Pro、Pro+、Ultra。旧免费、团队及企业账户仅适用折扣；超额可消耗已有积分。",
-      "expiry": "截至 2026 年 12 月 12 日结束（北京时间）",
-      "privacy": "",
-      "caution": "",
-      "sources": [
-        "https://docs.qoder.com/events/minimax-m4-discount"
       ]
     },
     {
