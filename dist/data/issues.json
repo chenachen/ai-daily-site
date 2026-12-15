@@ -1,6 +1,265 @@
 {
   "issues": [
     {
+      "digest_id": "2026-12-15",
+      "focus_event_id": "kling-4-5-preview-dec14",
+      "items": [
+        {
+          "event_id": "kling-4-5-preview-dec14",
+          "title": "可灵发布 Kling 4.5 Preview，单次可生成 45 秒视频",
+          "summary": "Kling 4.5 Preview 支持单次最长 45 秒的有声视频和最多 16,000 token 的提示词，包含多镜头、表演和节奏指令。草稿模式可先用较低成本生成 480p 预览，再选片段制作 1080p 成片。网页向订阅者开放，API 面向部分企业和开发者，官方同时提供 MCP 和 CLI。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-15",
+          "event_at": "2026-12-14T10:51:00Z",
+          "urls": [
+            "https://www.newswire.com/newsroom/en/sports-leisure-and-entertainment/kling-ai-launches-kling-4.5-preview-bringing-45-second-video-generation-1553326",
+            "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+          ],
+          "limitation": "",
+          "rank": 1
+        },
+        {
+          "event_id": "deepseek-v4-1-flash-1214",
+          "title": "DeepSeek 更新 V4.1 Flash，网页、App 和 API 同步切换",
+          "summary": "新版本侧重长程任务、计算机操作和项目级编程，官方报告通过并行工具调用缩短部分任务耗时。官方网页、App 和 API 同步更新，API 仍使用 deepseek-flash，调用方式及价格不变；权重另在 Hugging Face 和 ModelScope 发布。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-15",
+          "event_at": "2026-12-14T12:28:35Z",
+          "urls": [
+            "https://x.com/deepseek_ai/status/2132452693746864478",
+            "https://api-docs.deepseek.com/news/news261214/",
+            "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+          ],
+          "limitation": "",
+          "rank": 2
+        },
+        {
+          "event_id": "fishaudio-realtime1-mini-release",
+          "title": "Fish Audio 发布全双工语音模型 Realtime1‑Mini",
+          "summary": "模型从流式语音直接获取上下文，区分对话中的听取、发言和等待状态。发布包括负责理解与生成文本的 Thinker 和话轮检测 ATD，并提供本地部署代码；完整语音链还需语音合成组件。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-15",
+          "event_at": "2026-12-14T11:40:02.666000Z",
+          "urls": [
+            "https://fish.audio/blog/fish-audio-realtime1-mini/",
+            "https://github.com/fishaudio/fish-realtime",
+            "https://huggingface.co/fishaudio/realtime1-mini-thinker"
+          ],
+          "limitation": "",
+          "rank": 3
+        },
+        {
+          "event_id": "openai-skydive-macos-launch",
+          "title": "OpenAI 推出 Skydive，在 Mac 上实时操作应用",
+          "summary": "Skydive 在 macOS 桌面客户端接收持续画面，可由语音或文字指挥。向欧洲经济区、瑞士和英国之外的 Pro 用户及全球 Business Premium 逐步开放。操作与监听消耗现有 ChatGPT/Codex 用量；把全部额度用于 Skydive 时，Pro 100 和 Business Premium 的参考值均为每周 5 小时。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-15",
+          "event_at": "2026-12-14T19:35:00Z",
+          "urls": [
+            "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315",
+            "https://openai.com/index/meet-skydive/",
+            "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac"
+          ],
+          "limitation": "",
+          "rank": 4
+        },
+        {
+          "event_id": "openai-chat-work-unified-dec14",
+          "title": "ChatGPT 合并 Chat 与 Work，Codex 桌面入口保留",
+          "summary": "OpenAI 将 Work 能力并入主聊天。用户可以用推理深度控件切换，复杂请求可在 Instant 中自动提升推理；较高推理模式可以使用内置浏览器和云端文件操作。网页、移动端和桌面先推 Pro，之后分批覆盖 Plus、Business；Codex 在桌面仍保持独立。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-15",
+          "event_at": "2026-12-14T18:03:56Z",
+          "urls": [
+            "https://x.com/ChatGPT/status/2132537083780825269",
+            "https://openai.com/index/chatgpt-for-your-most-ambitious-work/"
+          ],
+          "limitation": "",
+          "rank": 5
+        },
+        {
+          "event_id": "tibo-pro-100-second-500-dec14",
+          "title": "Tibo 开启第二轮 Pro 100 赠码，宣布再发 500 个",
+          "summary": "Tibo 在第二轮开放 X 私信，随后称接下来约一小时随机抽选。500 个是本轮公布的准备数量；没有公布本轮实际发完数量。",
+          "category": "news",
+          "group": "tibo",
+          "groupLabel": "Tibo",
+          "digest_id": "2026-12-15",
+          "event_at": "2026-12-14T04:58:42Z",
+          "urls": [
+            "https://x.com/thsottiaux/status/2132339476580172101",
+            "https://x.com/thsottiaux/status/2132339597275463889"
+          ],
+          "limitation": "",
+          "rank": 6
+        },
+        {
+          "event_id": "anthropic-claude-code-2-1-347-eval-builder",
+          "title": "Claude Code 2.1.347 用历史 PR 检验代码审查规则",
+          "summary": "/eval-builder 处于 Beta，可在历史 PR 上运行 /code-review，观察 REVIEW.md 规则调整前后的表现。macOS、Linux 和 WSL 还增加了删除用户主目录、整块磁盘或系统顶级目录的拦截，自托管 runner 和临时配置目录除外。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-15",
+          "event_at": "2026-12-14T19:55:28Z",
+          "urls": [
+            "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
+          ],
+          "limitation": "",
+          "rank": 7
+        },
+        {
+          "event_id": "copilot-cli-1-0-126-astra-reasoning-summary",
+          "title": "Copilot CLI 1.0.126 加入 Astra 6.3 与推理摘要选项",
+          "summary": "配置 reasoningSummary 可控制摘要详略；共享同一 COPILOT_HOME 的无头服务进程可复用 MCP OAuth 登录。账号级请求上限到达后，此版提示等待而不再提议切到 Auto。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-15",
+          "event_at": "2026-12-14T17:03:48Z",
+          "urls": [
+            "https://github.com/github/copilot-cli/releases/tag/v1.0.126"
+          ],
+          "limitation": "",
+          "rank": 8
+        },
+        {
+          "event_id": "openai-python-3-69-retry-metadata",
+          "title": "OpenAI Python SDK 3.69 公开重试等待和调用汇总",
+          "summary": "3.69.0 公开重试等待与调用汇总，与早前 TypeScript 版本分别发布；3.69.1 的两种旧 Responses 模型别名标记是文档更新。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-15",
+          "event_at": "2026-12-14T15:30:50Z",
+          "urls": [
+            "https://github.com/openai/openai-python/releases/tag/v3.69.0",
+            "https://github.com/openai/openai-python/releases/tag/v3.69.1"
+          ],
+          "limitation": "",
+          "rank": 9
+        },
+        {
+          "event_id": "create-vite-9-4-1-svelte-js-target",
+          "title": "create-vite 9.4.1 修正 Svelte JavaScript 模板的挂载目标类型",
+          "summary": "修复面向通过 create-vite 新建的 Svelte JavaScript 项目，修改点是 mount 目标的类型标注。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-15",
+          "event_at": "2026-12-14T09:25:00Z",
+          "urls": [
+            "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.1"
+          ],
+          "limitation": "",
+          "rank": 10
+        },
+        {
+          "event_id": "storybook-11-1-alpha2-vite-testing",
+          "title": "Storybook 11.1 Alpha 2 修复 Preact 测试和 Angular 源码映射",
+          "summary": "此预览版还让 Testing Library 的 DOM dump 略过 Storybook 的预览占位节点，并修复 Windows 的 docgen 预览文件路径分隔符。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-15",
+          "event_at": "2026-12-14T15:59:22Z",
+          "urls": [
+            "https://github.com/storybookjs/storybook/releases/tag/v11.1.0-alpha.2"
+          ],
+          "limitation": "Alpha 预览版。",
+          "rank": 11
+        },
+        {
+          "event_id": "langchain-js-1-6-12-chat-content-block-events",
+          "title": "LangChain JS 1.6.12 恢复聊天模型的内容块事件流入口",
+          "summary": "恢复的是聊天模型的内容块流接口，agent 的 streamEvents(..., { version: \"v3\" }) 仍处于弃用状态。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-15",
+          "event_at": "2026-12-14T23:39:20Z",
+          "urls": [
+            "https://github.com/langchain-ai/langchainjs/releases/tag/langchain%401.6.12"
+          ],
+          "limitation": "",
+          "rank": 12
+        },
+        {
+          "event_id": "langchain-python-1-7-pii-stream-redaction",
+          "title": "LangChain Python 1.7 在输出流和落盘前脱敏",
+          "summary": "1.7.0 修正个人信息中间件输出脱敏时机，也跳过对被省略的中间件输入做清洗。Agent v3 事件流钩子被标记为弃用。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-15",
+          "event_at": "2026-12-15T00:01:25Z",
+          "urls": [
+            "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0"
+          ],
+          "limitation": "",
+          "rank": 13
+        },
+        {
+          "event_id": "agno-3-3-4-mcp-url-elicitation",
+          "title": "Agno 3.3.4 可在 MCP 要求用户打开链接时暂停任务",
+          "summary": "设置 pause_on_elicitation=True 后，链接请求通过 tool_execution.url_requests 返回，需要用户执行操作时由 needs_url_action 指示。新版还增加可记录带证据的 Goal Findings 及 Slack 原生视图。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-15",
+          "event_at": "2026-12-14T15:40:41Z",
+          "urls": [
+            "https://github.com/agno-agi/agno/releases/tag/v3.3.4"
+          ],
+          "limitation": "",
+          "rank": 14
+        },
+        {
+          "event_id": "github-piwitests-piwi-playwright-dashboard",
+          "title": "前端质量与效率｜Piwi 自托管汇总 Playwright 运行和失败",
+          "summary": "Piwi 是自托管的 Playwright 报告面板，利用 reporter 收集运行数据、聚类相似失败、计算不稳定分数并关联 trace。浏览器扩展和桌面工具是可选组件；活跃版本 0.83.1 在 12 月 10 日发布。",
+          "category": "github",
+          "group": "quality",
+          "groupLabel": "前端质量与效率",
+          "digest_id": "2026-12-15",
+          "event_at": null,
+          "urls": [
+            "https://github.com/PiwiTests/piwi",
+            "https://github.com/PiwiTests/piwi/releases/tag/v0.83.1"
+          ],
+          "limitation": "需部署报告服务并接入 reporter；失败分类是聚类结果，不能替代对 trace 和测试代码的核对。",
+          "rank": 15
+        },
+        {
+          "event_id": "freebie-packet-token-factory-dec15-2026",
+          "title": "免费资源｜Packet Token Factory 免费窗口临近结束",
+          "summary": "模型目录列出 DeepSeek V4.1 Flash NVFP4、MiniMax M3.1 Flash、Qwen2.5 1.5B Instruct 等。API 使用 https://api.packet.ai/v1 和 Chat Completions；需可用的 Packet Serverless 账号、验证手机号并创建服务密钥。官方公开页未列促销专属配额或日重置时间。",
+          "category": "freebie",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-15",
+          "event_at": null,
+          "urls": [
+            "https://dash.packet.ai/docs/token-factory-billing",
+            "https://dash.packet.ai/docs/token-factory-quickstart",
+            "https://dash.packet.ai/docs/token-factory-models"
+          ],
+          "limitation": "免费阶段不从钱包扣费；官方计费页称 12 月 16 日开始收费，未在该页注明切换时区。",
+          "rank": 16
+        }
+      ]
+    },
+    {
       "digest_id": "2026-12-14",
       "focus_event_id": "openai-gpt-6-3-astra-launch",
       "items": [
@@ -11164,6 +11423,28 @@
     }
   ],
   "offers": [
+    {
+      "provider": "Packet · Token Factory",
+      "kind": "limited_free_api",
+      "kindLabel": "官方免费计划，详见条件",
+      "status": "official_verified",
+      "models": [
+        "nvidia-deepseek-v4-1-flash-nvfp4",
+        "minimaxai-minimax-m3-1-flash",
+        "qwen-qwen2-5-1-5b-instruct"
+      ],
+      "other_models": [],
+      "quota": "免费窗口不从钱包扣费；未公布促销专属配额与刷新周期。",
+      "conditions": "需 Packet Serverless 帐号、手机号验证和服务密钥；支持 API 和 Playground。",
+      "expiry": "官方标注免费至 2026 年 12 月 15 日，16 日起钱包计费；计费页没有明确时区。",
+      "privacy": "",
+      "caution": "",
+      "sources": [
+        "https://dash.packet.ai/docs/token-factory-billing",
+        "https://dash.packet.ai/docs/token-factory-quickstart",
+        "https://dash.packet.ai/docs/token-factory-models"
+      ]
+    },
     {
       "provider": "OpenRouter · Flint 1.1",
       "kind": "recurring_free_api",
