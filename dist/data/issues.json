@@ -1,6 +1,328 @@
 {
   "issues": [
     {
+      "digest_id": "2026-12-16",
+      "focus_event_id": "google-lyria-4-ga",
+      "items": [
+        {
+          "event_id": "google-lyria-4-ga",
+          "title": "Google 发布 Lyria 4，支持生成和编辑最长 5 分钟的歌曲",
+          "summary": "Google DeepMind 发布音乐生成与编辑模型 Lyria 4，先规划歌曲结构，再生成 45 秒至 5 分钟的 48 kHz 立体声音频。支持以乐器音频为参考、重写歌曲片段、调整音轨，以及保留演唱特征的歌词跨语言改写。已进入 Flow Music、Gemini、AI Studio 和 Gemini API；API 标准价每次请求 0.10 美元，编辑轮次也计费，无 API 免费层。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T18:00:00Z",
+          "urls": [
+            "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+            "https://ai.google.dev/gemini-api/docs/models/lyria-4",
+            "https://aistudio.google.com/docs/pricing#lyria-4",
+            "https://x.com/GoogleDeepMind/status/2132898781733761348"
+          ],
+          "limitation": "",
+          "rank": 1
+        },
+        {
+          "event_id": "sakana-fugu-max-v2-code",
+          "title": "Sakana 开源 Sakana Code 核心并发布 Fugu Max v2",
+          "summary": "Sakana Code 的 Rust 核心和 CLI 以 Apache-2.0 发布。桌面版支持 Apple Silicon Mac，CLI 支持 macOS 和 Linux。默认编排模型 Fugu Max v2 的 API 每百万 token 输入 1 美元、输出 4.50 美元、缓存输入 0.10 美元。符合条件的新老账户通过 Sakana Code 登录 API Platform 可领一次 10 美元，限前 5,000 个，最晚到 2027 年 1 月 31 日 22:59（北京时间），额度自领取起有效一个月。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T01:43:36.785000+00:00",
+          "urls": [
+            "https://x.com/SakanaAILabs/status/2132652765755359386",
+            "https://sakana.ai/sakana-code-release/",
+            "https://sakana.ai/code/#credits",
+            "https://github.com/SakanaAI/SakanaCode"
+          ],
+          "limitation": "",
+          "rank": 2
+        },
+        {
+          "event_id": "soniox-omnio-v1",
+          "title": "Soniox 发布 Omnio 实时交互模型，支持语音、界面状态和工具调用",
+          "summary": "omnio-v1 将语音、文本、屏幕上下文、应用状态和事件放在一个持续交互里。应用可接收语音和文本回复、在界面中显示内容，或接入自己的工具以执行操作。模型通过 Soniox API 提供，官方称覆盖超过 60 种语言。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T12:26:28.433000+00:00",
+          "urls": [
+            "https://x.com/soniox_ai/status/2132814546972663924",
+            "https://soniox.com/blog/introducing-soniox-omnio",
+            "https://docs.soniox.com/omnio/models"
+          ],
+          "limitation": "",
+          "rank": 3
+        },
+        {
+          "event_id": "openai-enterprise-signals-dec15",
+          "title": "OpenAI 更新企业 AI 用量报告，智能体产品占样本输出量 76%",
+          "summary": "OpenAI 按活跃用户输出 token 将其企业客户样本划分为使用领先组和典型组。报告显示，两组单用户输出量的比值从 5 月 4.9 倍扩大到 11 月 8.1 倍；11 月底智能体产品占样本输出 token 的 76%。数据来自 OpenAI 企业客户，不是全行业调查。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T18:13:58.335000+00:00",
+          "urls": [
+            "https://x.com/OpenAI/status/2132901997800239446",
+            "https://openai.com/index/enterprise-ai-in-2027/",
+            "https://openai.com/signals/enterprise-data/"
+          ],
+          "limitation": "",
+          "rank": 4
+        },
+        {
+          "event_id": "codex-cli-0-178-windows-cloud",
+          "title": "Codex CLI 0.178.0 为 Windows 增加实验性 Cloud 会话入口",
+          "summary": "Windows 可用实验性 /agents 打开 Cloud 会话并从会话内选已上传或受支持的技能。兼容会话增加 /persistent 开关；codex exec 的 JSON 输出补充工具调用、Hook 和子代理事件。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T22:13:51Z",
+          "urls": [
+            "https://github.com/openai/codex/releases/tag/rust-v0.178.0"
+          ],
+          "limitation": "",
+          "rank": 5
+        },
+        {
+          "event_id": "nuxt-5-first-alpha",
+          "title": "Nuxt 5 发布首个 Alpha，允许项目选择 Nitro 2 或 3",
+          "summary": "Nuxt 5 首个 Alpha 将兼容版本 5 的变化设为默认，移除部分已弃用选项。服务端引擎按项目依赖选择 Nitro 2 或 3；Alpha 阶段仍可能增加破坏性变更。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T23:37:35Z",
+          "urls": [
+            "https://github.com/nuxt/nuxt/releases/tag/v5.0.0-alpha.0"
+          ],
+          "limitation": "早期测试版本。",
+          "rank": 6
+        },
+        {
+          "event_id": "nextjs-16-5-2-15-5-31-security",
+          "title": "Next.js 发布 16.5.2 和 15.5.31 安全修复",
+          "summary": "两条维护线同时发补丁，包含 App Router 的 Server Actions 相关凭据保护修复。维护者在对应发布页列出了公告和更新版本。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T21:23:41Z",
+          "urls": [
+            "https://github.com/vercel/next.js/releases/tag/v16.5.2",
+            "https://github.com/vercel/next.js/releases/tag/v15.5.31"
+          ],
+          "limitation": "",
+          "rank": 7
+        },
+        {
+          "event_id": "vscode-1-151-agent-environments",
+          "title": "VS Code 1.151 更新远程智能体会话和自动化管理",
+          "summary": "稳定版扩展 GitHub environments，可让其他设备继续代理会话；新版会话视图可加入主机文件夹，以管理相应自动化。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T13:29:50Z",
+          "urls": [
+            "https://github.com/microsoft/vscode/releases/tag/1.151.0",
+            "https://code.visualstudio.com/updates/v1_151"
+          ],
+          "limitation": "",
+          "rank": 8
+        },
+        {
+          "event_id": "vite-8-4-4-asset-watch",
+          "title": "Vite 8.4.4 修复打包开发模式的资源监听",
+          "summary": "打包模式会监听导入的资源，开发时原生 import glob 补充 sourcemap；Worker 配置和 public 目录导入报错定位到源位置。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T11:26:29Z",
+          "urls": [
+            "https://github.com/vitejs/vite/releases/tag/v8.4.4"
+          ],
+          "limitation": "",
+          "rank": 9
+        },
+        {
+          "event_id": "claude-code-2-1-348-hook-attachments",
+          "title": "Claude Code 2.1.348 为提交 Hook 提供附件清单",
+          "summary": "UserPromptSubmit Hook 可读取此次提交的图片与文档路径。版本还修复短暂断网后部分 HTTP MCP 服务器失去工具，以及重启后部分已停止后台任务重新启动的问题。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T20:07:02Z",
+          "urls": [
+            "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
+          ],
+          "limitation": "",
+          "rank": 10
+        },
+        {
+          "event_id": "vercel-ai-7-1-6-provider-options",
+          "title": "Vercel AI SDK 7.1.6 为模型提供商选项增加类型推断",
+          "summary": "新增按模型推断 providerOptions 的 TypeScript 辅助类型，OpenAI、Anthropic、Google、xAI 等适配包有相应的类型更新。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T18:47:22Z",
+          "urls": [
+            "https://github.com/vercel/ai/releases/tag/ai%407.1.6"
+          ],
+          "limitation": "",
+          "rank": 11
+        },
+        {
+          "event_id": "storybook-11-0-6-a11y-result-size",
+          "title": "Storybook 11.0.6 缩减 Vitest 可访问性结果传输体积",
+          "summary": "Addon Vitest 缩减可访问性运行结果，避免结果过大无法传到浏览器；Builder Vite 处理 --host 允许列表，并修复 HMR 处理时失败故事模块的更新。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T10:14:34Z",
+          "urls": [
+            "https://github.com/storybookjs/storybook/releases/tag/v11.0.6"
+          ],
+          "limitation": "",
+          "rank": 12
+        },
+        {
+          "event_id": "astro-7-5-2-island-csp",
+          "title": "Astro 7.5.2 修复开启 CSP 时部分组件无法激活",
+          "summary": "为 Solid 等渲染器的内联 hydration 脚本自动添加 script-src 哈希；也修复大量重定向与生成页面并存时静态构建尾段过慢。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T18:50:01Z",
+          "urls": [
+            "https://github.com/withastro/astro/releases/tag/astro%407.5.2"
+          ],
+          "limitation": "",
+          "rank": 13
+        },
+        {
+          "event_id": "antigravity-cli-1-5-31-acp-usage",
+          "title": "Antigravity CLI 1.5.31 为 ACP 增加 /usage",
+          "summary": "ACP 可查当前会话上下文、累计 token 和刷新后的账户配额，不发起模型调用；切换至非默认模型时遵循该模型的服务端默认推理强度。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T01:51:04Z",
+          "urls": [
+            "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31"
+          ],
+          "limitation": "",
+          "rank": 14
+        },
+        {
+          "event_id": "qwen-code-0-30-3-pr-cards",
+          "title": "Qwen Code 0.30.3 扩展 PR 卡片与会话恢复",
+          "summary": "会话卡片新增更新分支、撤销要求修改和单 PR 刷新；服务商拒绝重复工具调用时可压缩一次上下文并重试待处理请求。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T19:20:46Z",
+          "urls": [
+            "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3"
+          ],
+          "limitation": "",
+          "rank": 15
+        },
+        {
+          "event_id": "gemini-cli-0-74-search-timeout",
+          "title": "Gemini CLI 0.74 为网页搜索加超时与取消处理",
+          "summary": "网页搜索增加时间限制，在主动取消时停止重试；容器发行包改用 Node 22 多阶段构建运行环境。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T21:16:30Z",
+          "urls": [
+            "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0"
+          ],
+          "limitation": "",
+          "rank": 16
+        },
+        {
+          "event_id": "svelte-5-61-1-async-each",
+          "title": "Svelte 5.61.1 修复异步列表新增项渲染",
+          "summary": "修复包含等待中的组件参数或 snippet 参数时列表新增项渲染，以及错误边界销毁所有者后仍检查派生依赖的问题。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-15T08:06:27Z",
+          "urls": [
+            "https://github.com/sveltejs/svelte/releases/tag/svelte%405.61.1"
+          ],
+          "limitation": "",
+          "rank": 17
+        },
+        {
+          "event_id": "kawada-e2e-filter-assertion-case",
+          "title": "前端质量与效率｜搜索过滤失效时，为什么一条 Playwright 仍通过",
+          "summary": "クロステック・マネジメント的川田在一个应用迁移 4 条用例。故意禁用筛选后，一条只检查预期行存在的 Playwright 测试仍通过，同套 55 条测试里另一条能检出。写明排除项的自然语言断言也检出，复用弱断言的混合方案则仍通过。案例没有验证 CI 成本或整体缺陷检出率。",
+          "category": "quality",
+          "group": "quality",
+          "groupLabel": "前端质量与效率",
+          "digest_id": "2026-12-16",
+          "event_at": "2026-12-07",
+          "author": "川田｜クロステック・マネジメント",
+          "urls": [
+            "https://zenn.dev/xtm_blog/articles/e2e-natural-language-e2e-vs-playwright"
+          ],
+          "limitation": "单应用、4 条迁移用例，未测量 CI 或成本。",
+          "rank": 18
+        },
+        {
+          "event_id": "github-gradium-xn-ptts-local-tts",
+          "title": "GitHub 工具｜xn-ptts 将 Phonon 语音合成带到浏览器",
+          "summary": "Gradium 的 xn-ptts 提供 Phonon 语音合成运行时，浏览器用 WebAssembly 版本下载或读取模型文件，本机也有 CLI。运行时代码为 Apache-2.0；权重授权依版本不同，例如近期的小型英语权重采用 CC BY-NC 4.0。",
+          "category": "github",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-16",
+          "event_at": null,
+          "urls": [
+            "https://github.com/gradium-ai/xn-ptts",
+            "https://github.com/gradium-ai/xn-ptts/releases",
+            "https://huggingface.co/blog/phonon-small"
+          ],
+          "limitation": "权重许可因版本而异，部分仅限非商业用途。",
+          "rank": 19
+        },
+        {
+          "event_id": "freebie-openrouter-deepseek-v4-1-flash-1214-free",
+          "title": "免费资源｜OpenRouter 的 DeepSeek V4.1 Flash 1214 免费 API",
+          "summary": "模型 ID 为 deepseek/deepseek-v4.1-flash-1214:free，输入与输出零价。OpenRouter 免费模型共享每分钟 20 次、基础档每天 50 次；账户累计购入至少 10 美元积分后为每日 1,000 次。需账户与 API 密钥，该路线不支持欧盟区域内路由，未公布促销结束日。",
+          "category": "freebie",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-16",
+          "event_at": null,
+          "urls": [
+            "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214%3Afree",
+            "https://openrouter.ai/docs/api_reference/limits"
+          ],
+          "limitation": "基础免费档无需充值；平台通用上限，实际可用量受上游限制。",
+          "rank": 20
+        }
+      ]
+    },
+    {
       "digest_id": "2026-12-15",
       "focus_event_id": "kling-4-5-preview-dec14",
       "items": [
@@ -11424,25 +11746,22 @@
   ],
   "offers": [
     {
-      "provider": "Packet · Token Factory",
-      "kind": "limited_free_api",
-      "kindLabel": "官方免费计划，详见条件",
+      "provider": "OpenRouter · DeepSeek V4.1 Flash 1214",
+      "kind": "recurring_free_api",
+      "kindLabel": "周期性免费 API",
       "status": "official_verified",
       "models": [
-        "nvidia-deepseek-v4-1-flash-nvfp4",
-        "minimaxai-minimax-m3-1-flash",
-        "qwen-qwen2-5-1-5b-instruct"
+        "deepseek/deepseek-v4.1-flash-1214:free"
       ],
       "other_models": [],
-      "quota": "免费窗口不从钱包扣费；未公布促销专属配额与刷新周期。",
-      "conditions": "需 Packet Serverless 帐号、手机号验证和服务密钥；支持 API 和 Playground。",
-      "expiry": "官方标注免费至 2026 年 12 月 15 日，16 日起钱包计费；计费页没有明确时区。",
+      "quota": "免费模型共享每分钟 20 次、基础档每日 50 次；累计购入至少 10 美元积分后每日 1,000 次。",
+      "conditions": "OpenRouter 账户及 API 密钥；基础档无需充值，暂不支持欧盟区域内路由。",
+      "expiry": "未公布结束日期。",
       "privacy": "",
-      "caution": "",
+      "caution": "不带 :free 的模型 ID 另行计费。",
       "sources": [
-        "https://dash.packet.ai/docs/token-factory-billing",
-        "https://dash.packet.ai/docs/token-factory-quickstart",
-        "https://dash.packet.ai/docs/token-factory-models"
+        "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214%3Afree",
+        "https://openrouter.ai/docs/api_reference/limits"
       ]
     },
     {
@@ -11462,25 +11781,6 @@
       "sources": [
         "https://openrouter.ai/recursive/flint-v1.1%3Afree",
         "https://openrouter.ai/docs/api_reference/limits"
-      ]
-    },
-    {
-      "provider": "Vercel AI Gateway · Muse Ember 1.1",
-      "kind": "limited_time_free_api_and_coding",
-      "kindLabel": "限时免费 API / 编程",
-      "status": "official_verified",
-      "models": [
-        "meta/muse-ember-1.1"
-      ],
-      "other_models": [],
-      "quota": "活动期间请求零价；活动专用额度与重置周期未公布。",
-      "conditions": "要有 Vercel AI Gateway 密钥，不需要 Meta 账户；官方未公布活动特定地区和绑卡条件。可从 SDK、Responses、Chat Completions、Anthropic Messages 或已连接编码助手使用。",
-      "expiry": "官方发布截至 2026 年 12 月 15 日，未标明精确小时和时区。",
-      "privacy": "官方公告标注支持零数据保留和不训练。",
-      "caution": "活动结束后使用标准价格。",
-      "sources": [
-        "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
-        "https://vercel.com/docs/ai-gateway/pricing"
       ]
     },
     {
@@ -12157,25 +12457,6 @@
       "caution": "",
       "sources": [
         "https://www.trae.ai/pricing"
-      ]
-    },
-    {
-      "provider": "Devin SWE-2 Flash 限时活动",
-      "kind": "limited_time_free_coding_app",
-      "kindLabel": "官方免费计划，详见条件",
-      "status": "official_verified",
-      "models": [
-        "SWE-2 Flash Medium",
-        "SWE-2 Flash High（付费套餐）",
-        "SWE-2 Flash Max（付费套餐）"
-      ],
-      "other_models": [],
-      "quota": "官方未公布统一免费请求数、token 上限或重置周期；以套餐当前模型选择器为准。",
-      "conditions": "在 Devin Desktop、Devin CLI 使用，不含 Devin cloud。Free 可选 Medium，High/Max 需要付费套餐；实时语音通话的代理模型不享受此限免。旧积分企业套餐有单独价格，不适用此自助套餐免费规则。",
-      "expiry": "自助套餐限免至北京时间 2026 年 12 月 5 日 02:00。",
-      "caution": "SWE-2 Flash 与 SWE-2 的免费范围和截止日不同，以所选模型为准。",
-      "sources": [
-        "https://docs.devin.ai/desktop/models"
       ]
     },
     {
