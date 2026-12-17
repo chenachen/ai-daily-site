@@ -1,6 +1,295 @@
 {
   "issues": [
     {
+      "digest_id": "2026-12-17",
+      "focus_event_id": "force-seed22-turbo-showcase",
+      "items": [
+        {
+          "event_id": "force-seed22-turbo-showcase",
+          "title": "火山引擎在 FORCE 发布豆包 Seed 2.2 Turbo",
+          "summary": "火山引擎在 FORCE 公布豆包 Seed 2.2 Turbo。方舟模型 ID 为 doubao-seed-2-2-turbo-261215，覆盖办公、调研、多模态理解和工具调用。方舟列出的标准价每百万 token 为非音频输入 3 元、输出 15 元、音频输入 45 元。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-16T14:20:13+08:00",
+          "urls": [
+            "https://mp.weixin.qq.com/s?__biz=MzI0NzU1NzI5NQ==&mid=2247547408&idx=1&sn=5ed29b696fb7af8a67dcb863fc06c198",
+            "https://docs.volcengine.com/docs/ark/model-list?lang=zh",
+            "https://console.volcengine.com/ark/region:cn-beijing/docs/model-release-announcement"
+          ],
+          "limitation": "",
+          "rank": 1
+        },
+        {
+          "event_id": "force-seed-world-preview",
+          "title": "豆包 Seed-World 1.0 开放邀测，网页可实时控制生成场景",
+          "summary": "预览 API 型号 doubao-seed-world-1-0-preview-261215 需邀测。网页通过 @volcengine/seed-world 发送键鼠或文字指令并播放实时画面；一个初始 World 可开多个只进入一次的 Session。单次最长 60 秒，结束后返回 720p MP4 和 JSONL 交互日志。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-16T14:20:13+08:00",
+          "urls": [
+            "https://docs.volcengine.com/docs/ark/seed-world-1-0?lang=zh",
+            "https://mp.weixin.qq.com/s?__biz=MzI0NzU1NzI5NQ==&mid=2247547408&idx=1&sn=5ed29b696fb7af8a67dcb863fc06c198",
+            "https://docs.volcengine.com/docs/ark/model-list?lang=zh"
+          ],
+          "limitation": "",
+          "rank": 2
+        },
+        {
+          "event_id": "force-seedance-26-onstage",
+          "title": "火山引擎在 FORCE 公布视频生成模型 Seedance 2.6",
+          "summary": "火山引擎在大会公布视频生成模型 Seedance 2.6，并预告后续版本 Seedance 3.0。该次官宣未给出 Seedance 2.6 的公开 API 型号、价格或开放时间。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-16T14:20:13+08:00",
+          "urls": [
+            "https://www.volcengine.com/event/force-2612",
+            "https://mp.weixin.qq.com/s?__biz=MzI0NzU1NzI5NQ==&mid=2247547408&idx=1&sn=5ed29b696fb7af8a67dcb863fc06c198",
+            "https://www.stcn.com/article/detail/4383347.html"
+          ],
+          "limitation": "",
+          "rank": 3
+        },
+        {
+          "event_id": "google-workspace-antigravity-work-accounts",
+          "title": "Google Workspace 支持以组织账户开通 Antigravity",
+          "summary": "符合条件的 Workspace 工作账户可通过 Antigravity App 2.41.1+、CLI 1.5.31+ 或受支持编辑器扩展登录。Team 席位的周额度按人分配，与团队 Gemini agent 共用；只用预付费无额外席位费，从首个计费请求扣组织余额。个人 Google AI Ultra 额度独立。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-16T15:13:23+08:00",
+          "urls": [
+            "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace"
+          ],
+          "limitation": "",
+          "rank": 4
+        },
+        {
+          "event_id": "deepseek-harness-rc3-cua-default",
+          "title": "DeepSeek Harness 0.3.0-rc.3 默认启用电脑操作插件",
+          "summary": "该预发布版默认启用电脑操作插件，投屏预览显示虚拟指针移动路径及点击位置；Windows 修复操作失败或取消后部分按键、鼠标按钮未释放，以及缩放截图误报。应用授权仍由单独流程管理。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-16T08:22:41Z",
+          "urls": [
+            "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3"
+          ],
+          "limitation": "官方发布页为预发布，未上传独立安装器。",
+          "rank": 5
+        },
+        {
+          "event_id": "openai-sdk-agent-session-outcome",
+          "title": "OpenAI 更新 Node 和 Python SDK，公开智能体会话结局状态",
+          "summary": "Node 7.77.0 公开会话结局状态、命令与事件，并降低嵌入及流式响应的内存使用；Python 3.72.0 同步更新结局状态接口。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-16T22:29:24Z",
+          "urls": [
+            "https://github.com/openai/openai-node/releases/tag/v7.77.0",
+            "https://github.com/openai/openai-python/releases/tag/v3.72.0"
+          ],
+          "limitation": "",
+          "rank": 6
+        },
+        {
+          "event_id": "openai-sdk-org-webhook-management",
+          "title": "OpenAI Node 与 Python SDK 新增组织 Webhook 管理接口",
+          "summary": "Node 7.76.0 与 Python 3.71.0 新增管理组织 Webhook 端点的接口；可用权限取决于 API 账户与组织配置。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-16T06:50:40Z",
+          "urls": [
+            "https://github.com/openai/openai-node/releases/tag/v7.76.0",
+            "https://github.com/openai/openai-python/releases/tag/v3.71.0"
+          ],
+          "limitation": "",
+          "rank": 7
+        },
+        {
+          "event_id": "copilot-cli-1-0-128-agent-plugins",
+          "title": "GitHub Copilot CLI 1.0.128 支持 Agent Plugins 1.1 和音频附件",
+          "summary": "支持可移植的 Hook、技能和 MCP 配置文件；选用 GPT-6.3 Astra 时可附加 WAV、MP3、M4A、WebM 和 Ogg 录音。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-16T13:07:11Z",
+          "urls": [
+            "https://github.com/github/copilot-cli/releases/tag/v1.0.128"
+          ],
+          "limitation": "",
+          "rank": 8
+        },
+        {
+          "event_id": "claude-code-2-1-349-mcp-events",
+          "title": "Claude Code 2.1.349 开放订阅 MCP 事件的测试功能",
+          "summary": "Pro、Max 和 Ultra 可选择启用 MCP 服务器事件订阅。交互终端新增内置 Claude Platform 插件，可查 Claude API 文档，并用 /plugin 关闭插件。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-16T18:15:07Z",
+          "urls": [
+            "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+            "https://code.claude.com/docs/en/mcp"
+          ],
+          "limitation": "",
+          "rank": 9
+        },
+        {
+          "event_id": "zed-1-33-agent-npm-controls",
+          "title": "Zed 1.33 加入智能体自动运行 npm 命令的控制",
+          "summary": "加入实验性设置，控制何时自动下载 npm 包和运行 npm 命令；新增终端工具输出大小设置，Markdown 预览支持更多 Mermaid 图，包括 C4。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-16T17:49:42Z",
+          "urls": [
+            "https://github.com/zed-industries/zed/releases/tag/v1.33.0"
+          ],
+          "limitation": "",
+          "rank": 10
+        },
+        {
+          "event_id": "story-11-0-7-lockfile",
+          "title": "Storybook 11.0.7 用 storybook.lock 记录安装与升级",
+          "summary": "记录安装、升级和启动；Addon Vitest 测试运行工具不再包含 Story 的 globals 和 props，Docgen 改进直接属性、继承接口和泛型参数的说明。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-16T15:48:27Z",
+          "urls": [
+            "https://github.com/storybookjs/storybook/releases/tag/v11.0.7"
+          ],
+          "limitation": "",
+          "rank": 11
+        },
+        {
+          "event_id": "adk-217-classifier-live-context",
+          "title": "Google ADK Python 2.17 增加批量分类和 Live 会话热更新",
+          "summary": "ClassifierNode 支持在一次调用中处理多道分类问题并可接 Vertex AI Decisions；完整 ADK App 可导出为 MCP server，Gemini Live 会话可更新系统指令和工具而不重连。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-17T00:11:34Z",
+          "urls": [
+            "https://github.com/google/adk-python/releases/tag/v2.17.0"
+          ],
+          "limitation": "",
+          "rank": 12
+        },
+        {
+          "event_id": "stagehand-450-role-iframe",
+          "title": "Stagehand 4.5.0 加入按可访问角色和名称定位",
+          "summary": "TypeScript 和 Python 可按角色或文字找元素、链式查找 iframe 内目标，也可订阅主页面和子框架网络响应。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-16T03:02:23Z",
+          "urls": [
+            "https://github.com/browserbase/stagehand/releases/tag/%40browserbasehq/stagehand%404.5.0",
+            "https://github.com/browserbase/stagehand/releases/tag/stagehand-python%404.5.0"
+          ],
+          "limitation": "",
+          "rank": 13
+        },
+        {
+          "event_id": "vercel-ai-719-stream-citations",
+          "title": "Vercel AI SDK 更新网关选项推断和流式文本引用",
+          "summary": "7.1.8 为直接传入模型 ID 字符串时推断 Gateway 和上游选项，7.1.9 修复流式文本在模型调用结束回调中保留引用。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-16T20:20:22Z",
+          "urls": [
+            "https://github.com/vercel/ai/releases/tag/ai%407.1.9",
+            "https://github.com/vercel/ai/releases/tag/ai%407.1.8"
+          ],
+          "limitation": "",
+          "rank": 14
+        },
+        {
+          "event_id": "antigravity-cli-1-5-32-mdm",
+          "title": "Antigravity CLI 1.5.32 支持在设备上部署组织级管理设置",
+          "summary": "没有 Gemini Enterprise 云端管理配置的组织，可用设备管理分发 admin_settings.json，设置智能体、浏览器、MCP 和功能控制；存在云端管理时云端规则优先。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-16T06:48:42Z",
+          "urls": [
+            "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.32"
+          ],
+          "limitation": "",
+          "rank": 15
+        },
+        {
+          "event_id": "mosh-checkout-e2e-legacy-preview",
+          "title": "前端质量与效率｜E2E 全绿，实际跑的是旧页面",
+          "summary": "MOSH Payment 工程师中村复盘支付页面迁移：预览路由漏配，让针对新页面的 E2E 一直跑在旧实现上。作者另举例，页面显示金额正确，实际支付授权金额却不同。两类问题分别要求确认测试目标和按业务规格核对后续结果；迁移在文章发布时尚未全面切换。",
+          "category": "quality",
+          "group": "quality",
+          "groupLabel": "前端质量与效率",
+          "digest_id": "2026-12-17",
+          "event_at": "2026-12-16",
+          "author": "中村｜MOSH Payment",
+          "urls": [
+            "https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a"
+          ],
+          "limitation": "单次迁移复盘，未给出跨项目验证结果。",
+          "rank": 16
+        },
+        {
+          "event_id": "github-magnitudedev-magnitude-inference",
+          "title": "GitHub 工具｜Magnitude 在 GPU、内存和 SSD 间分配本地模型",
+          "summary": "Magnitude 是开源本地推理服务，将模型在 GPU、内存及 SSD 间分配。支持下载适配的量化模型及启动与 OpenAI API 兼容的本地服务，桌面入口覆盖 Mac 和 PC。模型能否运行、生成速度取决于具体量化、硬件和存储。",
+          "category": "github",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-17",
+          "event_at": null,
+          "urls": [
+            "https://github.com/magnitudedev/magnitude",
+            "https://github.com/magnitudedev/magnitude/releases"
+          ],
+          "limitation": "不同量化和设备的可用性与速度不同。",
+          "rank": 17
+        },
+        {
+          "event_id": "freebie-opencode-deepseek-flash1214",
+          "title": "免费资源｜OpenCode 提供 DeepSeek V4.1 Flash 1214 限免入口",
+          "summary": "OpenCode Console 目录列出 DeepSeek V4.1 Flash 1214 Free，客户端模型标识 opencode/deepseek-v4.1-flash-free，兼容 API 模型 ID 为 deepseek-v4.1-flash-free。官方标为限时免费，未公布具体配额、重置周期或结束时间。",
+          "category": "freebie",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-17",
+          "event_at": null,
+          "urls": [
+            "https://opencode.ai/docs/zen/"
+          ],
+          "limitation": "限时；通过 Console API 使用需账户与密钥，配额未公布。",
+          "rank": 18
+        }
+      ]
+    },
+    {
       "digest_id": "2026-12-16",
       "focus_event_id": "google-lyria-4-ga",
       "items": [
