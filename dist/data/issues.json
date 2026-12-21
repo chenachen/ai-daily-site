@@ -1,6 +1,252 @@
 {
   "issues": [
     {
+      "digest_id": "2026-12-21",
+      "focus_event_id": "google-gemini-helium-launch",
+      "items": [
+        {
+          "event_id": "google-gemini-helium-launch",
+          "title": "Google 发布 Gemini Helium：百万上下文与常规代码任务",
+          "summary": "Gemini Helium 面向高频、多步骤任务及日常代码编辑，支持 100 万 token 上下文。Google 在内部中等推理强度代码测试中估计，相比 Gemini Hydrogen，同类任务的成本降低约 20% 至 30%；两款标准 API 单价相同，差异来自任务用量。Helium 同时向 Gemini 应用及 Google Search 推送。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-21",
+          "event_at": "2026-12-18T16:00:00Z",
+          "urls": [
+            "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+            "https://aistudio.google.com/docs/pricing#gemini-helium",
+            "https://aistudio.google.com/docs/google-ai-plan-in-other-apps#plan-limits"
+          ],
+          "limitation": "",
+          "rank": 1
+        },
+        {
+          "event_id": "openai-gpt-live-12-video-launch",
+          "title": "OpenAI 发布 GPT‑Live‑1.2，语音模型支持实时视频",
+          "summary": "GPT‑Live‑1.2 可在对话中同时接收视频、听和说；OpenAI API 在 Live 会话中通过 WebRTC 接收视频输入。ChatGPT 移动端的合资格订阅可以共享摄像头或屏幕，Free 和 Go 的 Quip 只支持音频。新版也用于 Codex 的语音和 Dot 通话。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-21",
+          "event_at": "2026-12-18T16:21:59.214000+00:00",
+          "urls": [
+            "https://openai.com/index/introducing-gpt-live-1-2/",
+            "https://x.com/OpenAI/status/2133960979360985268",
+            "https://developers.openai.com/api/docs/changelog",
+            "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+          ],
+          "limitation": "",
+          "rank": 2
+        },
+        {
+          "event_id": "openai-skydive-windows-rollout",
+          "title": "OpenAI 将 Skydive 推向 Windows 版 ChatGPT",
+          "summary": "Skydive 可根据文字或语音操作桌面，由用户授予所需权限。Windows 需 Windows 10 2004／19041 或以上；入口在 ChatGPT 桌面端个人资料旁。符合条件的 Plus 和 Business Standard 每周另有最多 1 小时 Default 速度，首次使用起每七天刷新；2027 年 1 月 3 日 02:00（北京时间）结束。Plus 活动不含 EEA、英国及瑞士，Pro 不在该活动内。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-21",
+          "event_at": "2026-12-18T20:55:35.792000+00:00",
+          "urls": [
+            "https://openai.com/index/meet-skydive/",
+            "https://x.com/ChatGPT/status/2134029835479499198",
+            "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows",
+            "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+          ],
+          "limitation": "",
+          "rank": 3
+        },
+        {
+          "event_id": "opencode-266-remote-gui-plugins",
+          "title": "OpenCode 2.6.6 将实验性 GUI 插件扩展到 Web 和远程服务",
+          "summary": "Web 及连接远程服务器的桌面端可加载 GUI 插件，按服务器隔离。侧栏新增可折叠的置顶与项目标题，媒体面板改为连续滚动。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-21",
+          "event_at": "2026-12-20T07:28:46Z",
+          "urls": [
+            "https://github.com/anomalyco/opencode/releases/tag/v2.6.6"
+          ],
+          "limitation": "远程和 Web GUI 插件仍属实验功能。",
+          "rank": 4
+        },
+        {
+          "event_id": "qwen-code-0309-preview-inspect",
+          "title": "Qwen Code 0.30.9 为网页预览加入元素拾取与控制台诊断",
+          "summary": "Web Shell 和桌面端的 Live Web Preview 可选择页面元素并收集控制台诊断，需显式开启。Web Shell 右侧还新增 PR 讨论和变更面板。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-21",
+          "event_at": "2026-12-20T18:54:24Z",
+          "urls": [
+            "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9"
+          ],
+          "limitation": "预览检查为可选功能；不是默认收集。",
+          "rank": 5
+        },
+        {
+          "event_id": "claude-code-21353-mcp-skills-ga",
+          "title": "Claude Code 2.1.353 正式支持来自 MCP 服务器的 Skills",
+          "summary": "MCP 服务器提供的 Skills 由预览转为正式支持；后台工作触发新轮次时，非交互 JSON 输出用 earlier_results 保留前面轮次的结果。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-21",
+          "event_at": "2026-12-18T20:34:55Z",
+          "urls": [
+            "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+          ],
+          "limitation": "",
+          "rank": 6
+        },
+        {
+          "event_id": "copilot-cli-10129-persistent-folders",
+          "title": "GitHub Copilot CLI 1.0.129 支持保存仓库内的目录授权",
+          "summary": "可用 /add-dir <dir> --save 保存目录访问，以后在同一仓库生效；用 /list-dirs 查看、/remove-dir 撤销。受信工作区也可从项目的 .copilot 目录加载 Skills 和 MCP 配置。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-21",
+          "event_at": "2026-12-18T16:21:21Z",
+          "urls": [
+            "https://github.com/github/copilot-cli/releases/tag/v1.0.129"
+          ],
+          "limitation": "保存范围为同一仓库；项目配置加载要求工作区受信。",
+          "rank": 7
+        },
+        {
+          "event_id": "antigravity-cli-161-local-plugin-hooks",
+          "title": "Antigravity CLI 1.6.1 支持 Agent Plugins 的本地 Hooks",
+          "summary": "支持读取 Agent Plugins 1.1.0 的 hooks.json，并在本地会话运行 SessionStart、PreToolUse、PostToolUse、Stop 和 UserPromptSubmit；交互对话新增仅含图片或媒体的消息支持。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-21",
+          "event_at": "2026-12-18T21:59:11Z",
+          "urls": [
+            "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.1"
+          ],
+          "limitation": "这些 Hooks 不适用于 --remote-agent。",
+          "rank": 8
+        },
+        {
+          "event_id": "vue-3548-keyed-static-range",
+          "title": "Vue 3.5.48 修复带 key 片段移动时的静态 DOM 错位",
+          "summary": "v-for 的多个条目可共用编译器缓存的静态 VNode。补丁在遍历时用 cloneIfMounted 按需克隆，再继承该条目的 el 与 anchor。上游回归测试编译出静态 VNode 后检验列表反转、前插与替换。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-21",
+          "event_at": "2026-12-18T06:44:31Z",
+          "urls": [
+            "https://github.com/vuejs/core/releases/tag/v3.5.48",
+            "https://github.com/vuejs/core/commit/bfec01b9a410cddb25ad02d61b26b6c1364edd4f"
+          ],
+          "limitation": "",
+          "rank": 9
+        },
+        {
+          "event_id": "vercel-ai-7116-stream-retry",
+          "title": "Vercel AI SDK 7.1.16 修复流式重试丢失数组首项",
+          "summary": "新步骤或流重试现在重置数组元素计数，让 elementStream 发出重试后的首批元素；已派发的工具调用也不会因为重复完成事件再次进入队列。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-21",
+          "event_at": "2026-12-20T23:38:20Z",
+          "urls": [
+            "https://github.com/vercel/ai/releases/tag/ai%407.1.16"
+          ],
+          "limitation": "",
+          "rank": 10
+        },
+        {
+          "event_id": "openai-node-780-responses-tool-settings",
+          "title": "OpenAI Node SDK 7.80.0 支持更新 Responses 配置的工具",
+          "summary": "Node SDK 更新 Responses 配置的工具字段，并在读取 HTTP 错误正文时执行请求超时；SSE 流区分中途读取失败与调用者主动停止。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-21",
+          "event_at": "2026-12-19T19:55:28Z",
+          "urls": [
+            "https://github.com/openai/openai-node/releases/tag/v7.80.0"
+          ],
+          "limitation": "",
+          "rank": 11
+        },
+        {
+          "event_id": "ollama-04025-mistral5-import",
+          "title": "Ollama 0.40.25 增加 Mistral 5 的量化模型导入支持",
+          "summary": "mlxrunner 新增 Mistral 5 预览家族 NemoChonk 的量化主干导入支持。无图形界面的 Linux 登录也不再尝试自动打开浏览器。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-21",
+          "event_at": "2026-12-19T09:09:59Z",
+          "urls": [
+            "https://github.com/ollama/ollama/releases/tag/v0.40.25"
+          ],
+          "limitation": "NemoChonk 导入位于 mlxrunner 路径。",
+          "rank": 12
+        },
+        {
+          "event_id": "quality-nuxt-email-clean-consumer-install",
+          "title": "前端质量与效率｜锁文件通过，为什么用户新装却构建失败？",
+          "summary": "Mokkapps 报告：锁文件固定 plugin-vue 6.0.10，而用户按版本范围新装拿到 6.1.1。Nuxt 4.7.1 的 Nitro 生产构建在 Vite 外调用加载钩子时，没有 this.environment，读取 config 抛错。上游 6.1.2 加入可选访问后，下游 4.2.2 解除临时锁定。其兼容测试先打包，再把 tarball 装进临时应用；对应 Windows 作业的冻结安装、构建与兼容测试均通过。",
+          "category": "quality",
+          "group": "quality",
+          "groupLabel": "前端质量与效率",
+          "digest_id": "2026-12-21",
+          "event_at": "2026-12-19T17:05:57Z",
+          "author": "Mokkapps · Nuxt Email Renderer",
+          "urls": [
+            "https://github.com/Mokkapps/nuxt-email-renderer/releases/tag/v4.2.2",
+            "https://github.com/Mokkapps/nuxt-email-renderer/pull/80",
+            "https://github.com/vitejs/vite-plugin-vue/commit/398c1da11594711a86c88d421c08c8d7e3f1bb31",
+            "https://github.com/Mokkapps/nuxt-email-renderer/actions/runs/50514594697/job/155866143998"
+          ],
+          "limitation": "证据覆盖该包的 Nuxt 4.7.1 Windows 等配置。",
+          "rank": 13
+        },
+        {
+          "event_id": "github-aidenybai-react-grab",
+          "title": "GitHub 工具｜React Grab 把选中的页面元素和源码位置交给编码助手",
+          "summary": "React Grab 在开发页面提供元素选取，复制的上下文包含元素和组件栈；能解析时附源码路径与行列，供编码助手定位。仓库提供项目内集成与 CLI 入口。",
+          "category": "github",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-21",
+          "event_at": null,
+          "urls": [
+            "https://github.com/aidenybai/react-grab"
+          ],
+          "limitation": "源码定位依赖开发环境提供相应组件信息，不是任意线上页面的源码提取功能。",
+          "rank": 14
+        },
+        {
+          "event_id": "freebie-gemini-helium-api-free-tier",
+          "title": "免费资源｜Gemini Helium 提供 Gemini API 免费档",
+          "summary": "Gemini API 免费档列出 gemini-helium，定价表标注适用的输入、输出免费。需在支持地区使用 Google AI Studio 创建项目和 API Key；限额按项目及档位，当前值可在 AI Studio 查看。官方未公告活动截止；免费档内容可能用于改进产品。",
+          "category": "freebie",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-21",
+          "event_at": null,
+          "urls": [
+            "https://aistudio.google.com/docs/pricing#gemini-helium",
+            "https://aistudio.google.com/docs/rate-limits",
+            "https://aistudio.google.com/docs/available-regions"
+          ],
+          "limitation": "这是 API 免费档；额度和速率按实际项目显示。",
+          "rank": 15
+        }
+      ]
+    },
+    {
       "digest_id": "2026-12-18",
       "focus_event_id": "mistral-5-nano-flash-preview",
       "items": [
@@ -12301,6 +12547,26 @@
     }
   ],
   "offers": [
+    {
+      "provider": "Google Gemini API · Gemini Helium",
+      "kind": "recurring_free_api",
+      "kindLabel": "周期性免费 API",
+      "status": "official_verified",
+      "models": [
+        "gemini-helium"
+      ],
+      "other_models": [],
+      "quota": "官方价格表列 Free Tier；速率和每日限制按项目及档位，以 AI Studio 中的项目当前显示为准。",
+      "conditions": "支持地区内的 Google AI Studio 项目与 API Key；与订阅或第三方应用试点额度分开。",
+      "expiry": "官方未公布固定结束日期。",
+      "privacy": "免费档的内容可能被用于改进产品。",
+      "caution": "适用具体模型与项目额度，不代表所有 Gemini 型号免费。",
+      "sources": [
+        "https://aistudio.google.com/docs/pricing#gemini-helium",
+        "https://aistudio.google.com/docs/rate-limits",
+        "https://aistudio.google.com/docs/available-regions"
+      ]
+    },
     {
       "provider": "Vercel AI Gateway · Mistral 5 Nano",
       "kind": "recurring_free_api",
