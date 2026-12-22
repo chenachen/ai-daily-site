@@ -1,6 +1,214 @@
 {
   "issues": [
     {
+      "digest_id": "2026-12-22",
+      "focus_event_id": "anthropic-claude-opus-sonnet-56-launch",
+      "items": [
+        {
+          "event_id": "anthropic-claude-opus-sonnet-56-launch",
+          "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，两款均支持百万上下文",
+          "summary": "Opus 5.6 和 Sonnet 5.6 支持 100 万 token 上下文，进入 Claude、Claude Code 和 Claude API。Claude Code 多数方案默认切换到相应 5.6；Enterprise 由管理员启用，已有的 5.5 推理强度及自动压缩设置不自动继承。发版时 Amazon Bedrock Mantle 独立端点仍不支持两款模型。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-22",
+          "event_at": "2026-12-21T19:35:06Z",
+          "urls": [
+            "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+            "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+          ],
+          "limitation": "",
+          "rank": 1
+        },
+        {
+          "event_id": "openai-agents-js-0250-processors",
+          "title": "OpenAI Agents JS 0.25.0 允许集成独立移除自己的追踪处理器",
+          "summary": "应用可检查已注册的 tracing 处理器，并移除自身注册的实例而不关闭整个追踪系统；跨新版和旧版集成可先检测处理器管理支持。新版也更新会话清理和工具审批处理。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-22",
+          "event_at": "2026-12-21T21:15:51Z",
+          "urls": [
+            "https://github.com/openai/openai-agents-js/releases/tag/%40openai/agents%400.25.0"
+          ],
+          "limitation": "",
+          "rank": 2
+        },
+        {
+          "event_id": "copilot-cli-101300-preview-flex",
+          "title": "Copilot CLI 1.0.130 预览版加入 Flex 请求档",
+          "summary": "支持在非交互提示词模式对兼容模型使用 Flex 服务档，允许配置超时与标准档回退；连上相应 Copilot Connector 后可调用内置 Skills。后续 1.0.130-2 预览补充 Claude 5.6 支持。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-22",
+          "event_at": "2026-12-21T02:53:18Z",
+          "urls": [
+            "https://github.com/github/copilot-cli/releases/tag/v1.0.130-0",
+            "https://github.com/github/copilot-cli/releases/tag/v1.0.130-2"
+          ],
+          "limitation": "Flex 依赖模型支持；该条对应预发布版本。",
+          "rank": 3
+        },
+        {
+          "event_id": "opencode-native-preview7-jobs",
+          "title": "OpenCode Rust 终端客户端预览加入静简记录和后台任务列表",
+          "summary": "Native Preview 7 的 Low 详细度变为偏正文的静简记录，保留实时活动行；Jobs 可显示图像和视频任务进度，侧栏可查看缓存命中与子代理用量。沿用 OpenCode 服务端。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-22",
+          "event_at": "2026-12-21T22:27:34Z",
+          "urls": [
+            "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7"
+          ],
+          "limitation": "官方只试跑 Linux x64，其他构建未由发行方验证。",
+          "rank": 4
+        },
+        {
+          "event_id": "vercel-ai-7117-async-tools",
+          "title": "Vercel AI SDK 7.1.17 支持流中返回异步客户端工具结果",
+          "summary": "streamText 和 ToolLoopAgent 可在异步工具完成时交付实际结果，步骤结束时报告仍在运行的工具。版本还修复工具并发限制与界面历史中迟到的工具结果。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-22",
+          "event_at": "2026-12-21T20:17:59Z",
+          "urls": [
+            "https://github.com/vercel/ai/releases/tag/ai%407.1.17"
+          ],
+          "limitation": "Anthropic 的示例需要启用其 wait 工具及 async 选项。",
+          "rank": 5
+        },
+        {
+          "event_id": "oxfmt-084-native-svelte",
+          "title": "Oxfmt 0.84.0 原生格式化 Svelte 文件",
+          "summary": "新增 .svelte 原生格式化，处理标记、脚本、块与片段，并调整对 pre 内容、忽略指令及空白的保留逻辑。新版 .svelte 文件会进入其格式化路径。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-22",
+          "event_at": "2026-12-21T19:10:24Z",
+          "urls": [
+            "https://github.com/oxc-project/oxc/releases/tag/oxfmt_v0.84.0"
+          ],
+          "limitation": "",
+          "rank": 6
+        },
+        {
+          "event_id": "vite-845-css-watch-hmr",
+          "title": "Vite 8.4.5 保留 CSS 热更新裸查询参数并修复监听出错后的清理",
+          "summary": "样式表 HMR 保留不带值的查询标记；构建监听出错会关闭结果，开发态原生动态 import 变量插件提供 sourcemap。Lightning CSS 增加 es2026 构建目标。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-22",
+          "event_at": "2026-12-21T08:22:18Z",
+          "urls": [
+            "https://github.com/vitejs/vite/releases/tag/v8.4.5"
+          ],
+          "limitation": "",
+          "rank": 7
+        },
+        {
+          "event_id": "astro-753-asset-query-chunk-hash",
+          "title": "Astro 7.5.3 修复跨部署复用过期前端 chunk",
+          "summary": "当 assetQueryParams 改变内部导入查询参数时，存在子导入的 chunk 现在会改用新哈希文件名；不含导入的 chunk 不变。版本也修复 client:only 组件同时被内容集合引用时生产 CSS 遗失。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-22",
+          "event_at": "2026-12-21T21:25:49Z",
+          "urls": [
+            "https://github.com/withastro/astro/releases/tag/astro%407.5.3"
+          ],
+          "limitation": "",
+          "rank": 8
+        },
+        {
+          "event_id": "magnitude-0346-local-agent-workspace",
+          "title": "Magnitude 0.3.46/47 加入本地多步代理和会话工作文件夹",
+          "summary": "桌面及 Web 工作区的 Chat 新增读写、搜索、执行与 Skills 能力，并可在会话级选择只读或完整访问。0.3.47 可为会话选定工作文件夹，使相对路径和默认搜索以该目录为准。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-22",
+          "event_at": "2026-12-21T05:19:18Z",
+          "urls": [
+            "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.46",
+            "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.47"
+          ],
+          "limitation": "工作文件夹是路径基准，不阻止显式绝对路径；只读模式单独禁止写入与 shell。",
+          "rank": 9
+        },
+        {
+          "event_id": "langchain-171-trace-policy",
+          "title": "LangChain 1.7.1 让中间件检查新增或被编辑的消息",
+          "summary": "PIIMiddleware 在 Agent 流程中检查新增及改写的用户消息，并增加 IPv6 识别。模型节点应用默认追踪策略；发行版还更新 Python 3.15 支持。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-22",
+          "event_at": "2026-12-21T06:50:01Z",
+          "urls": [
+            "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1"
+          ],
+          "limitation": "",
+          "rank": 10
+        },
+        {
+          "event_id": "claude-2026-holiday-usage-benefit",
+          "title": "限时福利｜Claude 合资格订阅用量最多翻倍，部分另获一次重置；OpenRouter 提供 INTELLECT-4 免费路由",
+          "summary": "活动期间，合资格 Pro、Max、Ultra、Team 和按席位 Enterprise 的用量按一半计入原有限额。个人账号或工作区须在 12 月 22 日 02:00（北京时间）前创建；已经在该时点前订阅或获分配席位且符合条件的用户另可在设置的用量页使用一次重置。覆盖 Claude 网页、应用和 Claude Code；不覆盖 API、用量积分或免费计划。活动本身不会自动清空已用额度。另有独立的 OpenRouter API 免费路由 prime-intellect/intellect-4:free：需账号及 API Key，通常每分钟最多 20 次；累计购买积分不足 10 美元的账号每日 50 次，达到 10 美元的账号每日 1,000 次，按 UTC 日刷新。模型或供应方也可能限流，官方未公告该免费路由截止日期。",
+          "category": "freebie",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-22",
+          "event_at": null,
+          "urls": [
+            "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+            "https://openrouter.ai/prime-intellect/intellect-4%3Afree",
+            "https://openrouter.ai/docs/api_reference/limits"
+          ],
+          "limitation": "这是既有订阅用量加成和有条件的手动重置，不是 Claude API 额度；OpenRouter 按带 :free 后缀的路由计。",
+          "rank": 11
+        },
+        {
+          "event_id": "github-leonxlnx-cinetic",
+          "title": "GitHub 工具｜Cinetic 为代码生成的视频提供镜头与审片工作流",
+          "summary": "Cinetic 用 Skills 指导素材准备、镜头计划和画面复核。可以接入现有渲染器；本地工具需要 Python 3.10+、FFmpeg（含 libx264）及 ffprobe。工具选荐为仓库现有功能。",
+          "category": "github",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-22",
+          "event_at": null,
+          "urls": [
+            "https://github.com/Leonxlnx/cinetic"
+          ],
+          "limitation": "不是视频生成模型，渲染由所选工具承担。",
+          "rank": 12
+        },
+        {
+          "event_id": "quality-taski-preview-ci-smoke",
+          "title": "前端质量与效率｜在 CI 用 Vite 生产预览检查页面和 SEO 产物",
+          "summary": "Taski 的开发者在原有 Vitest 测试之外，用 vite preview 启动生产构建，借助 Playwright Chromium 检查页面错误、菜单交互和移动端溢出。CI 重新生成 sitemap、RSS 和重写设置并比较改动；服务器函数与 MCP 包另外检查。首次访问引导覆盖按钮导致浏览器测试超时，团队修订交互处理，并在失败时保存截图和追踪。文章未提供普遍适用的耗时节省数据。",
+          "category": "quality",
+          "group": "quality",
+          "groupLabel": "前端质量与效率",
+          "digest_id": "2026-12-22",
+          "event_at": "2026-12-16",
+          "author": "Taski 开发者",
+          "urls": [
+            "https://zenn.dev/taski_app/articles/19-ci-playwright-e2e-and-seo-checks"
+          ],
+          "limitation": "案例覆盖其 Vite SPA、Chromium 和 CI 配置。",
+          "rank": 13
+        }
+      ]
+    },
+    {
       "digest_id": "2026-12-21",
       "focus_event_id": "google-gemini-helium-launch",
       "items": [
