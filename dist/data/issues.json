@@ -1,6 +1,235 @@
 {
   "issues": [
     {
+      "digest_id": "2026-12-23",
+      "focus_event_id": "kimi-k32-flash-dec22-launch",
+      "items": [
+        {
+          "event_id": "kimi-k32-flash-dec22-launch",
+          "title": "月之暗面发布首个 Kimi K3.2 Flash，支持百万上下文、图片和视频",
+          "summary": "月之暗面推出首个 Flash 模型，支持 100 万 token 上下文与原生图片、视频输入。Kimi 网页、App、Work 和 Code 陆续上线。Kimi Code 的模型 ID 为 k3.2-flash，新版 Plus 或旧版 Andante 及以上可选，默认 High 推理强度。通用 API 仍未公开，已公布海外每百万 token 输入、输出及缓存命中价为 0.30、1.20 及 0.006 美元；国内分别为 2、8 及 0.04 元人民币。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-23",
+          "event_at": "2026-12-22T02:09:18.003000+00:00",
+          "urls": [
+            "https://x.com/Kimi_Moonshot/status/2135195945151471724",
+            "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+            "https://www.kimi.com/code/docs/en/kimi-code/models#model-overview",
+            "https://platform.kimi.ai/docs/pricing/chat",
+            "https://www.kimi.com/resources/kimi-k3-2-flash-pricing"
+          ],
+          "limitation": "开放平台通用 API 与权重另行开放；在 OpenCode 通过 Kimi For Coding 使用的是会员路径。",
+          "rank": 1
+        },
+        {
+          "event_id": "opencode-267-session-export-html-preview",
+          "title": "OpenCode 2.6.7 支持导出 Markdown 会话及内嵌 HTML 预览",
+          "summary": "Desktop 和 Web 可从导出菜单或命令面板将完整会话保存为 Markdown 或 JSON，终端的 /export 仍输出 JSON。Files 面板增加本地 HTML 预览，桌面端可运行 CSS 和 JS、加载资源并处理链接；Web 使用静态预览。支持对应能力的 Responses API 模型新增 Persistent 选项。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-23",
+          "event_at": "2026-12-22T10:06:34Z",
+          "urls": [
+            "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+            "https://github.com/anomalyco/opencode/pull/74448",
+            "https://github.com/anomalyco/opencode/pull/72714"
+          ],
+          "limitation": "导出的完整会话可能包括工具输出和思考段落；Web 本地 HTML 预览为静态。",
+          "rank": 2
+        },
+        {
+          "event_id": "storybook-1110-ts71-sidebar",
+          "title": "Storybook 11.1 正式版支持 TypeScript 7.1 组件文档提取",
+          "summary": "React 和 Svelte 的组件文档提取支持 TypeScript 7.1；大型组件库侧栏加载得到优化，空闲 Vitest 进程会关闭。此版修复 Angular 22 异步 story 更新，并为 Web Components 提供可配置的代码示例格式。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-23",
+          "event_at": "2026-12-22T14:51:05Z",
+          "urls": [
+            "https://github.com/storybookjs/storybook/releases/tag/v11.1.0"
+          ],
+          "limitation": "",
+          "rank": 3
+        },
+        {
+          "event_id": "openai-node-781-referenced-image-edits",
+          "title": "OpenAI Node SDK 7.81 支持按已保存请求 ID 或图像引用进行编辑",
+          "summary": "图像编辑增加对已保存请求 ID 或图像引用的支持，组织用量费用查询增加按模型家族和 API 来源筛选。此次是 SDK 接口更新，没有发布新图像模型。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-23",
+          "event_at": "2026-12-22T19:29:44Z",
+          "urls": [
+            "https://github.com/openai/openai-node/releases/tag/v7.81.0",
+            "https://github.com/openai/openai-python/releases/tag/v3.75.0"
+          ],
+          "limitation": "",
+          "rank": 4
+        },
+        {
+          "event_id": "openai-node-782-project-limit-inheritance",
+          "title": "OpenAI Node 与 Python SDK 增加项目限流继承标识",
+          "summary": "Node 7.82.0 与 Python 3.76.0 支持展示项目的哪些请求速率限制继承自组织默认值。此标识用于查看生效来源，不修改项目或组织的上限。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-23",
+          "event_at": "2026-12-23T00:36:56Z",
+          "urls": [
+            "https://github.com/openai/openai-node/releases/tag/v7.82.0",
+            "https://github.com/openai/openai-python/releases/tag/v3.76.0"
+          ],
+          "limitation": "",
+          "rank": 5
+        },
+        {
+          "event_id": "qwen-code-0310-managed-search-sse",
+          "title": "Qwen Code 0.31.0 加入托管会话全文搜索和 SSE 断线恢复",
+          "summary": "托管服务提供全文搜索接口及 Web Shell 匹配片段；流长时间没有数据时重新连接并带上最后事件 ID，正常心跳不会被误判为断流。托管服务可选 MySQL 8+，内嵌 H2 仍为默认。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-23",
+          "event_at": "2026-12-22T05:29:12Z",
+          "urls": [
+            "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0"
+          ],
+          "limitation": "",
+          "rank": 6
+        },
+        {
+          "event_id": "antigravity-cli-162-remote-rewind",
+          "title": "Antigravity CLI 1.6.2 为远程会话加入回退及插件审查",
+          "summary": "远程代理会话支持用 /rewind、/undo 或双击 Esc 回到较早消息。/plugin 会在安装或启用待审插件前显示其中的钩子和命令；待审插件维持关闭。个人 Google 账号使用 Gemini 时，子代理可选择模型选择器内已启用的 Gemini 模型。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-23",
+          "event_at": "2026-12-22T07:01:46Z",
+          "urls": [
+            "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2"
+          ],
+          "limitation": "",
+          "rank": 7
+        },
+        {
+          "event_id": "vercel-ai-7118-reset-step-gateway-verification",
+          "title": "Vercel AI SDK 7.1.18 补齐流式步骤重置和网关回调验证",
+          "summary": "文本流与 UIMessage 流可传递 reset-step 事件，elementStream 修复重置后跳过数组元素的问题。AI Gateway 新增验签并解析完成回调的 verifyGatewayWebhook 辅助函数。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-23",
+          "event_at": "2026-12-22T15:43:05Z",
+          "urls": [
+            "https://github.com/vercel/ai/releases/tag/ai%407.1.18"
+          ],
+          "limitation": "",
+          "rank": 8
+        },
+        {
+          "event_id": "cloudflare-wrangler-4177-cf-init",
+          "title": "Cloudflare 调整 Workers 创建入口，独立项目改由 cf init 搭建",
+          "summary": "Wrangler 4.177.0 中，wrangler init 对新项目只显示指引，不再直接创建；独立 Worker 由 cf init 搭建，框架项目使用相应指南。已有 Worker 仍可用 wrangler init --from-dash 导入。Cloudflare 的原 Create Cloudflare 脚手架已退役。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-23",
+          "event_at": "2026-12-22T14:44:20Z",
+          "urls": [
+            "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.177.0",
+            "https://github.com/cloudflare/workers-sdk/releases/tag/create-cloudflare%403.0.0"
+          ],
+          "limitation": "",
+          "rank": 9
+        },
+        {
+          "event_id": "nextjs-166-canary31-dynamic-routing",
+          "title": "Next.js 16.6 Canary 优化动态路由匹配和 Turbopack 清单",
+          "summary": "16.6.0-canary.31 优化服务端动态路由匹配、路径解码和查询参数归一化，并减少动态 App Route 请求中的部分分配；Turbopack 不再在 Pages Router 构建清单中重复列出每个路由的 chunk。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-23",
+          "event_at": "2026-12-22T21:08:32Z",
+          "urls": [
+            "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.31"
+          ],
+          "limitation": "Canary 预发布。",
+          "rank": 10
+        },
+        {
+          "event_id": "rollup-521-entry-order-tree-shake",
+          "title": "Rollup 5.2.1 修复入口输出顺序及树摇后的导出行为",
+          "summary": "入口 chunk 按输入顺序返回；修复解构时漏保留对象属性、函数或类被重新赋值后没有维持实时导出，以及 SystemJS 变量遮蔽问题。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-23",
+          "event_at": "2026-12-22T18:44:33Z",
+          "urls": [
+            "https://github.com/rollup/rollup/releases/tag/v5.2.1"
+          ],
+          "limitation": "",
+          "rank": 11
+        },
+        {
+          "event_id": "freebie-thinking-machines-inkling-interaction-us-playground",
+          "title": "免费体验｜Inkling Interaction 美国网页预览每天最多 15 场",
+          "summary": "Thinking Machines Lab 的 Inkling Interaction 网页预览支持语音、摄像头和工具，后台使用 Inkling 2 Small。限美国 18 岁以上用户，需 Tinker 账号并验证付款方式；可能有预授权，但预览不收费。每天最多 15 场，每场最多 6 分钟，官方未注明日重置时区或结束日期。会话生成的产物随会话结束失效，不能导出；预览会话可能为安全目的被储存与审阅，不用于训练。API 另行候补。",
+          "category": "freebie",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-23",
+          "event_at": null,
+          "urls": [
+            "https://thinkingmachines.ai/news/inkling-interaction/",
+            "https://playground.thinkingmachines.ai/",
+            "https://thinkingmachines.ai/legal/inkling-interaction-preview-addendum/"
+          ],
+          "limitation": "仅美国网页预览，需年龄、账号及付款方式验证，不含 API。",
+          "rank": 12
+        },
+        {
+          "event_id": "github-mengto-skills-designcode",
+          "title": "GitHub 工具｜MengTo Skills 收录 Three.js 和网页交互设计样例",
+          "summary": "DesignCode 的 Meng To 将网页视觉、交互动效和工作流程整理为分目录的 SKILL.md，部分附带可在浏览器运行的 HTML 演示及素材。公开示例覆盖 Three.js 场景、滚动时间线及鼠标跟随效果；不同技能的依赖和运行方式按各自目录说明。",
+          "category": "github",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-23",
+          "event_at": null,
+          "urls": [
+            "https://github.com/MengTo/Skills"
+          ],
+          "limitation": "是技能和示例集合，不是单独的运行时或模型。",
+          "rank": 13
+        },
+        {
+          "event_id": "quality-tackaaaada-e2e-mutation-bean-shop",
+          "title": "前端质量与效率｜给购物车植入缺陷，验证 E2E 断言能否报错",
+          "summary": "QA 工程师ユキタカ为咖啡豆下单示例创建独立的缺陷变体。固定九种自动生成的修改中，初版 Playwright 用例检出 5 种；加入购物车明细和订单确认后为 8 种，再验证未同意条款时提交按钮禁用后为 9 种。另一次八种缺陷的 Codex 用例有三种在到达 AI 断言前便因动作失败；这类结果与断言本身识别出缺陷分开归类。",
+          "category": "quality",
+          "group": "quality",
+          "groupLabel": "前端质量与效率",
+          "digest_id": "2026-12-23",
+          "event_at": "2026-12-19",
+          "author": "ユキタカ（tackaaaada）",
+          "urls": [
+            "https://zenn.dev/tkdoxsoxdg/articles/e33403fdfaf163",
+            "https://github.com/tackaaaada/e2e_mutation_test_sample/blob/main/blog/e2e-mutation-test.md"
+          ],
+          "limitation": "结果来自一个示例应用及固定缺陷样本。",
+          "rank": 14
+        }
+      ]
+    },
+    {
       "digest_id": "2026-12-22",
       "focus_event_id": "anthropic-claude-opus-sonnet-56-launch",
       "items": [
