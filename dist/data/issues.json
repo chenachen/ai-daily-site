@@ -1,6 +1,239 @@
 {
   "issues": [
     {
+      "digest_id": "2026-12-24",
+      "focus_event_id": "inclusionai-agent-venus-35b-125b-weights",
+      "items": [
+        {
+          "event_id": "inclusionai-agent-venus-35b-125b-weights",
+          "title": "蚂蚁 inclusionAI 发布两款 Agent-Venus 多模态模型权重",
+          "summary": "Agent-Venus-35BA3B 基于 Qwen4-35B-A3B，权重采用 Apache 2.0；Agent-Venus-125BA6B 基于 Qwen3.8-Flash-Next，权重采用 Qwen Community License 1.0。两者均为多模态混合专家模型，面向工具调用、网页、文件及桌面应用任务；官方为 35B 版本提供 vLLM 示例，示例上下文上限为 256K。",
+          "category": "news",
+          "group": "models",
+          "groupLabel": "模型与 API",
+          "digest_id": "2026-12-24",
+          "event_at": "2026-12-23T03:14:42Z",
+          "urls": [
+            "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B/commit/bd86ac0f7238102bee291d7cc6e6057868b6cf92",
+            "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+            "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+            "https://www.inclusion-ai.org/Agent-Venus/"
+          ],
+          "limitation": "",
+          "rank": 1
+        },
+        {
+          "event_id": "zai-glm54-open-weights-dec23",
+          "title": "智谱公开 GLM-5.4 权重，支持 vLLM、SGLang 等部署",
+          "summary": "智谱公布此前已提供 API 的 GLM-5.4 权重。vLLM 官方将其描述为总参数约 754B、激活约 32B 的多模态模型，支持最多 100 万 token 上下文。推理时中间 28 层执行两遍并共享权重。官方发布说明列出 SGLang、vLLM、TokenSpeed 和 Transformers 部署路径，模型仓库采用 GLM-5.4 License。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-24",
+          "event_at": "2026-12-23T15:49:57.220000+00:00",
+          "urls": [
+            "https://x.com/Zai_org/status/2135764857261838341",
+            "https://huggingface.co/zai-org/GLM-5.4",
+            "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+            "https://vllm.ai/blog/2026-12-23-glm54-day0"
+          ],
+          "limitation": "",
+          "rank": 2
+        },
+        {
+          "event_id": "openai-codex-01800-cli-effort",
+          "title": "Codex CLI 0.180.0 新增推理强度参数 --effort",
+          "summary": "codex exec 与 codex review 可显式指定推理强度，Cloud exec 支持直接传入受支持的档位。本地命令另支持 --verbosity 和 --reasoning-summary；此版也修复部分加载的会话历史在 /export 时漏导、Windows 外部编辑器回车及退格异常。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-24",
+          "event_at": "2026-12-23T01:47:07Z",
+          "urls": [
+            "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+            "https://github.com/openai/codex/pull/68370"
+          ],
+          "limitation": "",
+          "rank": 3
+        },
+        {
+          "event_id": "nuxt-5-alpha1-cookie-string-default",
+          "title": "Nuxt 5 Alpha 1 将 useCookie 默认改为字符串并加入 $cookie",
+          "summary": "useCookie 不再默认把看起来像 JSON 的 cookie 解析为其他类型，可显式传入序列化器；不需要 Vue ref 的场景可通过 $cookie 读取或写入。迁移指南提供兼容旧版带引号字符串的写法。Nuxt 5 目前仍是 Alpha。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-24",
+          "event_at": "2026-12-23T22:04:03Z",
+          "urls": [
+            "https://github.com/nuxt/nuxt/releases/tag/v5.0.0-alpha.1",
+            "https://nuxt.com/docs/5.x/getting-started/upgrade"
+          ],
+          "limitation": "",
+          "rank": 4
+        },
+        {
+          "event_id": "antigravity-cli-163-remote-diff",
+          "title": "Antigravity CLI 1.6.3 为远程代理加入 /diff",
+          "summary": "远程会话可以查看 Git 仓库全部变更或单轮差异，无需唤醒已停止的环境；状态栏脚本可读取远程 VCS 字段。会话记录也修复了思考和回答之后紧跟工具调用时，回答可能在界面漏显示的问题。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-24",
+          "event_at": "2026-12-23T04:03:42Z",
+          "urls": [
+            "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.3"
+          ],
+          "limitation": "",
+          "rank": 5
+        },
+        {
+          "event_id": "opencode-native-preview9-musl-windows-arm64",
+          "title": "OpenCode Native Preview 9 增加 Windows ARM64 与 Linux musl 构建",
+          "summary": "Rust 终端客户端提供签名的 Windows ARM64 及 Linux x64/ARM64 musl 构建，内置 2.6.7 服务端。加入 /restart 和直接输入 @skill-id 附加技能；是预览版本，官方尚未逐一完成各平台交互测试。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-24",
+          "event_at": "2026-12-23T17:54:15Z",
+          "urls": [
+            "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9"
+          ],
+          "limitation": "",
+          "rank": 6
+        },
+        {
+          "event_id": "agno-336-docsknowledge-mcp-output-evals",
+          "title": "Agno 3.3.6 支持文档站索引、结构化工具结果与评估套件",
+          "summary": "DocsKnowledge 可索引整个文档站并增量刷新。工具可以同时返回给模型的文字及给 MCP 客户端的结构化结果；AgentOS 可通过 HTTP 按标签运行评估，记录单个用例进度、重试及基线对照。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-24",
+          "event_at": "2026-12-23T19:42:54Z",
+          "urls": [
+            "https://github.com/agno-agi/agno/releases/tag/v3.3.6"
+          ],
+          "limitation": "",
+          "rank": 7
+        },
+        {
+          "event_id": "nextjs-166-canary33-turbopack-federation",
+          "title": "Next.js 16.6 Canary 为 Turbopack 加入 Module Federation 远端消费",
+          "summary": "16.6.0-canary.33 的 Turbopack 增加 Module Federation 远端消费支持，并调整 next start 的文件系统路由匹配复用、静态响应等路径；该版本为预发布。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-24",
+          "event_at": "2026-12-23T17:25:10Z",
+          "urls": [
+            "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.33",
+            "https://github.com/vercel/next.js/pull/97625"
+          ],
+          "limitation": "",
+          "rank": 8
+        },
+        {
+          "event_id": "vercel-ai-7119-7120-ts71-ui-schema",
+          "title": "Vercel AI SDK 7.1.19–7.1.20 调整响应解析和 UI 消息校验",
+          "summary": "7.1.19 改用 SDK 的 JSON 辅助函数解析响应并修复 TypeScript 7.1 声明兼容性。7.1.20 复用 UI 消息中工具片段的校验定义，发布说明将其用于减少包体积。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-24",
+          "event_at": "2026-12-23T19:42:32Z",
+          "urls": [
+            "https://github.com/vercel/ai/releases/tag/ai%407.1.19",
+            "https://github.com/vercel/ai/releases/tag/ai%407.1.20"
+          ],
+          "limitation": "",
+          "rank": 9
+        },
+        {
+          "event_id": "openai-sdks-7821-3761-limit-source-removed",
+          "title": "OpenAI Node 与 Python SDK 修订项目限流返回类型",
+          "summary": "Node 7.82.1 与 Python 3.76.1 均移除了项目限流类型中的来源字段，调整的是上一版 SDK 刚引入的字段；版本说明未宣布项目实际限流数值变化。",
+          "category": "news",
+          "group": "openai",
+          "groupLabel": "OpenAI",
+          "digest_id": "2026-12-24",
+          "event_at": "2026-12-23T02:50:24Z",
+          "urls": [
+            "https://github.com/openai/openai-node/releases/tag/v7.82.1",
+            "https://github.com/openai/openai-python/releases/tag/v3.76.1"
+          ],
+          "limitation": "",
+          "rank": 10
+        },
+        {
+          "event_id": "magnitude-cli-0351-restore-model-provider",
+          "title": "Magnitude CLI 0.3.51 恢复自定义 Codex 模型提供商配置",
+          "summary": "断开 Codex 时恢复此前的自定义 model_provider，而不是统一切成 openai；修复工具名或参数名碰撞时调用失败。另增加通过自己的 TLS 证书为绑定地址提供 HTTPS 的配置。",
+          "category": "news",
+          "group": "tools",
+          "groupLabel": "开发工具",
+          "digest_id": "2026-12-24",
+          "event_at": "2026-12-23T15:42:07Z",
+          "urls": [
+            "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.51"
+          ],
+          "limitation": "",
+          "rank": 11
+        },
+        {
+          "event_id": "freebie-inferaft-deepseek-v41-flash-standard",
+          "title": "免费资源｜Inferaft 的 DeepSeek V4.1 Flash API 每天最多 500 万 token",
+          "summary": "标准版 deepseek-v4.1-flash 使用 Inferaft 自有 API Key 和 OpenAI 兼容接口 https://inferaft.com/v1/chat/completions。Google 登录、无需绑卡，输入输出合计每天最多 500 万 token，北京时间 08:00 重置；任意滚动 5 小时最多 200 万。价格页标注至 2027 年 3 月 30 日，具体结束时间看控制台。Speed 通道和其他模型不在免费范围。",
+          "category": "freebie",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-24",
+          "event_at": null,
+          "urls": [
+            "https://inferaft.com/pricing",
+            "https://inferaft.com/",
+            "https://inferaft.com/models/deepseek-v4.1-flash",
+            "https://inferaft.com/terms"
+          ],
+          "limitation": "仅标准模型 API；官方未在价格页列出地区限制。",
+          "rank": 12
+        },
+        {
+          "event_id": "github-jakubantalik-transitions-dev",
+          "title": "GitHub 工具｜Transitions.dev 将 CSS 动效封装为浏览器示例和 Agent Skill",
+          "summary": "Transitions.dev 提供卡片缩放、下拉菜单、弹窗及错误抖动等互动示例。复制出的 CSS 使用命名空间和 prefers-reduced-motion 条件；同一套动效另提供 Agent Skill 与 npm CLI，免费示例无需登录，Pro 配方需账户权限。",
+          "category": "github",
+          "group": "other",
+          "groupLabel": "其他",
+          "digest_id": "2026-12-24",
+          "event_at": null,
+          "urls": [
+            "https://github.com/Jakubantalik/transitions.dev",
+            "https://transitions.dev/"
+          ],
+          "limitation": "Pro 配方不含在公开 CLI 包中。",
+          "rank": 13
+        },
+        {
+          "event_id": "quality-bun913-playwright-fixed-av-fixture",
+          "title": "前端质量与效率｜用固定音视频文件测试网页录制流程",
+          "summary": "bun913 在 macOS 上用 Playwright 1.66.1 启动 Chromium，给虚拟麦克风和摄像头分别注入 WAV 与 Y4M 文件。在录制示例中，开始后能看到预设画面和麦克风音量变化，停止后可查看录制时长和视频，无需外放或使用实体设备。作者未在该案例验证无头 CI，也没有测试自动摘要正确率。",
+          "category": "quality",
+          "group": "quality",
+          "groupLabel": "前端质量与效率",
+          "digest_id": "2026-12-24",
+          "event_at": "2026-12-19",
+          "author": "bun913",
+          "urls": [
+            "https://zenn.dev/bun913/articles/d8eeaaa5042186",
+            "https://github.com/tsuemura/playwright-audio-mocking"
+          ],
+          "limitation": "实测范围为 macOS 的 Chromium 示例和固定媒体输入，不含真实设备与权限流程。",
+          "rank": 14
+        }
+      ]
+    },
+    {
       "digest_id": "2026-12-23",
       "focus_event_id": "kimi-k32-flash-dec22-launch",
       "items": [
